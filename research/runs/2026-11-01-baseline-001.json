@@ -1,0 +1,600 @@
+{
+  "run_id": "2026-11-01-baseline-001",
+  "run_date": "2026-11-01",
+  "software": {
+    "package": "chronos-research",
+    "version": "0.1.1",
+    "entrypoint": "python -m chronos.research"
+  },
+  "input_grid": {
+    "betas": [
+      0.5,
+      0.8,
+      0.95
+    ],
+    "separations_light_years": [
+      0.1,
+      1,
+      5
+    ],
+    "throat_radii_m": [
+      1,
+      10,
+      100
+    ],
+    "external_years": 10.0,
+    "tunnel_years": 0.01
+  },
+  "protocol": "CHRONOS-001",
+  "model_id": "toy-mouth-offset-morris-thorne-phi0-b-r02-over-r-v1",
+  "evidence_level": "calculo_numerico_de_modelo_idealizado",
+  "physical_time_travel_demonstrated": false,
+  "full_spacetime_metric_solved": false,
+  "global_ctc_integrated": false,
+  "quantum_inequalities_checked": false,
+  "stability_checked": false,
+  "initial_value_problem_solved": false,
+  "assumptions": [
+    "Buraco de minhoca preexistente, atravessavel e com relacao temporal entre bocas imposta; sua existencia nao foi demonstrada.",
+    "Aproximacao cinematica da defasagem: Δt=T*(1-sqrt(1-β²)).",
+    "Criterio ilustrativo Δt>L/c+t_tunel; satisfaze-lo NAO prova curva temporal fechada.",
+    "NEC local na garganta de Φ=0, b(r)=r0²/r: ε+p_r=-c⁴/(4πG*r0²).",
+    "Nao sao resolvidas metricas globais, dinamica, retroacao quantica, estabilidade ou energia total de construcao."
+  ],
+  "references": [
+    "https://doi.org/10.1103/PhysRevLett.61.1446",
+    "https://doi.org/10.1103/PhysRevD.46.603",
+    "https://doi.org/10.1103/PhysRevD.53.5496",
+    "https://doi.org/10.1007/s002200050042"
+  ],
+  "summary": {
+    "tested_cases": 27,
+    "cases_meeting_toy_timing_condition": 21,
+    "cases_not_meeting_toy_timing_condition": 6,
+    "physical_feasibility": "NAO_DEMONSTRADA",
+    "observed_time_travel": false,
+    "conclusion": "Resultado puramente condicional de um modelo simplificado; nenhuma demonstracao de retorno ao passado."
+  },
+  "cases": [
+    {
+      "parameters": {
+        "beta_v_over_c": 0.5,
+        "external_years": 10.0,
+        "separation_light_years": 0.1,
+        "tunnel_years": 0.01,
+        "throat_radius_m": 1.0
+      },
+      "derived": {
+        "offset_years": 1.3397459621556151,
+        "exterior_travel_years_min": 0.1,
+        "tunnel_travel_years": 0.01,
+        "margin_years": 1.229745962155615,
+        "toy_ctc_kinematic_condition": true,
+        "nec_combination_j_m3": -9.630907773444846e+42,
+        "physical_feasibility": "NAO_DEMONSTRADA"
+      },
+      "ctc_proven": false,
+      "interpretation": "APENAS_CONDICAO_CINEMATICA"
+    },
+    {
+      "parameters": {
+        "beta_v_over_c": 0.5,
+        "external_years": 10.0,
+        "separation_light_years": 0.1,
+        "tunnel_years": 0.01,
+        "throat_radius_m": 10.0
+      },
+      "derived": {
+        "offset_years": 1.3397459621556151,
+        "exterior_travel_years_min": 0.1,
+        "tunnel_travel_years": 0.01,
+        "margin_years": 1.229745962155615,
+        "toy_ctc_kinematic_condition": true,
+        "nec_combination_j_m3": -9.630907773444845e+40,
+        "physical_feasibility": "NAO_DEMONSTRADA"
+      },
+      "ctc_proven": false,
+      "interpretation": "APENAS_CONDICAO_CINEMATICA"
+    },
+    {
+      "parameters": {
+        "beta_v_over_c": 0.5,
+        "external_years": 10.0,
+        "separation_light_years": 0.1,
+        "tunnel_years": 0.01,
+        "throat_radius_m": 100.0
+      },
+      "derived": {
+        "offset_years": 1.3397459621556151,
+        "exterior_travel_years_min": 0.1,
+        "tunnel_travel_years": 0.01,
+        "margin_years": 1.229745962155615,
+        "toy_ctc_kinematic_condition": true,
+        "nec_combination_j_m3": -9.630907773444845e+38,
+        "physical_feasibility": "NAO_DEMONSTRADA"
+      },
+      "ctc_proven": false,
+      "interpretation": "APENAS_CONDICAO_CINEMATICA"
+    },
+    {
+      "parameters": {
+        "beta_v_over_c": 0.5,
+        "external_years": 10.0,
+        "separation_light_years": 1.0,
+        "tunnel_years": 0.01,
+        "throat_radius_m": 1.0
+      },
+      "derived": {
+        "offset_years": 1.3397459621556151,
+        "exterior_travel_years_min": 1.0,
+        "tunnel_travel_years": 0.01,
+        "margin_years": 0.32974596215561514,
+        "toy_ctc_kinematic_condition": true,
+        "nec_combination_j_m3": -9.630907773444846e+42,
+        "physical_feasibility": "NAO_DEMONSTRADA"
+      },
+      "ctc_proven": false,
+      "interpretation": "APENAS_CONDICAO_CINEMATICA"
+    },
+    {
+      "parameters": {
+        "beta_v_over_c": 0.5,
+        "external_years": 10.0,
+        "separation_light_years": 1.0,
+        "tunnel_years": 0.01,
+        "throat_radius_m": 10.0
+      },
+      "derived": {
+        "offset_years": 1.3397459621556151,
+        "exterior_travel_years_min": 1.0,
+        "tunnel_travel_years": 0.01,
+        "margin_years": 0.32974596215561514,
+        "toy_ctc_kinematic_condition": true,
+        "nec_combination_j_m3": -9.630907773444845e+40,
+        "physical_feasibility": "NAO_DEMONSTRADA"
+      },
+      "ctc_proven": false,
+      "interpretation": "APENAS_CONDICAO_CINEMATICA"
+    },
+    {
+      "parameters": {
+        "beta_v_over_c": 0.5,
+        "external_years": 10.0,
+        "separation_light_years": 1.0,
+        "tunnel_years": 0.01,
+        "throat_radius_m": 100.0
+      },
+      "derived": {
+        "offset_years": 1.3397459621556151,
+        "exterior_travel_years_min": 1.0,
+        "tunnel_travel_years": 0.01,
+        "margin_years": 0.32974596215561514,
+        "toy_ctc_kinematic_condition": true,
+        "nec_combination_j_m3": -9.630907773444845e+38,
+        "physical_feasibility": "NAO_DEMONSTRADA"
+      },
+      "ctc_proven": false,
+      "interpretation": "APENAS_CONDICAO_CINEMATICA"
+    },
+    {
+      "parameters": {
+        "beta_v_over_c": 0.5,
+        "external_years": 10.0,
+        "separation_light_years": 5.0,
+        "tunnel_years": 0.01,
+        "throat_radius_m": 1.0
+      },
+      "derived": {
+        "offset_years": 1.3397459621556151,
+        "exterior_travel_years_min": 5.0,
+        "tunnel_travel_years": 0.01,
+        "margin_years": -3.6702540378443844,
+        "toy_ctc_kinematic_condition": false,
+        "nec_combination_j_m3": -9.630907773444846e+42,
+        "physical_feasibility": "NAO_DEMONSTRADA"
+      },
+      "ctc_proven": false,
+      "interpretation": "CONDICAO_CINEMATICA_NAO_ATENDIDA"
+    },
+    {
+      "parameters": {
+        "beta_v_over_c": 0.5,
+        "external_years": 10.0,
+        "separation_light_years": 5.0,
+        "tunnel_years": 0.01,
+        "throat_radius_m": 10.0
+      },
+      "derived": {
+        "offset_years": 1.3397459621556151,
+        "exterior_travel_years_min": 5.0,
+        "tunnel_travel_years": 0.01,
+        "margin_years": -3.6702540378443844,
+        "toy_ctc_kinematic_condition": false,
+        "nec_combination_j_m3": -9.630907773444845e+40,
+        "physical_feasibility": "NAO_DEMONSTRADA"
+      },
+      "ctc_proven": false,
+      "interpretation": "CONDICAO_CINEMATICA_NAO_ATENDIDA"
+    },
+    {
+      "parameters": {
+        "beta_v_over_c": 0.5,
+        "external_years": 10.0,
+        "separation_light_years": 5.0,
+        "tunnel_years": 0.01,
+        "throat_radius_m": 100.0
+      },
+      "derived": {
+        "offset_years": 1.3397459621556151,
+        "exterior_travel_years_min": 5.0,
+        "tunnel_travel_years": 0.01,
+        "margin_years": -3.6702540378443844,
+        "toy_ctc_kinematic_condition": false,
+        "nec_combination_j_m3": -9.630907773444845e+38,
+        "physical_feasibility": "NAO_DEMONSTRADA"
+      },
+      "ctc_proven": false,
+      "interpretation": "CONDICAO_CINEMATICA_NAO_ATENDIDA"
+    },
+    {
+      "parameters": {
+        "beta_v_over_c": 0.8,
+        "external_years": 10.0,
+        "separation_light_years": 0.1,
+        "tunnel_years": 0.01,
+        "throat_radius_m": 1.0
+      },
+      "derived": {
+        "offset_years": 4.0,
+        "exterior_travel_years_min": 0.1,
+        "tunnel_travel_years": 0.01,
+        "margin_years": 3.89,
+        "toy_ctc_kinematic_condition": true,
+        "nec_combination_j_m3": -9.630907773444846e+42,
+        "physical_feasibility": "NAO_DEMONSTRADA"
+      },
+      "ctc_proven": false,
+      "interpretation": "APENAS_CONDICAO_CINEMATICA"
+    },
+    {
+      "parameters": {
+        "beta_v_over_c": 0.8,
+        "external_years": 10.0,
+        "separation_light_years": 0.1,
+        "tunnel_years": 0.01,
+        "throat_radius_m": 10.0
+      },
+      "derived": {
+        "offset_years": 4.0,
+        "exterior_travel_years_min": 0.1,
+        "tunnel_travel_years": 0.01,
+        "margin_years": 3.89,
+        "toy_ctc_kinematic_condition": true,
+        "nec_combination_j_m3": -9.630907773444845e+40,
+        "physical_feasibility": "NAO_DEMONSTRADA"
+      },
+      "ctc_proven": false,
+      "interpretation": "APENAS_CONDICAO_CINEMATICA"
+    },
+    {
+      "parameters": {
+        "beta_v_over_c": 0.8,
+        "external_years": 10.0,
+        "separation_light_years": 0.1,
+        "tunnel_years": 0.01,
+        "throat_radius_m": 100.0
+      },
+      "derived": {
+        "offset_years": 4.0,
+        "exterior_travel_years_min": 0.1,
+        "tunnel_travel_years": 0.01,
+        "margin_years": 3.89,
+        "toy_ctc_kinematic_condition": true,
+        "nec_combination_j_m3": -9.630907773444845e+38,
+        "physical_feasibility": "NAO_DEMONSTRADA"
+      },
+      "ctc_proven": false,
+      "interpretation": "APENAS_CONDICAO_CINEMATICA"
+    },
+    {
+      "parameters": {
+        "beta_v_over_c": 0.8,
+        "external_years": 10.0,
+        "separation_light_years": 1.0,
+        "tunnel_years": 0.01,
+        "throat_radius_m": 1.0
+      },
+      "derived": {
+        "offset_years": 4.0,
+        "exterior_travel_years_min": 1.0,
+        "tunnel_travel_years": 0.01,
+        "margin_years": 2.99,
+        "toy_ctc_kinematic_condition": true,
+        "nec_combination_j_m3": -9.630907773444846e+42,
+        "physical_feasibility": "NAO_DEMONSTRADA"
+      },
+      "ctc_proven": false,
+      "interpretation": "APENAS_CONDICAO_CINEMATICA"
+    },
+    {
+      "parameters": {
+        "beta_v_over_c": 0.8,
+        "external_years": 10.0,
+        "separation_light_years": 1.0,
+        "tunnel_years": 0.01,
+        "throat_radius_m": 10.0
+      },
+      "derived": {
+        "offset_years": 4.0,
+        "exterior_travel_years_min": 1.0,
+        "tunnel_travel_years": 0.01,
+        "margin_years": 2.99,
+        "toy_ctc_kinematic_condition": true,
+        "nec_combination_j_m3": -9.630907773444845e+40,
+        "physical_feasibility": "NAO_DEMONSTRADA"
+      },
+      "ctc_proven": false,
+      "interpretation": "APENAS_CONDICAO_CINEMATICA"
+    },
+    {
+      "parameters": {
+        "beta_v_over_c": 0.8,
+        "external_years": 10.0,
+        "separation_light_years": 1.0,
+        "tunnel_years": 0.01,
+        "throat_radius_m": 100.0
+      },
+      "derived": {
+        "offset_years": 4.0,
+        "exterior_travel_years_min": 1.0,
+        "tunnel_travel_years": 0.01,
+        "margin_years": 2.99,
+        "toy_ctc_kinematic_condition": true,
+        "nec_combination_j_m3": -9.630907773444845e+38,
+        "physical_feasibility": "NAO_DEMONSTRADA"
+      },
+      "ctc_proven": false,
+      "interpretation": "APENAS_CONDICAO_CINEMATICA"
+    },
+    {
+      "parameters": {
+        "beta_v_over_c": 0.8,
+        "external_years": 10.0,
+        "separation_light_years": 5.0,
+        "tunnel_years": 0.01,
+        "throat_radius_m": 1.0
+      },
+      "derived": {
+        "offset_years": 4.0,
+        "exterior_travel_years_min": 5.0,
+        "tunnel_travel_years": 0.01,
+        "margin_years": -1.0099999999999998,
+        "toy_ctc_kinematic_condition": false,
+        "nec_combination_j_m3": -9.630907773444846e+42,
+        "physical_feasibility": "NAO_DEMONSTRADA"
+      },
+      "ctc_proven": false,
+      "interpretation": "CONDICAO_CINEMATICA_NAO_ATENDIDA"
+    },
+    {
+      "parameters": {
+        "beta_v_over_c": 0.8,
+        "external_years": 10.0,
+        "separation_light_years": 5.0,
+        "tunnel_years": 0.01,
+        "throat_radius_m": 10.0
+      },
+      "derived": {
+        "offset_years": 4.0,
+        "exterior_travel_years_min": 5.0,
+        "tunnel_travel_years": 0.01,
+        "margin_years": -1.0099999999999998,
+        "toy_ctc_kinematic_condition": false,
+        "nec_combination_j_m3": -9.630907773444845e+40,
+        "physical_feasibility": "NAO_DEMONSTRADA"
+      },
+      "ctc_proven": false,
+      "interpretation": "CONDICAO_CINEMATICA_NAO_ATENDIDA"
+    },
+    {
+      "parameters": {
+        "beta_v_over_c": 0.8,
+        "external_years": 10.0,
+        "separation_light_years": 5.0,
+        "tunnel_years": 0.01,
+        "throat_radius_m": 100.0
+      },
+      "derived": {
+        "offset_years": 4.0,
+        "exterior_travel_years_min": 5.0,
+        "tunnel_travel_years": 0.01,
+        "margin_years": -1.0099999999999998,
+        "toy_ctc_kinematic_condition": false,
+        "nec_combination_j_m3": -9.630907773444845e+38,
+        "physical_feasibility": "NAO_DEMONSTRADA"
+      },
+      "ctc_proven": false,
+      "interpretation": "CONDICAO_CINEMATICA_NAO_ATENDIDA"
+    },
+    {
+      "parameters": {
+        "beta_v_over_c": 0.95,
+        "external_years": 10.0,
+        "separation_light_years": 0.1,
+        "tunnel_years": 0.01,
+        "throat_radius_m": 1.0
+      },
+      "derived": {
+        "offset_years": 6.8775010008008,
+        "exterior_travel_years_min": 0.1,
+        "tunnel_travel_years": 0.01,
+        "margin_years": 6.7675010008008,
+        "toy_ctc_kinematic_condition": true,
+        "nec_combination_j_m3": -9.630907773444846e+42,
+        "physical_feasibility": "NAO_DEMONSTRADA"
+      },
+      "ctc_proven": false,
+      "interpretation": "APENAS_CONDICAO_CINEMATICA"
+    },
+    {
+      "parameters": {
+        "beta_v_over_c": 0.95,
+        "external_years": 10.0,
+        "separation_light_years": 0.1,
+        "tunnel_years": 0.01,
+        "throat_radius_m": 10.0
+      },
+      "derived": {
+        "offset_years": 6.8775010008008,
+        "exterior_travel_years_min": 0.1,
+        "tunnel_travel_years": 0.01,
+        "margin_years": 6.7675010008008,
+        "toy_ctc_kinematic_condition": true,
+        "nec_combination_j_m3": -9.630907773444845e+40,
+        "physical_feasibility": "NAO_DEMONSTRADA"
+      },
+      "ctc_proven": false,
+      "interpretation": "APENAS_CONDICAO_CINEMATICA"
+    },
+    {
+      "parameters": {
+        "beta_v_over_c": 0.95,
+        "external_years": 10.0,
+        "separation_light_years": 0.1,
+        "tunnel_years": 0.01,
+        "throat_radius_m": 100.0
+      },
+      "derived": {
+        "offset_years": 6.8775010008008,
+        "exterior_travel_years_min": 0.1,
+        "tunnel_travel_years": 0.01,
+        "margin_years": 6.7675010008008,
+        "toy_ctc_kinematic_condition": true,
+        "nec_combination_j_m3": -9.630907773444845e+38,
+        "physical_feasibility": "NAO_DEMONSTRADA"
+      },
+      "ctc_proven": false,
+      "interpretation": "APENAS_CONDICAO_CINEMATICA"
+    },
+    {
+      "parameters": {
+        "beta_v_over_c": 0.95,
+        "external_years": 10.0,
+        "separation_light_years": 1.0,
+        "tunnel_years": 0.01,
+        "throat_radius_m": 1.0
+      },
+      "derived": {
+        "offset_years": 6.8775010008008,
+        "exterior_travel_years_min": 1.0,
+        "tunnel_travel_years": 0.01,
+        "margin_years": 5.8675010008008,
+        "toy_ctc_kinematic_condition": true,
+        "nec_combination_j_m3": -9.630907773444846e+42,
+        "physical_feasibility": "NAO_DEMONSTRADA"
+      },
+      "ctc_proven": false,
+      "interpretation": "APENAS_CONDICAO_CINEMATICA"
+    },
+    {
+      "parameters": {
+        "beta_v_over_c": 0.95,
+        "external_years": 10.0,
+        "separation_light_years": 1.0,
+        "tunnel_years": 0.01,
+        "throat_radius_m": 10.0
+      },
+      "derived": {
+        "offset_years": 6.8775010008008,
+        "exterior_travel_years_min": 1.0,
+        "tunnel_travel_years": 0.01,
+        "margin_years": 5.8675010008008,
+        "toy_ctc_kinematic_condition": true,
+        "nec_combination_j_m3": -9.630907773444845e+40,
+        "physical_feasibility": "NAO_DEMONSTRADA"
+      },
+      "ctc_proven": false,
+      "interpretation": "APENAS_CONDICAO_CINEMATICA"
+    },
+    {
+      "parameters": {
+        "beta_v_over_c": 0.95,
+        "external_years": 10.0,
+        "separation_light_years": 1.0,
+        "tunnel_years": 0.01,
+        "throat_radius_m": 100.0
+      },
+      "derived": {
+        "offset_years": 6.8775010008008,
+        "exterior_travel_years_min": 1.0,
+        "tunnel_travel_years": 0.01,
+        "margin_years": 5.8675010008008,
+        "toy_ctc_kinematic_condition": true,
+        "nec_combination_j_m3": -9.630907773444845e+38,
+        "physical_feasibility": "NAO_DEMONSTRADA"
+      },
+      "ctc_proven": false,
+      "interpretation": "APENAS_CONDICAO_CINEMATICA"
+    },
+    {
+      "parameters": {
+        "beta_v_over_c": 0.95,
+        "external_years": 10.0,
+        "separation_light_years": 5.0,
+        "tunnel_years": 0.01,
+        "throat_radius_m": 1.0
+      },
+      "derived": {
+        "offset_years": 6.8775010008008,
+        "exterior_travel_years_min": 5.0,
+        "tunnel_travel_years": 0.01,
+        "margin_years": 1.8675010008008002,
+        "toy_ctc_kinematic_condition": true,
+        "nec_combination_j_m3": -9.630907773444846e+42,
+        "physical_feasibility": "NAO_DEMONSTRADA"
+      },
+      "ctc_proven": false,
+      "interpretation": "APENAS_CONDICAO_CINEMATICA"
+    },
+    {
+      "parameters": {
+        "beta_v_over_c": 0.95,
+        "external_years": 10.0,
+        "separation_light_years": 5.0,
+        "tunnel_years": 0.01,
+        "throat_radius_m": 10.0
+      },
+      "derived": {
+        "offset_years": 6.8775010008008,
+        "exterior_travel_years_min": 5.0,
+        "tunnel_travel_years": 0.01,
+        "margin_years": 1.8675010008008002,
+        "toy_ctc_kinematic_condition": true,
+        "nec_combination_j_m3": -9.630907773444845e+40,
+        "physical_feasibility": "NAO_DEMONSTRADA"
+      },
+      "ctc_proven": false,
+      "interpretation": "APENAS_CONDICAO_CINEMATICA"
+    },
+    {
+      "parameters": {
+        "beta_v_over_c": 0.95,
+        "external_years": 10.0,
+        "separation_light_years": 5.0,
+        "tunnel_years": 0.01,
+        "throat_radius_m": 100.0
+      },
+      "derived": {
+        "offset_years": 6.8775010008008,
+        "exterior_travel_years_min": 5.0,
+        "tunnel_travel_years": 0.01,
+        "margin_years": 1.8675010008008002,
+        "toy_ctc_kinematic_condition": true,
+        "nec_combination_j_m3": -9.630907773444845e+38,
+        "physical_feasibility": "NAO_DEMONSTRADA"
+      },
+      "ctc_proven": false,
+      "interpretation": "APENAS_CONDICAO_CINEMATICA"
+    }
+  ]
+}

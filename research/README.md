@@ -1,14 +1,10 @@
 # CHRONOS — Caderno científico
 
-Cada rodada tem um relatório `.md` e, quando os dados estão disponíveis, um registro numérico `.json` com o mesmo identificador. Os arquivos das rodadas são imutáveis: qualquer correção deve ser publicada em novo registro com referência ao anterior.
+Cada rodada tem um relatório `.md` e um registro numérico `.json` com o mesmo identificador em `research/runs`. Os arquivos são **imutáveis**: correções futuras devem referenciar o registro anterior sem sobrescrever os resultados.
 
 ## Evidência
-- `mathematical_conditional`: relações matemáticas sob hipóteses impostas.
-- `numerical_model`: resultados calculados em modelos especificados; não constitui experimento físico.
-- `physical_experiment`: exigiria medições reais e validação independente; ainda inexistente para retorno ao passado.
+- **Matemático condicional:** resultado deduzido de hipóteses geométricas/cinemáticas impostas.
+- **Numérico:** reprodução calculada de equações especificadas; não demonstra realizabilidade física.
+- **Experimental:** exigiria observação ou medição independente; não existe demonstração de retorno físico ao passado.
 
-## Escopo atual
-A pesquisa estuda modelos de Morris–Thorne, NEC, trajetórias radiais e identificação temporal entre entradas. Falta construir geometria global regular, verificar junções, estabilidade e restrições semiclássicas. 
-
-## Sincronização
-O GitHub foi ativado depois das rodadas iniciais. Esta importação fornece relatórios 001–004 e os dados completos de 002–004. O software e o JSON bruto de 001 continuam no pacote Git local e precisam ser importados antes de executar testes ou afirmar que a instalação está completa. Consulte o índice `FINDINGS.md` e `REFERENCES.md`.
+As rodadas 001–004 e seus dados JSON foram importados do material de pesquisa anterior. O protótipo HTML está em `web/chronos-standalone.html`, mas o pacote Python completo e os testes automatizados ainda precisam ser sincronizados com GitHub. Consulte `FINDINGS.md`, `HYPOTHESES.md` e `REFERENCES.md`.
