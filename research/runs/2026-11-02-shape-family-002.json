@@ -1,0 +1,758 @@
+{
+  "run_id": "2026-11-02-shape-family-002",
+  "run_date": "2026-11-02",
+  "protocol": "CHRONOS-002",
+  "model_id": "morris-thorne-static-phi0-powerlaw-shape-n-v1",
+  "software": {
+    "package": "chronos-research",
+    "module": "chronos.shape_family",
+    "python": "3.13.5",
+    "dependencies": "Python standard library only"
+  },
+  "grid": {
+    "shape_exponents_n": [
+      0.0,
+      1.0,
+      2.0,
+      3.0
+    ],
+    "throat_radii_m": [
+      0.1,
+      1.0,
+      10.0,
+      100.0
+    ],
+    "quadrature": "Simpson 8192 intervals, theta-transformed"
+  },
+  "metric": "ds^2=-c^2 dt^2+dr^2/(1-b(r)/r)+r^2 dOmega^2; b(r)=r0^(n+1)/r^n; n>=0",
+  "assumptions": [
+    "Relatividade geral classica 4D, esfericamente simetrica, estatica e Phi=0; duas regioes assintoticas coladas na garganta.",
+    "Tensor T requerido pela geometria calculado pelas equacoes de Einstein; nenhuma fonte fisica foi construida.",
+    "Integral de linha propria I nao e energia total, nao e integral volumetrica de Visser e nao e ANEC afim invariante.",
+    "Metrica estatica possui funcao tempo global e NAO contem CTC; bocas defasadas nao modeladas.",
+    "Nenhuma evolucao dinamica, desigualdade quantica, retroacao ou estabilidade foi resolvida."
+  ],
+  "summary": {
+    "cases": 16,
+    "radial_nec_violations": 16,
+    "tangential_nec_violations": 8,
+    "boundary_checks_passed": true,
+    "max_quadrature_relative_error": 8.200608121219396e-12,
+    "ctc_proven": false,
+    "physical_time_travel_demonstrated": false,
+    "quantum_constraints_tested": false,
+    "stability_tested": false
+  },
+  "references": [
+    "https://doi.org/10.1103/PhysRevLett.61.1446",
+    "https://doi.org/10.1103/PhysRevD.53.5496",
+    "https://doi.org/10.1103/PhysRevLett.90.201102",
+    "https://doi.org/10.1103/PhysRevD.46.603"
+  ],
+  "cases": [
+    {
+      "parameters": {
+        "shape_exponent_n": 0.0,
+        "throat_radius_m": 0.1
+      },
+      "geometry": {
+        "shape_function": "b(r)=r0*(r0/r)^n",
+        "redshift_function": "Phi(r)=0",
+        "b_r0_over_r0": 1.0,
+        "b_prime_r0": -0.0,
+        "flare_out_b_prime_lt_1": true,
+        "no_redshift_horizon": true,
+        "asymptotically_flat_b_over_r_to_zero": true,
+        "two_asymptotic_ends_assumed": true
+      },
+      "stress_energy_at_throat_SI": {
+        "epsilon_J_per_m3": -0.0,
+        "radial_pressure_Pa": -4.815453886722422e+44,
+        "tangential_pressure_Pa": 2.407726943361211e+44,
+        "radial_nec_epsilon_plus_pr_J_per_m3": -4.815453886722422e+44,
+        "tangential_nec_epsilon_plus_pt_J_per_m3": 2.407726943361211e+44,
+        "radial_nec_violated": true,
+        "tangential_nec_violated": false
+      },
+      "proper_radial_line_integral": {
+        "definition": "I=2*integral_r0^infinity [(epsilon(r)+pr(r))/sqrt(1-b(r)/r)] dr",
+        "value_J_per_m2": -1.2841210364593125e+44,
+        "beta_analytic": 1.3333333333333333,
+        "beta_simpson_8192": 1.333333333333332,
+        "beta_relative_error": 9.992007221626409e-16,
+        "is_total_energy": false,
+        "is_quantum_inequality_test": false,
+        "is_visser_volume_integral": false
+      },
+      "causality": {
+        "static_time_function_t_exists": true,
+        "closed_timelike_curve_in_this_static_metric": false,
+        "proof_note": "g^tt=-1/c^2 and globally defined t increases along future-directed causal curves; no CTC in the specified static geometry",
+        "time_offset_between_mouths_modeled": false
+      },
+      "stability_checked": false,
+      "quantum_inequalities_checked": false,
+      "physical_feasibility_demonstrated": false
+    },
+    {
+      "parameters": {
+        "shape_exponent_n": 0.0,
+        "throat_radius_m": 1.0
+      },
+      "geometry": {
+        "shape_function": "b(r)=r0*(r0/r)^n",
+        "redshift_function": "Phi(r)=0",
+        "b_r0_over_r0": 1.0,
+        "b_prime_r0": -0.0,
+        "flare_out_b_prime_lt_1": true,
+        "no_redshift_horizon": true,
+        "asymptotically_flat_b_over_r_to_zero": true,
+        "two_asymptotic_ends_assumed": true
+      },
+      "stress_energy_at_throat_SI": {
+        "epsilon_J_per_m3": -0.0,
+        "radial_pressure_Pa": -4.815453886722423e+42,
+        "tangential_pressure_Pa": 2.4077269433612114e+42,
+        "radial_nec_epsilon_plus_pr_J_per_m3": -4.815453886722423e+42,
+        "tangential_nec_epsilon_plus_pt_J_per_m3": 2.4077269433612114e+42,
+        "radial_nec_violated": true,
+        "tangential_nec_violated": false
+      },
+      "proper_radial_line_integral": {
+        "definition": "I=2*integral_r0^infinity [(epsilon(r)+pr(r))/sqrt(1-b(r)/r)] dr",
+        "value_J_per_m2": -1.2841210364593127e+43,
+        "beta_analytic": 1.3333333333333333,
+        "beta_simpson_8192": 1.333333333333332,
+        "beta_relative_error": 9.992007221626409e-16,
+        "is_total_energy": false,
+        "is_quantum_inequality_test": false,
+        "is_visser_volume_integral": false
+      },
+      "causality": {
+        "static_time_function_t_exists": true,
+        "closed_timelike_curve_in_this_static_metric": false,
+        "proof_note": "g^tt=-1/c^2 and globally defined t increases along future-directed causal curves; no CTC in the specified static geometry",
+        "time_offset_between_mouths_modeled": false
+      },
+      "stability_checked": false,
+      "quantum_inequalities_checked": false,
+      "physical_feasibility_demonstrated": false
+    },
+    {
+      "parameters": {
+        "shape_exponent_n": 0.0,
+        "throat_radius_m": 10.0
+      },
+      "geometry": {
+        "shape_function": "b(r)=r0*(r0/r)^n",
+        "redshift_function": "Phi(r)=0",
+        "b_r0_over_r0": 1.0,
+        "b_prime_r0": -0.0,
+        "flare_out_b_prime_lt_1": true,
+        "no_redshift_horizon": true,
+        "asymptotically_flat_b_over_r_to_zero": true,
+        "two_asymptotic_ends_assumed": true
+      },
+      "stress_energy_at_throat_SI": {
+        "epsilon_J_per_m3": -0.0,
+        "radial_pressure_Pa": -4.815453886722422e+40,
+        "tangential_pressure_Pa": 2.407726943361211e+40,
+        "radial_nec_epsilon_plus_pr_J_per_m3": -4.815453886722422e+40,
+        "tangential_nec_epsilon_plus_pt_J_per_m3": 2.407726943361211e+40,
+        "radial_nec_violated": true,
+        "tangential_nec_violated": false
+      },
+      "proper_radial_line_integral": {
+        "definition": "I=2*integral_r0^infinity [(epsilon(r)+pr(r))/sqrt(1-b(r)/r)] dr",
+        "value_J_per_m2": -1.2841210364593127e+42,
+        "beta_analytic": 1.3333333333333333,
+        "beta_simpson_8192": 1.333333333333332,
+        "beta_relative_error": 9.992007221626409e-16,
+        "is_total_energy": false,
+        "is_quantum_inequality_test": false,
+        "is_visser_volume_integral": false
+      },
+      "causality": {
+        "static_time_function_t_exists": true,
+        "closed_timelike_curve_in_this_static_metric": false,
+        "proof_note": "g^tt=-1/c^2 and globally defined t increases along future-directed causal curves; no CTC in the specified static geometry",
+        "time_offset_between_mouths_modeled": false
+      },
+      "stability_checked": false,
+      "quantum_inequalities_checked": false,
+      "physical_feasibility_demonstrated": false
+    },
+    {
+      "parameters": {
+        "shape_exponent_n": 0.0,
+        "throat_radius_m": 100.0
+      },
+      "geometry": {
+        "shape_function": "b(r)=r0*(r0/r)^n",
+        "redshift_function": "Phi(r)=0",
+        "b_r0_over_r0": 1.0,
+        "b_prime_r0": -0.0,
+        "flare_out_b_prime_lt_1": true,
+        "no_redshift_horizon": true,
+        "asymptotically_flat_b_over_r_to_zero": true,
+        "two_asymptotic_ends_assumed": true
+      },
+      "stress_energy_at_throat_SI": {
+        "epsilon_J_per_m3": -0.0,
+        "radial_pressure_Pa": -4.815453886722422e+38,
+        "tangential_pressure_Pa": 2.407726943361211e+38,
+        "radial_nec_epsilon_plus_pr_J_per_m3": -4.815453886722422e+38,
+        "tangential_nec_epsilon_plus_pt_J_per_m3": 2.407726943361211e+38,
+        "radial_nec_violated": true,
+        "tangential_nec_violated": false
+      },
+      "proper_radial_line_integral": {
+        "definition": "I=2*integral_r0^infinity [(epsilon(r)+pr(r))/sqrt(1-b(r)/r)] dr",
+        "value_J_per_m2": -1.2841210364593125e+41,
+        "beta_analytic": 1.3333333333333333,
+        "beta_simpson_8192": 1.333333333333332,
+        "beta_relative_error": 9.992007221626409e-16,
+        "is_total_energy": false,
+        "is_quantum_inequality_test": false,
+        "is_visser_volume_integral": false
+      },
+      "causality": {
+        "static_time_function_t_exists": true,
+        "closed_timelike_curve_in_this_static_metric": false,
+        "proof_note": "g^tt=-1/c^2 and globally defined t increases along future-directed causal curves; no CTC in the specified static geometry",
+        "time_offset_between_mouths_modeled": false
+      },
+      "stability_checked": false,
+      "quantum_inequalities_checked": false,
+      "physical_feasibility_demonstrated": false
+    },
+    {
+      "parameters": {
+        "shape_exponent_n": 1.0,
+        "throat_radius_m": 0.1
+      },
+      "geometry": {
+        "shape_function": "b(r)=r0*(r0/r)^n",
+        "redshift_function": "Phi(r)=0",
+        "b_r0_over_r0": 1.0,
+        "b_prime_r0": -1.0,
+        "flare_out_b_prime_lt_1": true,
+        "no_redshift_horizon": true,
+        "asymptotically_flat_b_over_r_to_zero": true,
+        "two_asymptotic_ends_assumed": true
+      },
+      "stress_energy_at_throat_SI": {
+        "epsilon_J_per_m3": -4.815453886722422e+44,
+        "radial_pressure_Pa": -4.815453886722422e+44,
+        "tangential_pressure_Pa": 4.815453886722422e+44,
+        "radial_nec_epsilon_plus_pr_J_per_m3": -9.630907773444844e+44,
+        "tangential_nec_epsilon_plus_pt_J_per_m3": 0.0,
+        "radial_nec_violated": true,
+        "tangential_nec_violated": false
+      },
+      "proper_radial_line_integral": {
+        "definition": "I=2*integral_r0^infinity [(epsilon(r)+pr(r))/sqrt(1-b(r)/r)] dr",
+        "value_J_per_m2": -1.512819455422758e+44,
+        "beta_analytic": 1.5707963267948968,
+        "beta_simpson_8192": 1.5707963267948941,
+        "beta_relative_error": 1.6962958301138754e-15,
+        "is_total_energy": false,
+        "is_quantum_inequality_test": false,
+        "is_visser_volume_integral": false
+      },
+      "causality": {
+        "static_time_function_t_exists": true,
+        "closed_timelike_curve_in_this_static_metric": false,
+        "proof_note": "g^tt=-1/c^2 and globally defined t increases along future-directed causal curves; no CTC in the specified static geometry",
+        "time_offset_between_mouths_modeled": false
+      },
+      "stability_checked": false,
+      "quantum_inequalities_checked": false,
+      "physical_feasibility_demonstrated": false
+    },
+    {
+      "parameters": {
+        "shape_exponent_n": 1.0,
+        "throat_radius_m": 1.0
+      },
+      "geometry": {
+        "shape_function": "b(r)=r0*(r0/r)^n",
+        "redshift_function": "Phi(r)=0",
+        "b_r0_over_r0": 1.0,
+        "b_prime_r0": -1.0,
+        "flare_out_b_prime_lt_1": true,
+        "no_redshift_horizon": true,
+        "asymptotically_flat_b_over_r_to_zero": true,
+        "two_asymptotic_ends_assumed": true
+      },
+      "stress_energy_at_throat_SI": {
+        "epsilon_J_per_m3": -4.815453886722423e+42,
+        "radial_pressure_Pa": -4.815453886722423e+42,
+        "tangential_pressure_Pa": 4.815453886722423e+42,
+        "radial_nec_epsilon_plus_pr_J_per_m3": -9.630907773444846e+42,
+        "tangential_nec_epsilon_plus_pt_J_per_m3": 0.0,
+        "radial_nec_violated": true,
+        "tangential_nec_violated": false
+      },
+      "proper_radial_line_integral": {
+        "definition": "I=2*integral_r0^infinity [(epsilon(r)+pr(r))/sqrt(1-b(r)/r)] dr",
+        "value_J_per_m2": -1.512819455422758e+43,
+        "beta_analytic": 1.5707963267948968,
+        "beta_simpson_8192": 1.5707963267948941,
+        "beta_relative_error": 1.6962958301138754e-15,
+        "is_total_energy": false,
+        "is_quantum_inequality_test": false,
+        "is_visser_volume_integral": false
+      },
+      "causality": {
+        "static_time_function_t_exists": true,
+        "closed_timelike_curve_in_this_static_metric": false,
+        "proof_note": "g^tt=-1/c^2 and globally defined t increases along future-directed causal curves; no CTC in the specified static geometry",
+        "time_offset_between_mouths_modeled": false
+      },
+      "stability_checked": false,
+      "quantum_inequalities_checked": false,
+      "physical_feasibility_demonstrated": false
+    },
+    {
+      "parameters": {
+        "shape_exponent_n": 1.0,
+        "throat_radius_m": 10.0
+      },
+      "geometry": {
+        "shape_function": "b(r)=r0*(r0/r)^n",
+        "redshift_function": "Phi(r)=0",
+        "b_r0_over_r0": 1.0,
+        "b_prime_r0": -1.0,
+        "flare_out_b_prime_lt_1": true,
+        "no_redshift_horizon": true,
+        "asymptotically_flat_b_over_r_to_zero": true,
+        "two_asymptotic_ends_assumed": true
+      },
+      "stress_energy_at_throat_SI": {
+        "epsilon_J_per_m3": -4.815453886722422e+40,
+        "radial_pressure_Pa": -4.815453886722422e+40,
+        "tangential_pressure_Pa": 4.815453886722422e+40,
+        "radial_nec_epsilon_plus_pr_J_per_m3": -9.630907773444845e+40,
+        "tangential_nec_epsilon_plus_pt_J_per_m3": 0.0,
+        "radial_nec_violated": true,
+        "tangential_nec_violated": false
+      },
+      "proper_radial_line_integral": {
+        "definition": "I=2*integral_r0^infinity [(epsilon(r)+pr(r))/sqrt(1-b(r)/r)] dr",
+        "value_J_per_m2": -1.5128194554227582e+42,
+        "beta_analytic": 1.5707963267948968,
+        "beta_simpson_8192": 1.5707963267948941,
+        "beta_relative_error": 1.6962958301138754e-15,
+        "is_total_energy": false,
+        "is_quantum_inequality_test": false,
+        "is_visser_volume_integral": false
+      },
+      "causality": {
+        "static_time_function_t_exists": true,
+        "closed_timelike_curve_in_this_static_metric": false,
+        "proof_note": "g^tt=-1/c^2 and globally defined t increases along future-directed causal curves; no CTC in the specified static geometry",
+        "time_offset_between_mouths_modeled": false
+      },
+      "stability_checked": false,
+      "quantum_inequalities_checked": false,
+      "physical_feasibility_demonstrated": false
+    },
+    {
+      "parameters": {
+        "shape_exponent_n": 1.0,
+        "throat_radius_m": 100.0
+      },
+      "geometry": {
+        "shape_function": "b(r)=r0*(r0/r)^n",
+        "redshift_function": "Phi(r)=0",
+        "b_r0_over_r0": 1.0,
+        "b_prime_r0": -1.0,
+        "flare_out_b_prime_lt_1": true,
+        "no_redshift_horizon": true,
+        "asymptotically_flat_b_over_r_to_zero": true,
+        "two_asymptotic_ends_assumed": true
+      },
+      "stress_energy_at_throat_SI": {
+        "epsilon_J_per_m3": -4.815453886722422e+38,
+        "radial_pressure_Pa": -4.815453886722422e+38,
+        "tangential_pressure_Pa": 4.815453886722422e+38,
+        "radial_nec_epsilon_plus_pr_J_per_m3": -9.630907773444845e+38,
+        "tangential_nec_epsilon_plus_pt_J_per_m3": 0.0,
+        "radial_nec_violated": true,
+        "tangential_nec_violated": false
+      },
+      "proper_radial_line_integral": {
+        "definition": "I=2*integral_r0^infinity [(epsilon(r)+pr(r))/sqrt(1-b(r)/r)] dr",
+        "value_J_per_m2": -1.512819455422758e+41,
+        "beta_analytic": 1.5707963267948968,
+        "beta_simpson_8192": 1.5707963267948941,
+        "beta_relative_error": 1.6962958301138754e-15,
+        "is_total_energy": false,
+        "is_quantum_inequality_test": false,
+        "is_visser_volume_integral": false
+      },
+      "causality": {
+        "static_time_function_t_exists": true,
+        "closed_timelike_curve_in_this_static_metric": false,
+        "proof_note": "g^tt=-1/c^2 and globally defined t increases along future-directed causal curves; no CTC in the specified static geometry",
+        "time_offset_between_mouths_modeled": false
+      },
+      "stability_checked": false,
+      "quantum_inequalities_checked": false,
+      "physical_feasibility_demonstrated": false
+    },
+    {
+      "parameters": {
+        "shape_exponent_n": 2.0,
+        "throat_radius_m": 0.1
+      },
+      "geometry": {
+        "shape_function": "b(r)=r0*(r0/r)^n",
+        "redshift_function": "Phi(r)=0",
+        "b_r0_over_r0": 1.0,
+        "b_prime_r0": -2.0,
+        "flare_out_b_prime_lt_1": true,
+        "no_redshift_horizon": true,
+        "asymptotically_flat_b_over_r_to_zero": true,
+        "two_asymptotic_ends_assumed": true
+      },
+      "stress_energy_at_throat_SI": {
+        "epsilon_J_per_m3": -9.630907773444844e+44,
+        "radial_pressure_Pa": -4.815453886722422e+44,
+        "tangential_pressure_Pa": 7.223180830083632e+44,
+        "radial_nec_epsilon_plus_pr_J_per_m3": -1.4446361660167265e+45,
+        "tangential_nec_epsilon_plus_pt_J_per_m3": -2.4077269433612113e+44,
+        "radial_nec_violated": true,
+        "tangential_nec_violated": true
+      },
+      "proper_radial_line_integral": {
+        "definition": "I=2*integral_r0^infinity [(epsilon(r)+pr(r))/sqrt(1-b(r)/r)] dr",
+        "value_J_per_m2": -1.6205143845557023e+44,
+        "beta_analytic": 1.6826185263905464,
+        "beta_simpson_8192": 1.6826185263932996,
+        "beta_relative_error": 1.6362181999572516e-12,
+        "is_total_energy": false,
+        "is_quantum_inequality_test": false,
+        "is_visser_volume_integral": false
+      },
+      "causality": {
+        "static_time_function_t_exists": true,
+        "closed_timelike_curve_in_this_static_metric": false,
+        "proof_note": "g^tt=-1/c^2 and globally defined t increases along future-directed causal curves; no CTC in the specified static geometry",
+        "time_offset_between_mouths_modeled": false
+      },
+      "stability_checked": false,
+      "quantum_inequalities_checked": false,
+      "physical_feasibility_demonstrated": false
+    },
+    {
+      "parameters": {
+        "shape_exponent_n": 2.0,
+        "throat_radius_m": 1.0
+      },
+      "geometry": {
+        "shape_function": "b(r)=r0*(r0/r)^n",
+        "redshift_function": "Phi(r)=0",
+        "b_r0_over_r0": 1.0,
+        "b_prime_r0": -2.0,
+        "flare_out_b_prime_lt_1": true,
+        "no_redshift_horizon": true,
+        "asymptotically_flat_b_over_r_to_zero": true,
+        "two_asymptotic_ends_assumed": true
+      },
+      "stress_energy_at_throat_SI": {
+        "epsilon_J_per_m3": -9.630907773444846e+42,
+        "radial_pressure_Pa": -4.815453886722423e+42,
+        "tangential_pressure_Pa": 7.223180830083634e+42,
+        "radial_nec_epsilon_plus_pr_J_per_m3": -1.4446361660167268e+43,
+        "tangential_nec_epsilon_plus_pt_J_per_m3": -2.4077269433612117e+42,
+        "radial_nec_violated": true,
+        "tangential_nec_violated": true
+      },
+      "proper_radial_line_integral": {
+        "definition": "I=2*integral_r0^infinity [(epsilon(r)+pr(r))/sqrt(1-b(r)/r)] dr",
+        "value_J_per_m2": -1.6205143845557024e+43,
+        "beta_analytic": 1.6826185263905464,
+        "beta_simpson_8192": 1.6826185263932996,
+        "beta_relative_error": 1.6362181999572516e-12,
+        "is_total_energy": false,
+        "is_quantum_inequality_test": false,
+        "is_visser_volume_integral": false
+      },
+      "causality": {
+        "static_time_function_t_exists": true,
+        "closed_timelike_curve_in_this_static_metric": false,
+        "proof_note": "g^tt=-1/c^2 and globally defined t increases along future-directed causal curves; no CTC in the specified static geometry",
+        "time_offset_between_mouths_modeled": false
+      },
+      "stability_checked": false,
+      "quantum_inequalities_checked": false,
+      "physical_feasibility_demonstrated": false
+    },
+    {
+      "parameters": {
+        "shape_exponent_n": 2.0,
+        "throat_radius_m": 10.0
+      },
+      "geometry": {
+        "shape_function": "b(r)=r0*(r0/r)^n",
+        "redshift_function": "Phi(r)=0",
+        "b_r0_over_r0": 1.0,
+        "b_prime_r0": -2.0,
+        "flare_out_b_prime_lt_1": true,
+        "no_redshift_horizon": true,
+        "asymptotically_flat_b_over_r_to_zero": true,
+        "two_asymptotic_ends_assumed": true
+      },
+      "stress_energy_at_throat_SI": {
+        "epsilon_J_per_m3": -9.630907773444845e+40,
+        "radial_pressure_Pa": -4.815453886722422e+40,
+        "tangential_pressure_Pa": 7.223180830083634e+40,
+        "radial_nec_epsilon_plus_pr_J_per_m3": -1.4446361660167268e+41,
+        "tangential_nec_epsilon_plus_pt_J_per_m3": -2.4077269433612107e+40,
+        "radial_nec_violated": true,
+        "tangential_nec_violated": true
+      },
+      "proper_radial_line_integral": {
+        "definition": "I=2*integral_r0^infinity [(epsilon(r)+pr(r))/sqrt(1-b(r)/r)] dr",
+        "value_J_per_m2": -1.6205143845557024e+42,
+        "beta_analytic": 1.6826185263905464,
+        "beta_simpson_8192": 1.6826185263932996,
+        "beta_relative_error": 1.6362181999572516e-12,
+        "is_total_energy": false,
+        "is_quantum_inequality_test": false,
+        "is_visser_volume_integral": false
+      },
+      "causality": {
+        "static_time_function_t_exists": true,
+        "closed_timelike_curve_in_this_static_metric": false,
+        "proof_note": "g^tt=-1/c^2 and globally defined t increases along future-directed causal curves; no CTC in the specified static geometry",
+        "time_offset_between_mouths_modeled": false
+      },
+      "stability_checked": false,
+      "quantum_inequalities_checked": false,
+      "physical_feasibility_demonstrated": false
+    },
+    {
+      "parameters": {
+        "shape_exponent_n": 2.0,
+        "throat_radius_m": 100.0
+      },
+      "geometry": {
+        "shape_function": "b(r)=r0*(r0/r)^n",
+        "redshift_function": "Phi(r)=0",
+        "b_r0_over_r0": 1.0,
+        "b_prime_r0": -2.0,
+        "flare_out_b_prime_lt_1": true,
+        "no_redshift_horizon": true,
+        "asymptotically_flat_b_over_r_to_zero": true,
+        "two_asymptotic_ends_assumed": true
+      },
+      "stress_energy_at_throat_SI": {
+        "epsilon_J_per_m3": -9.630907773444845e+38,
+        "radial_pressure_Pa": -4.815453886722422e+38,
+        "tangential_pressure_Pa": 7.223180830083634e+38,
+        "radial_nec_epsilon_plus_pr_J_per_m3": -1.444636166016727e+39,
+        "tangential_nec_epsilon_plus_pt_J_per_m3": -2.4077269433612104e+38,
+        "radial_nec_violated": true,
+        "tangential_nec_violated": true
+      },
+      "proper_radial_line_integral": {
+        "definition": "I=2*integral_r0^infinity [(epsilon(r)+pr(r))/sqrt(1-b(r)/r)] dr",
+        "value_J_per_m2": -1.6205143845557022e+41,
+        "beta_analytic": 1.6826185263905464,
+        "beta_simpson_8192": 1.6826185263932996,
+        "beta_relative_error": 1.6362181999572516e-12,
+        "is_total_energy": false,
+        "is_quantum_inequality_test": false,
+        "is_visser_volume_integral": false
+      },
+      "causality": {
+        "static_time_function_t_exists": true,
+        "closed_timelike_curve_in_this_static_metric": false,
+        "proof_note": "g^tt=-1/c^2 and globally defined t increases along future-directed causal curves; no CTC in the specified static geometry",
+        "time_offset_between_mouths_modeled": false
+      },
+      "stability_checked": false,
+      "quantum_inequalities_checked": false,
+      "physical_feasibility_demonstrated": false
+    },
+    {
+      "parameters": {
+        "shape_exponent_n": 3.0,
+        "throat_radius_m": 0.1
+      },
+      "geometry": {
+        "shape_function": "b(r)=r0*(r0/r)^n",
+        "redshift_function": "Phi(r)=0",
+        "b_r0_over_r0": 1.0,
+        "b_prime_r0": -3.0,
+        "flare_out_b_prime_lt_1": true,
+        "no_redshift_horizon": true,
+        "asymptotically_flat_b_over_r_to_zero": true,
+        "two_asymptotic_ends_assumed": true
+      },
+      "stress_energy_at_throat_SI": {
+        "epsilon_J_per_m3": -1.4446361660167265e+45,
+        "radial_pressure_Pa": -4.815453886722422e+44,
+        "tangential_pressure_Pa": 9.630907773444844e+44,
+        "radial_nec_epsilon_plus_pr_J_per_m3": -1.9261815546889688e+45,
+        "tangential_nec_epsilon_plus_pt_J_per_m3": -4.815453886722421e+44,
+        "radial_nec_violated": true,
+        "tangential_nec_violated": true
+      },
+      "proper_radial_line_integral": {
+        "definition": "I=2*integral_r0^infinity [(epsilon(r)+pr(r))/sqrt(1-b(r)/r)] dr",
+        "value_J_per_m2": -1.683519632136785e+44,
+        "beta_analytic": 1.7480383695280812,
+        "beta_simpson_8192": 1.7480383695424162,
+        "beta_relative_error": 8.200608121219396e-12,
+        "is_total_energy": false,
+        "is_quantum_inequality_test": false,
+        "is_visser_volume_integral": false
+      },
+      "causality": {
+        "static_time_function_t_exists": true,
+        "closed_timelike_curve_in_this_static_metric": false,
+        "proof_note": "g^tt=-1/c^2 and globally defined t increases along future-directed causal curves; no CTC in the specified static geometry",
+        "time_offset_between_mouths_modeled": false
+      },
+      "stability_checked": false,
+      "quantum_inequalities_checked": false,
+      "physical_feasibility_demonstrated": false
+    },
+    {
+      "parameters": {
+        "shape_exponent_n": 3.0,
+        "throat_radius_m": 1.0
+      },
+      "geometry": {
+        "shape_function": "b(r)=r0*(r0/r)^n",
+        "redshift_function": "Phi(r)=0",
+        "b_r0_over_r0": 1.0,
+        "b_prime_r0": -3.0,
+        "flare_out_b_prime_lt_1": true,
+        "no_redshift_horizon": true,
+        "asymptotically_flat_b_over_r_to_zero": true,
+        "two_asymptotic_ends_assumed": true
+      },
+      "stress_energy_at_throat_SI": {
+        "epsilon_J_per_m3": -1.4446361660167268e+43,
+        "radial_pressure_Pa": -4.815453886722423e+42,
+        "tangential_pressure_Pa": 9.630907773444846e+42,
+        "radial_nec_epsilon_plus_pr_J_per_m3": -1.9261815546889691e+43,
+        "tangential_nec_epsilon_plus_pt_J_per_m3": -4.815453886722422e+42,
+        "radial_nec_violated": true,
+        "tangential_nec_violated": true
+      },
+      "proper_radial_line_integral": {
+        "definition": "I=2*integral_r0^infinity [(epsilon(r)+pr(r))/sqrt(1-b(r)/r)] dr",
+        "value_J_per_m2": -1.6835196321367852e+43,
+        "beta_analytic": 1.7480383695280812,
+        "beta_simpson_8192": 1.7480383695424162,
+        "beta_relative_error": 8.200608121219396e-12,
+        "is_total_energy": false,
+        "is_quantum_inequality_test": false,
+        "is_visser_volume_integral": false
+      },
+      "causality": {
+        "static_time_function_t_exists": true,
+        "closed_timelike_curve_in_this_static_metric": false,
+        "proof_note": "g^tt=-1/c^2 and globally defined t increases along future-directed causal curves; no CTC in the specified static geometry",
+        "time_offset_between_mouths_modeled": false
+      },
+      "stability_checked": false,
+      "quantum_inequalities_checked": false,
+      "physical_feasibility_demonstrated": false
+    },
+    {
+      "parameters": {
+        "shape_exponent_n": 3.0,
+        "throat_radius_m": 10.0
+      },
+      "geometry": {
+        "shape_function": "b(r)=r0*(r0/r)^n",
+        "redshift_function": "Phi(r)=0",
+        "b_r0_over_r0": 1.0,
+        "b_prime_r0": -3.0,
+        "flare_out_b_prime_lt_1": true,
+        "no_redshift_horizon": true,
+        "asymptotically_flat_b_over_r_to_zero": true,
+        "two_asymptotic_ends_assumed": true
+      },
+      "stress_energy_at_throat_SI": {
+        "epsilon_J_per_m3": -1.4446361660167268e+41,
+        "radial_pressure_Pa": -4.815453886722422e+40,
+        "tangential_pressure_Pa": 9.630907773444845e+40,
+        "radial_nec_epsilon_plus_pr_J_per_m3": -1.926181554688969e+41,
+        "tangential_nec_epsilon_plus_pt_J_per_m3": -4.815453886722423e+40,
+        "radial_nec_violated": true,
+        "tangential_nec_violated": true
+      },
+      "proper_radial_line_integral": {
+        "definition": "I=2*integral_r0^infinity [(epsilon(r)+pr(r))/sqrt(1-b(r)/r)] dr",
+        "value_J_per_m2": -1.683519632136785e+42,
+        "beta_analytic": 1.7480383695280812,
+        "beta_simpson_8192": 1.7480383695424162,
+        "beta_relative_error": 8.200608121219396e-12,
+        "is_total_energy": false,
+        "is_quantum_inequality_test": false,
+        "is_visser_volume_integral": false
+      },
+      "causality": {
+        "static_time_function_t_exists": true,
+        "closed_timelike_curve_in_this_static_metric": false,
+        "proof_note": "g^tt=-1/c^2 and globally defined t increases along future-directed causal curves; no CTC in the specified static geometry",
+        "time_offset_between_mouths_modeled": false
+      },
+      "stability_checked": false,
+      "quantum_inequalities_checked": false,
+      "physical_feasibility_demonstrated": false
+    },
+    {
+      "parameters": {
+        "shape_exponent_n": 3.0,
+        "throat_radius_m": 100.0
+      },
+      "geometry": {
+        "shape_function": "b(r)=r0*(r0/r)^n",
+        "redshift_function": "Phi(r)=0",
+        "b_r0_over_r0": 1.0,
+        "b_prime_r0": -3.0,
+        "flare_out_b_prime_lt_1": true,
+        "no_redshift_horizon": true,
+        "asymptotically_flat_b_over_r_to_zero": true,
+        "two_asymptotic_ends_assumed": true
+      },
+      "stress_energy_at_throat_SI": {
+        "epsilon_J_per_m3": -1.444636166016727e+39,
+        "radial_pressure_Pa": -4.815453886722422e+38,
+        "tangential_pressure_Pa": 9.630907773444845e+38,
+        "radial_nec_epsilon_plus_pr_J_per_m3": -1.926181554688969e+39,
+        "tangential_nec_epsilon_plus_pt_J_per_m3": -4.815453886722424e+38,
+        "radial_nec_violated": true,
+        "tangential_nec_violated": true
+      },
+      "proper_radial_line_integral": {
+        "definition": "I=2*integral_r0^infinity [(epsilon(r)+pr(r))/sqrt(1-b(r)/r)] dr",
+        "value_J_per_m2": -1.683519632136785e+41,
+        "beta_analytic": 1.7480383695280812,
+        "beta_simpson_8192": 1.7480383695424162,
+        "beta_relative_error": 8.200608121219396e-12,
+        "is_total_energy": false,
+        "is_quantum_inequality_test": false,
+        "is_visser_volume_integral": false
+      },
+      "causality": {
+        "static_time_function_t_exists": true,
+        "closed_timelike_curve_in_this_static_metric": false,
+        "proof_note": "g^tt=-1/c^2 and globally defined t increases along future-directed causal curves; no CTC in the specified static geometry",
+        "time_offset_between_mouths_modeled": false
+      },
+      "stability_checked": false,
+      "quantum_inequalities_checked": false,
+      "physical_feasibility_demonstrated": false
+    }
+  ]
+}
