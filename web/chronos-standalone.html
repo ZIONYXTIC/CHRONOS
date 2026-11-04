@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="CHRONOS — simulador científico de relatividade, gravidade e cenários temporais hipotéticos" />
+  <title>CHRONOS | Laboratório de Espaço-Tempo</title>
+  <style>
+:root{color-scheme:dark;--bg:#08111a;--panel:#0e1c27;--panel2:#122430;--line:#233846;--text:#e7f1f5;--muted:#95a8b4;--cyan:#66d5d4;--violet:#b39aff;--gold:#e9ba75}*{box-sizing:border-box}html{min-width:300px}body{margin:0;color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:radial-gradient(circle at 85% -5%,#11374455,transparent 36%),var(--bg);line-height:1.5}button,input,select{font:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--cyan);outline-offset:3px} .app-header{height:78px;padding:0 max(26px,calc((100vw - 1190px)/2));border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:13px}.brand .mark{width:36px;height:36px;display:grid;place-items:center;border:1px solid #3b888f;color:#72e0dc;font-weight:700;font-size:21px;transform:rotate(-12deg);border-radius:8px}.brand .mark::first-letter{transform:rotate(12deg)}.brand-name{display:block;letter-spacing:.13em;font-size:19px;font-weight:760}.tiny-dot{color:var(--cyan)}.brand small{display:block;letter-spacing:.16em;font-size:9px;color:var(--muted);margin-top:-4px}.header-right{display:flex;gap:23px;align-items:center}.version,.status{font-size:10px;letter-spacing:.1em;color:var(--muted)}.status{display:flex;gap:8px;align-items:center}.status-light{height:7px;width:7px;border-radius:50%;background:#71dab7;box-shadow:0 0 10px #71dab788}.container{max-width:1190px;margin:0 auto;padding:45px 26px 70px}.intro{margin-bottom:30px;max-width:780px}.eyebrow,.kicker{letter-spacing:.15em;font-weight:700;font-size:10px;color:var(--cyan)}h1{font-weight:650;letter-spacing:-.055em;font-size:clamp(34px,5vw,65px);line-height:1.1;margin:14px 0}h1 span{color:var(--cyan)}.intro p{font-size:15px;line-height:1.75;color:var(--muted);max-width:640px}.notice{background:#102b2e;border:1px solid #2e6264;border-radius:11px;padding:13px 17px;display:flex;align-items:flex-start;gap:13px;margin:27px 0}.notice-icon{color:var(--cyan);font-size:18px}.notice div{display:grid;gap:3px}.notice strong{color:#c5f2ee;font-size:12px}.notice span:last-child{font-size:12px;color:#a9cecc}.tabs{display:flex;border-bottom:1px solid var(--line);gap:30px;overflow-x:auto}.tab{flex-shrink:0;background:none;border:0;border-bottom:2px solid transparent;color:var(--muted);padding:16px 0;text-align:left;font-size:13px;font-weight:600}.tab.active{color:var(--text);border-bottom-color:var(--cyan)}.tab-index{font-size:10px;color:var(--cyan);margin-right:8px}.panel{margin-top:27px}.panel[hidden]{display:none}.section-head{display:flex;justify-content:space-between;align-items:flex-start;gap:18px;margin-bottom:23px}.section-head h2{font-size:23px;margin:7px 0 4px;letter-spacing:-.03em}.section-head p{font-size:13px;color:var(--muted);margin:0;max-width:680px}.pill{font-size:9px;letter-spacing:.07em;font-weight:700;border-radius:25px;padding:7px 10px;white-space:nowrap}.verified{border:1px solid #306c67;color:#89dfcb;background:#17332f}.speculative{border:1px solid #725633;color:#edbb82;background:#33271c}.workspace{display:grid;grid-template-columns:minmax(255px,.83fr) minmax(0,1.7fr);gap:15px}.controls,.visual{padding:22px;background:var(--panel);border:1px solid var(--line);border-radius:13px}.controls{display:flex;flex-direction:column;gap:10px}.controls label{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:12px;font-weight:600;margin:3px 0 0}.controls label output{color:var(--cyan);font-size:11px}.controls input[type=number],.controls select{width:100%;min-height:40px;border:1px solid #2c4452;background:#0b1822;color:var(--text);border-radius:8px;padding:8px 12px;outline-offset:0}.controls input[type=range]{width:100%;margin:6px 0 15px;accent-color:var(--cyan);cursor:pointer}.formula{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:11px;line-height:2.1;color:#a6c5d0;background:#0a1720;border:1px solid #233947;border-radius:9px;padding:13px;margin-top:12px}.metric-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.metric{background:var(--panel2);border:1px solid #26404d;padding:17px;border-radius:9px;min-height:93px;display:flex;flex-direction:column;justify-content:space-between;gap:7px}.metric span{color:var(--muted);font-size:10px;letter-spacing:.07em;font-weight:650}.metric b{font-size:clamp(15px,2.2vw,24px);font-weight:650;letter-spacing:-.03em;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}.metric b.warn{font-size:17px;color:var(--gold)}.chart-title{display:flex;justify-content:space-between;margin-top:25px;color:var(--muted);font-size:10px;font-weight:700;letter-spacing:.08em}.chart-title small{font-size:10px;color:#819baa}.visual svg#v-chart{width:100%;margin-top:9px}.legend{display:flex;gap:25px;justify-content:center;font-size:11px;color:var(--muted)}.swatch{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:7px}.swatch.cyan{background:var(--cyan)}.swatch.violet{background:var(--violet)}.footnote{font-size:11px;color:#849da9;line-height:1.6;margin:14px 3px}.diagram svg{max-width:100%;width:100%;margin-top:14px}.context-note{font-size:12px;color:var(--muted);margin:4px 0}.worm-diagram{display:flex;align-items:center;justify-content:center;margin:28px 0 20px;gap:0}.mouth{width:74px;height:74px;background:radial-gradient(circle,#236065,#112a33);border:2px solid var(--cyan);border-radius:50%;display:flex;align-items:center;justify-content:center;flex-direction:column;font-size:20px;font-weight:700;box-shadow:0 0 30px #3acbc31a;flex-shrink:0}.mouth small{font-weight:400;font-size:9px;color:#a0ccc9}.mouth.second{background:radial-gradient(circle,#514572,#211e38);border-color:var(--violet);box-shadow:0 0 30px #a48bff22}.connector{flex:0 1 260px;text-align:center;color:#a8a4c7;font-size:10px}.beam{margin:9px -6px;height:2px;background:linear-gradient(to right,var(--cyan),var(--violet));position:relative}.beam:after{content:'›';position:absolute;right:45%;top:-14px;color:var(--violet);font-size:22px}.result-note{font-size:12px;border:1px solid #38505a;background:#142832;border-radius:8px;padding:13px;color:#c3dae0;min-height:65px}.result-note.yes{border-color:#66533e;background:#2a241e}.bottom-bar{display:flex;align-items:center;justify-content:space-between;gap:20px;background:#101f2a;border:1px solid var(--line);border-radius:12px;margin-top:24px;padding:15px 19px}.bottom-bar div{display:flex;flex-direction:column;gap:2px}.bottom-bar strong{font-size:11px;letter-spacing:.06em}.bottom-bar span{font-size:11px;color:var(--muted)}.bottom-bar button{background:#72ddda;color:#09202a;border:0;border-radius:7px;padding:12px 18px;font-size:12px;font-weight:750;white-space:nowrap}.bottom-bar button:hover{background:#9cf1e9}footer{text-align:center;font-size:11px;color:#6f8897;padding:0 22px 28px}@media(max-width:850px){.workspace{grid-template-columns:1fr}.header-right .version{display:none}.section-head{flex-direction:column}.container{padding-top:30px}.tabs{gap:20px}}@media(max-width:500px){.app-header{padding:0 18px;height:70px}.container{padding-left:15px;padding-right:15px}.header-right .status{font-size:0}.header-right .status-light{height:8px;width:8px}.controls,.visual{padding:15px}.metric{padding:12px;min-height:82px}.metric span{font-size:9px}.metric b{font-size:17px}.bottom-bar{flex-direction:column;align-items:stretch}.bottom-bar button{width:100%}}
+
+</style>
+</head>
+<body>
+  <header class="app-header">
+    <div class="brand"><div class="mark" aria-hidden="true">C</div><div><span class="brand-name">CHRONOS<span class="tiny-dot">.</span></span><small>LABORATÓRIO DE ESPAÇO-TEMPO</small></div></div>
+    <div class="header-right"><span class="version">PROTOCOLO 001 / v0.1</span><span class="status"><span class="status-light"></span> MOTOR LOCAL ATIVO</span></div>
+  </header>
+  <main class="container">
+    <section class="intro"><div class="eyebrow">PESQUISA COMPUTACIONAL · FÍSICA TEÓRICA</div><h1>Explorando os limites<br><span>do espaço-tempo.</span></h1><p>Três experimentos matemáticos para estudar relatividade, gravitação e hipóteses de viagem ao passado — com resultados reproduzíveis e limitações explícitas.</p></section>
+    <div class="notice"><span class="notice-icon">ⓘ</span><div><strong>Integridade científica</strong><span>Este software não cria viagens no tempo. O terceiro módulo é um modelo cinemático idealizado e não demonstra que buracos de minhoca possam existir, ser construídos ou atravessados.</span></div></div>
+    <nav class="tabs" role="tablist" aria-label="Modelos físicos">
+      <button class="tab active" role="tab" aria-selected="true" data-tab="velocity"><span class="tab-index">01</span> Velocidade relativística</button>
+      <button class="tab" role="tab" aria-selected="false" data-tab="gravity"><span class="tab-index">02</span> Dilatação gravitacional</button>
+      <button class="tab" role="tab" aria-selected="false" data-tab="wormhole"><span class="tab-index">03</span> Modelo temporal hipotético</button>
+    </nav>
+
+    <section id="velocity" class="panel active" role="tabpanel">
+      <div class="section-head"><div><span class="kicker">EXPERIMENTO 01</span><h2>Velocidade relativística</h2><p>Compare o tempo próprio de uma nave com o tempo de um referencial inercial externo.</p></div><span class="pill verified">RELATIVIDADE ESTABELECIDA</span></div>
+      <div class="workspace"><div class="controls">
+        <label for="v-beta">Velocidade <output id="v-beta-out">80,0% de c</output></label><input type="range" id="v-beta" min="0" max="99.9" step="0.1" value="80" />
+        <label for="v-years">Duração externa (anos)</label><input type="number" id="v-years" min="0" max="100000" step="1" value="10" />
+        <label for="v-mass">Massa do veículo (kg)</label><input type="number" id="v-mass" min="0.001" max="1000000000000" step="100" value="1000" />
+        <div class="formula">γ = 1 / √(1 − β²)<br>Δτ = Δt / γ<br>E<sub>cin</sub> = (γ − 1)mc²</div>
+      </div><div class="visual">
+        <div class="metric-grid"><div class="metric"><span>FATOR DE LORENTZ</span><b id="v-gamma">1,667×</b></div><div class="metric"><span>TEMPO NA NAVE</span><b id="v-proper">6,00 anos</b></div><div class="metric"><span>TEMPO EXTERNO</span><b id="v-external">10 anos</b></div><div class="metric"><span>ENERGIA CINÉTICA IDEAL</span><b id="v-energy">—</b></div></div>
+        <div class="chart-title"><span>EVOLUÇÃO DO TEMPO</span><small>anos acumulados</small></div><svg id="v-chart" viewBox="0 0 560 245" role="img" aria-label="Gráfico comparando relógios da nave e do referencial externo"></svg><div class="legend"><span><i class="swatch cyan"></i>Referencial externo</span><span><i class="swatch violet"></i>Relógio da nave</span></div>
+      </div></div><p class="footnote">Modelo com velocidade constante. Não inclui aceleração, frenagem, combustível ou efeitos gravitacionais. A energia calculada é apenas a energia cinética final.</p>
+    </section>
+
+    <section id="gravity" class="panel" role="tabpanel" hidden>
+      <div class="section-head"><div><span class="kicker">EXPERIMENTO 02</span><h2>Dilatação gravitacional</h2><p>Compare um relógio estático com outro muito distante de uma fonte esférica de gravidade.</p></div><span class="pill verified">RELATIVIDADE ESTABELECIDA</span></div>
+      <div class="workspace"><div class="controls">
+        <label for="g-object">Corpo gravitacional</label><select id="g-object"><option value="earth">Terra</option><option value="sun">Sol</option><option value="neutron">Estrela de nêutrons (idealizada)</option><option value="blackhole">Buraco negro (10 massas solares)</option></select>
+        <label for="g-height">Altitude acima do raio de referência <output id="g-height-out">0 km</output></label><input type="range" id="g-height" min="0" max="100000" step="100" value="0" />
+        <label for="g-hours">Horas de um relógio distante</label><input type="number" id="g-hours" value="24" min="0" max="1000000" step="1" />
+        <div class="formula">r<sub>s</sub> = 2GM / c²<br>dτ/dt = √(1 − r<sub>s</sub>/r)</div>
+      </div><div class="visual"><div class="metric-grid"><div class="metric"><span>RAIO DE SCHWARZSCHILD</span><b id="g-rs">—</b></div><div class="metric"><span>FATOR DO RELÓGIO</span><b id="g-factor">—</b></div><div class="metric"><span>TEMPO LOCAL</span><b id="g-local">—</b></div><div class="metric"><span>DIFERENÇA ACUMULADA</span><b id="g-diff">—</b></div></div>
+      <div class="diagram"><svg viewBox="0 0 560 220" role="img" aria-label="Esquema de um corpo gravitacional e observadores com relógios"><defs><radialGradient id="sphere" cx="30%" cy="28%"><stop stop-color="#53b9cf"/><stop offset="1" stop-color="#12354a"/></radialGradient></defs><circle cx="185" cy="115" r="73" fill="url(#sphere)"/><circle cx="185" cy="115" r="98" fill="none" stroke="#4ed4cf" stroke-dasharray="5 8" opacity=".28"/><line x1="275" y1="110" x2="405" y2="55" stroke="#60dbc9" stroke-dasharray="5 6"/><circle cx="275" cy="110" r="7" fill="#6ee5d3"/><circle cx="405" cy="55" r="7" fill="#c8adff"/><text x="185" y="118" text-anchor="middle" fill="#d2eef9" font-size="16" id="g-body-label">Terra</text><text x="286" y="142" fill="#6ee5d3" font-size="12">Relógio próximo</text><text x="414" y="45" fill="#ccb8ff" font-size="12">Relógio distante</text><text x="405" y="66" fill="#859cae" font-size="10">(infinito idealizado)</text></svg></div><p id="g-description" class="context-note">Modelo de campo gravitacional esférico não rotativo.</p>
+      </div></div><p class="footnote">Solução exterior de Schwarzschild, para observadores estáticos e r &gt; r_s. Não descreve o interior de corpos, órbitas livres ou a região no horizonte. As simplificações omitidas são relevantes para a Terra, o Sol e estrelas reais.</p>
+    </section>
+
+    <section id="wormhole" class="panel" role="tabpanel" hidden>
+      <div class="section-head"><div><span class="kicker">EXPERIMENTO 03</span><h2>Defasagem temporal entre duas entradas</h2><p>Explore apenas a condição cinemática de um cenário hipotético de buraco de minhoca com entradas sincronizadas e posteriormente defasadas.</p></div><span class="pill speculative">HIPÓTESE NÃO DEMONSTRADA</span></div>
+      <div class="workspace"><div class="controls">
+        <label for="w-beta">Velocidade idealizada da entrada B <output id="w-beta-out">80% de c</output></label><input type="range" id="w-beta" min="0" max="99.9" step="0.1" value="80" />
+        <label for="w-years">Duração externa (anos)</label><input type="number" id="w-years" min="0" max="100000" value="10" step="1" />
+        <label for="w-distance">Separação final entre entradas (anos-luz)</label><input type="number" id="w-distance" min="0" max="100000" value="1" step="0.1" />
+        <label for="w-transit">Tempo de travessia interno (anos)</label><input type="number" id="w-transit" min="0" max="100000" value="0.01" step="0.01" />
+        <label for="w-throat">Raio da garganta (metros)</label><input type="number" id="w-throat" min="0.001" max="10000000" value="1" step="0.1" />
+        <div class="formula">Δt = T (1 − √(1 − β²))<br>Margem = Δt − L/c − t<sub>túnel</sub><br>ε + p<sub>r</sub> = −c⁴/(4πGr₀²)</div>
+      </div><div class="visual"><div class="metric-grid"><div class="metric"><span>DEFASAGEM ENTRE ENTRADAS</span><b id="w-offset">—</b></div><div class="metric"><span>MARGEM CINEMÁTICA</span><b id="w-margin">—</b></div><div class="metric"><span>ε + pᵣ NA GARGANTA</span><b id="w-nec">—</b></div><div class="metric"><span>VIABILIDADE FÍSICA</span><b class="warn">NÃO DEMONSTRADA</b></div></div>
+      <div class="worm-diagram"><div class="mouth">A <small>entrada A</small></div><div class="connector"><span>atalho hipotético</span><div class="beam"></div></div><div class="mouth second">B <small>entrada B</small></div></div><div id="w-result" class="result-note" aria-live="polite"></div>
+      </div></div><p class="footnote">A condição Δt &gt; L/c + t_túnel é necessária apenas neste cenário idealizado. Ela não comprova a existência de uma curva temporal fechada em um espaço-tempo autocoerente, nem a formação, estabilidade, fonte de energia ou atravessabilidade do túnel. O termo ε + pᵣ é local e depende da métrica escolhida; não é energia total de construção.</p>
+    </section>
+    <div class="bottom-bar"><div><strong>CHRONOS / LABORATÓRIO LOCAL</strong><span>Resultados calculados no seu navegador. Nenhum dado enviado a servidores.</span></div><button id="export-btn">Exportar experimento JSON ↗</button></div>
+  </main>
+  <footer>© 2026 · CHRONOS — Pesquisa exploratória. Nenhuma simulação representa uma demonstração de viagem ao passado.</footer>
+  <script>
+/* CHRONOS standalone scientific model functions. All inputs in SI/conventional units. */
+const ChronosPhysics = (() => {
+  'use strict';
+  const C = 299792458;
+  const G = 6.67430e-11;
+  const M_SUN = 1.98847e30;
+  const M_EARTH = 5.9722e24;
+  const R_EARTH = 6371000;
+  const R_SUN = 696340000;
+  const finiteNonnegative = (x, label, zero = true) => {
+    if (!Number.isFinite(x) || x < 0 || (!zero && x === 0)) {
+      throw new RangeError(`${label} deve ser ${zero ? 'não negativo' : 'positivo'} e finito`);
+    }
+    return x;
+  };
+  function gamma(beta) {
+    finiteNonnegative(beta, 'beta');
+    if (beta >= 1) throw new RangeError('beta precisa ser menor que 1 para matéria');
+    return 1 / Math.sqrt((1-beta) * (1+beta));
+  }
+  function relativity(beta, externalYears, massKg) {
+    finiteNonnegative(externalYears, 'externalYears');
+    finiteNonnegative(massKg, 'massKg', false);
+    const g = gamma(beta);
+    return {
+      gamma: g,
+      properYears: externalYears / g,
+      kineticEnergyJ: (g - 1) * massKg * C*C,
+      speedMps: beta * C
+    };
+  }
+  function rs(massKg) {
+    finiteNonnegative(massKg, 'massKg', false);
+    return 2*G*massKg/(C*C);
+  }
+  function gravity(massKg, radiusM, distantHours) {
+    finiteNonnegative(radiusM, 'radiusM', false);
+    finiteNonnegative(distantHours, 'distantHours');
+    const schwarzschildRadius = rs(massKg);
+    if (radiusM <= schwarzschildRadius) throw new RangeError('raio deve exceder r_s');
+    const clockRate = Math.sqrt(1-schwarzschildRadius/radiusM);
+    return {
+      schwarzschildRadius,
+      clockRate,
+      localHours: distantHours*clockRate,
+      lostSeconds: distantHours*3600*(1-clockRate)
+    };
+  }
+  function throatNEC(r0) {
+    finiteNonnegative(r0, 'r0', false);
+    return -Math.pow(C,4)/(4*Math.PI*G*r0*r0);
+  }
+  function wormhole(beta, externalYears, distanceLY, transitYears, throatRadius) {
+    finiteNonnegative(externalYears, 'externalYears');
+    finiteNonnegative(distanceLY, 'distanceLY');
+    finiteNonnegative(transitYears, 'transitYears');
+    const offsetYears = externalYears*(1-1/gamma(beta));
+    const marginYears = offsetYears-distanceLY-transitYears;
+    return {
+      offsetYears, marginYears,
+      outerMinYears: distanceLY,
+      transitYears,
+      timingInequality: marginYears > 0,
+      necJm3: throatNEC(throatRadius),
+      feasibility: 'NAO_DEMONSTRADA'
+    };
+  }
+  const PRESETS = {
+    earth: { label: 'Terra', mass: M_EARTH, radius: R_EARTH, description: 'Superfície média; rotação e achatamento desprezados.' },
+    sun: { label: 'Sol', mass: M_SUN, radius: R_SUN, description: 'Modelo esférico exterior ao raio solar aproximado.' },
+    neutron: { label: 'Estrela de nêutrons', mass: 1.4*M_SUN, radius: 12000, description: 'Estrela idealizada não rotativa: 1,4 massas solares e raio de 12 km.' },
+    blackhole: { label: 'Buraco negro', mass: 10*M_SUN, radius: 1.5*rs(10*M_SUN), description: 'Observador estático hipotético em 1,5 vezes o raio de Schwarzschild. Não é superfície do objeto.' }
+  };
+  return Object.freeze({ C, G, PRESETS, gamma, relativity, rs, gravity, throatNEC, wormhole });
+})();
+if (typeof module !== 'undefined' && module.exports) module.exports = ChronosPhysics;
+if (typeof window !== 'undefined') window.ChronosPhysics = ChronosPhysics;
+
+</script><script>
+(function () {
+  'use strict';
+  const P = window.ChronosPhysics;
+  if (!P) throw new Error('Motor físico não carregado');
+  const $ = (id) => document.getElementById(id);
+  const format = (n, digits = 3) => Number(n).toLocaleString('pt-BR', {maximumFractionDigits: digits});
+  const exp = (n, decimals = 3) => n.toExponential(decimals).replace('e+', ' × 10^').replace('e-', ' × 10^-');
+  const compact = (n, unit) => `${format(n, 4)} ${unit}`;
+  const positiveNumber = (id) => Number($(id).value);
+  let active = 'velocity';
+  let currentResult = null;
+
+  function showError(error) {
+    const panel = $(active);
+    const el = panel.querySelector('.visual');
+    if (el) el.setAttribute('data-error', error.message);
+    console.error(error);
+  }
+  function lineChart(externalYears, properYears) {
+    const svg = $('v-chart');
+    const ns = 'http://www.w3.org/2000/svg';
+    svg.replaceChildren();
+    const append = (tag, props, text) => {
+      const node = document.createElementNS(ns,tag);
+      for (const [k,v] of Object.entries(props)) node.setAttribute(k,v);
+      if (text != null) node.textContent=text;
+      svg.appendChild(node);
+      return node;
+    };
+    const left=43, right=525, top=18, bottom=207;
+    for (let i=0;i<=4;i++) {
+      const y=bottom-(bottom-top)*i/4;
+      append('line',{x1:left,y1:y,x2:right,y2:y,stroke:'#2a424f','stroke-width':'1'});
+      append('text',{x:32,y:y+4,'text-anchor':'end',fill:'#879ba8','font-size':'11'},format(externalYears*i/4,1));
+    }
+    for (let i=0;i<=5;i++) {
+      const x=left+(right-left)*i/5;
+      append('line',{x1:x,y1:top,x2:x,y2:bottom,stroke:'#1d3542','stroke-width':'1'});
+      append('text',{x,y:231,'text-anchor':'middle',fill:'#879ba8','font-size':'11'},format(externalYears*i/5,1));
+    }
+    const endX=right;
+    const frac=externalYears===0?0:properYears/externalYears;
+    append('line',{x1:left,y1:bottom,x2:endX,y2:top,stroke:'#66d5d4','stroke-width':'2.5'});
+    append('line',{x1:left,y1:bottom,x2:endX,y2:bottom-(bottom-top)*frac,stroke:'#b39aff','stroke-width':'2.5'});
+    append('circle',{cx:endX,cy:top,r:'4',fill:'#66d5d4'});
+    append('circle',{cx:endX,cy:bottom-(bottom-top)*frac,r:'4',fill:'#b39aff'});
+  }
+  function renderVelocity() {
+    const beta=positiveNumber('v-beta')/100, years=positiveNumber('v-years'), mass=positiveNumber('v-mass');
+    const r=P.relativity(beta,years,mass);
+    $('v-beta-out').textContent = `${format(100*beta,1)}% de c`;
+    $('v-gamma').textContent = `${format(r.gamma,4)}×`;
+    $('v-proper').textContent = `${format(r.properYears,4)} anos`;
+    $('v-external').textContent = `${format(years,4)} anos`;
+    $('v-energy').textContent = exp(r.kineticEnergyJ)+' J';
+    lineChart(years,r.properYears);
+    currentResult = {model:'special_relativity',assumptions:['inertial','constant_speed'],input:{beta,years,mass_kg:mass},output:r};
+  }
+  function secondsLabel(sec) {
+    if (sec < 1e-6) return `${format(sec*1e9,3)} ns`;
+    if (sec < 0.001) return `${format(sec*1e6,3)} µs`;
+    if (sec < 1) return `${format(sec*1000,3)} ms`;
+    if (sec < 3600) return `${format(sec,3)} s`;
+    return `${format(sec/3600,4)} horas`;
+  }
+  function renderGravity() {
+    const key=$('g-object').value, p=P.PRESETS[key];
+    const heightKm=positiveNumber('g-height');
+    const hours=positiveNumber('g-hours');
+    const r=P.gravity(p.mass,p.radius+heightKm*1000,hours);
+    $('g-height-out').textContent=`${format(heightKm)} km`;
+    $('g-rs').textContent=r.schwarzschildRadius<1 ? compact(r.schwarzschildRadius*1000,'mm') : r.schwarzschildRadius<1000 ? compact(r.schwarzschildRadius,'m') : compact(r.schwarzschildRadius/1000,'km');
+    $('g-factor').textContent=format(r.clockRate,12);
+    $('g-local').textContent=`${format(r.localHours,9)} h`;
+    $('g-diff').textContent=secondsLabel(r.lostSeconds);
+    $('g-body-label').textContent=p.label;
+    $('g-description').textContent=p.description;
+    currentResult={model:'schwarzschild_static_exterior',assumptions:['nonrotating','spherical','static_observer','exterior_only'],input:{object:key,height_km:heightKm,hours_at_infinity:hours,mass_kg:p.mass,radius_m:p.radius+heightKm*1000},output:r};
+  }
+  function renderWormhole() {
+    const beta=positiveNumber('w-beta')/100, years=positiveNumber('w-years');
+    const distanceLY=positiveNumber('w-distance'), transit=positiveNumber('w-transit'), throat=positiveNumber('w-throat');
+    const r=P.wormhole(beta,years,distanceLY,transit,throat);
+    $('w-beta-out').textContent=`${format(100*beta,1)}% de c`;
+    $('w-offset').textContent=compact(r.offsetYears,'anos');
+    $('w-margin').textContent=compact(r.marginYears,'anos');
+    $('w-nec').textContent=`${exp(r.necJm3,2)} J/m³`;
+    const box=$('w-result');
+    box.classList.toggle('yes',r.timingInequality);
+    box.textContent=r.timingInequality
+      ? 'Condição cinemática idealizada satisfeita. Isso NÃO confirma uma curva temporal fechada física: o túnel e sua identificação temporal foram pressupostos, sem demonstrar origem, estabilidade, atravessabilidade ou consistência quântica.'
+      : 'Condição cinemática idealizada não satisfeita: a defasagem calculada não supera o tempo externo mínimo mais a travessia interna. Nenhuma viagem ao passado é inferida.';
+    currentResult={model:'hypothetical_wormhole_toy',assumptions:['preexisting_traversable_wormhole','timing_identification_imposed','no_backreaction','not_a_ctc_proof'],input:{beta,external_years:years,distance_light_years:distanceLY,transit_years:transit,throat_radius_m:throat},output:r};
+  }
+  const renderers={velocity:renderVelocity,gravity:renderGravity,wormhole:renderWormhole};
+  function redraw() {try{renderers[active]();}catch(error){showError(error);}}
+  document.querySelectorAll('.tab').forEach(tab=>tab.addEventListener('click',()=>{
+    active=tab.dataset.tab;
+    document.querySelectorAll('.tab').forEach(t=>{const on=t===tab;t.classList.toggle('active',on);t.setAttribute('aria-selected',String(on));});
+    document.querySelectorAll('.panel').forEach(p=>{const on=p.id===active;p.classList.toggle('active',on);p.hidden=!on;});
+    redraw();
+  }));
+  document.querySelectorAll('input, select').forEach(el=>el.addEventListener('input',redraw));
+  $('export-btn').addEventListener('click',()=>{
+    if(!currentResult)return;
+    const report={schema:'chronos.experiment.v1',created_at:new Date().toISOString(),software:'CHRONOS 0.1.0',disclaimer:'No evidence of real past travel',...currentResult};
+    const blob=new Blob([JSON.stringify(report,null,2)],{type:'application/json'});
+    const url=URL.createObjectURL(blob);
+    const a=document.createElement('a');a.href=url;a.download=`chronos-${active}-${new Date().toISOString().slice(0,10)}.json`;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),500);
+  });
+  redraw();
+})();
+
+</script>
+</body>
+</html>
