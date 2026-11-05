@@ -7,6 +7,6 @@
 | [003](runs/2026-11-03-null-geodesics-003.md) | 2026-11-03 | Trajetórias nulas radiais | 12 integrações; sem CTC | Métrica estática, sem defasagem global |
 | [004](runs/2026-11-04-global-identification-004.md) | 2026-11-04 | Identificação temporal imposta | 70 de 108 critérios temporais condicionais | Não é solução global de Einstein nem prova de viagem ao passado |
 
-| [005](runs/2026-11-05-schwarzschild-thin-shell-005.md) | 2026-11-05 | Junção Schwarzschild de casca fina | 50 casos; NEC tangencial superficial não negativa em 20; estabilidade radial condicional em 3 | Energia superficial negativa em todos; sem CTC nem limites quânticos verificados |
+| [005](runs/2026-11-05-schwarzschild-thin-shell-005.md) | 2026-11-05 | Junção Schwarzschild de casca fina | 50 casos; NEC tangencial superficial não negativa em 25; estabilidade radial condicional em 3 | Energia superficial negativa em todos; sem CTC nem limites quânticos verificados |
 
 **Interpretação:** as contagens acima usam testes diferentes e não devem ser somadas como se indicassem uma única probabilidade de viagem temporal. Nenhuma rodada produziu curva temporal fechada fisicamente admissível, fonte exótica realizável ou evidência experimental.

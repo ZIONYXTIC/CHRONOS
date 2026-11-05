@@ -19,7 +19,7 @@ A expressão de estabilidade pressupõe conservação superficial, uma equação
 `M=1.98847×10³⁰ kg`, `G=6.67430×10⁻¹¹ SI`, `c=299792458 m/s`, `r_s=2953.339382 m`. `x=[1.01,1.1,1.25,1.49,1.5,1.51,2,3,5,10]`; `η=[-1,0,0.5,1,2]`. **50** configurações calculadas com aritmética IEEE-754 dupla (JavaScript); script independente em Python 3 incluso.
 
 - Casca com densidade superficial negativa: **50/50** (violação da condição de energia fraca).
-- NEC tangencial superficial `σ_E+p_E≥0`: **25/50** (para `1<x≤1,5`); violada em 30/50. O valor em `x=1,5` é zero à precisão numérica.
+- NEC tangencial superficial `σ_E+p_E≥0`: **25/50** (para `1<x≤1,5`); violada em 25/50. O valor em `x=1,5` é zero à precisão numérica.
 - Estabilidade radial linear `V''>0` na grade η prescrita: **3/50**, todos com `η=-1` em `x=3,5,10`; esses três casos têm NEC tangencial negativa. **Nenhuma solução física estável com matéria quântica real foi demonstrada.**
 - CTCs integradas ou demonstradas: **0**; a identificação não possui defasagem temporal.
 

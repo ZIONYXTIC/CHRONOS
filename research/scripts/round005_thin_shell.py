@@ -15,8 +15,8 @@ for x in xs:
         rows.append(dict(x=x,eta=eta,nec=S+P,nec_pass=(S+P)>=-1e-14,
                          sigma=S,p=P,Vpp=vpp,stable=vpp>0))
 assert len(rows)==50
-assert sum(r["nec_pass"] for r in rows)==20
+assert sum(r["nec_pass"] for r in rows)==25
 assert sum(r["stable"] for r in rows)==3
 assert all(r["sigma"]<0 for r in rows)
 assert abs(next(r["nec"] for r in rows if r["x"]==1.5))<1e-12
-print(json.dumps({"rs_m":rs,"cases":len(rows),"NEC_nonnegative":20,"radial_stable":3,"rows":rows},indent=2))
+print(json.dumps({"rs_m":rs,"cases":len(rows),"NEC_nonnegative":25,"radial_stable":3,"rows":rows},indent=2))
