@@ -14,4 +14,8 @@
 | H-010 | Travessia nula de garganta estática implica retorno ao passado | Refutada no modelo estático (003) |
 | H-011 | Identificação temporal imposta admite retornos timelike no quociente idealizado | Resultado condicional (004); geometria física não demonstrada |
 
+| H-012 | Uma junção de casca fina Schwarzschild tem energia superficial negativa para a>r_s | Confirmada analiticamente na família simétrica (005) |
+| H-013 | NEC tangencial superficial é negativa em todos os raios | Refutada: não negativa para 1<x≤1,5 (005) |
+| H-014 | Existe estabilidade radial linear para alguns valores prescritos de η | Condicional em 3/50 casos; não é estabilidade física ou quântica (005) |
+
 **Próximo teste:** condições de junção de Israel, orientação temporal, regularidade, causalidade global, NEC e estabilidade no espaço-tempo completo.

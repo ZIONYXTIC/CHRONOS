@@ -6,4 +6,6 @@
 - Ford & Roman (1996). *Quantum Field Theory Constrains Traversable Wormhole Geometries*. DOI: https://doi.org/10.1103/PhysRevD.53.5496
 - Kay, Radzikowski & Wald (1997). *Quantum field theory on spacetimes with a compactly generated Cauchy horizon*. DOI: https://doi.org/10.1007/s002200050042
 
+- Poisson & Visser (1995). *Thin-shell wormholes: Linearization stability*. DOI: https://doi.org/10.1103/PhysRevD.52.7318
+
 As citações fornecem contexto teórico; não validam a realização física das identificações temporais simuladas.
