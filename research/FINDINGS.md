@@ -10,3 +10,5 @@
 | [005](runs/2026-11-05-schwarzschild-thin-shell-005.md) | 2026-11-05 | Junção Schwarzschild de casca fina | 50 casos; NEC tangencial superficial não negativa em 25; estabilidade radial condicional em 3 | Energia superficial negativa em todos; sem CTC nem limites quânticos verificados |
 
 **Interpretação:** as contagens acima usam testes diferentes e não devem ser somadas como se indicassem uma única probabilidade de viagem temporal. Nenhuma rodada produziu curva temporal fechada fisicamente admissível, fonte exótica realizável ou evidência experimental.
+
+| [006](runs/2026-11-06-asymmetric-schwarzschild-shell-006.md) | 2026-11-06 | Junção Schwarzschild assimétrica e conservação | 32 casos; 11 com NEC tangencial não negativa; conservação residual ≤ 2.243e-9 | Energia superficial negativa em todos; sem CTC, estabilidade ou limites quânticos |

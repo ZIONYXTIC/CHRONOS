@@ -19,3 +19,7 @@
 | H-014 | Existe estabilidade radial linear para alguns valores prescritos de η | Condicional em 3/50 casos; não é estabilidade física ou quântica (005) |
 
 **Próximo teste:** condições de junção de Israel, orientação temporal, regularidade, causalidade global, NEC e estabilidade no espaço-tempo completo.
+
+| H-015 | Junções Schwarzschild assimétricas de casca fina têm energia superficial negativa para a>max(r_s1,r_s2) | Confirmada analiticamente; 32/32 na grade (006) |
+| H-016 | A assimetria de massas preserva NEC tangencial não negativa em todos os raios | Refutada: somente 11/32 casos na grade (006) |
+| H-017 | Conservação estática x dS/dx+2(S+P)=0 para massas fixas e sem fluxo | Verificada numericamente, erro finito ≤ 2.243e-9 (006) |

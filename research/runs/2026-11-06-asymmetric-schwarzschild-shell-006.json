@@ -1,0 +1,336 @@
+{
+  "run_id": "2026-11-06-asymmetric-schwarzschild-shell-006",
+  "date": "2026-11-06",
+  "model": "asymmetric static Schwarzschild thin-shell Israel junction",
+  "evidence": "numerical_model; not a global time-machine geometry",
+  "units": "x=a/rs1, q=rs2/rs1, sigma_dimensionless=G*rs1*sigma_E/c^4, pressure_dimensionless=G*rs1*p_E/c^4",
+  "constants": {
+    "G": 6.6743e-11,
+    "c": 299792458,
+    "solar_mass_kg": 1.98847e+30
+  },
+  "parameters": {
+    "q": [
+      0.25,
+      0.5,
+      0.75,
+      1
+    ],
+    "x": [
+      1.05,
+      1.1,
+      1.25,
+      1.5,
+      2,
+      3,
+      5,
+      10
+    ],
+    "finite_difference_relative_step": 0.00001
+  },
+  "equations": {
+    "f_i": "1-rsi/a",
+    "S": "-(sqrt(f1)+sqrt(f2))/(4*pi*x)",
+    "P": "sum((1-qi/(2*x))/sqrt(fi))/(8*pi*x), q1=1, q2=q",
+    "conservation": "x*dS/dx+2*(S+P)=0 for zero flux and fixed masses"
+  },
+  "summary": {
+    "cases": 32,
+    "nec_tangential_nonnegative": 11,
+    "surface_energy_negative": 32,
+    "max_abs_conservation_residual": 2.2432931068294693e-9,
+    "ctc_demonstrated": 0,
+    "stability_assessed": false,
+    "quantum_inequalities_assessed": false
+  },
+  "rows": [
+    {
+      "q": 0.25,
+      "x": 1.05,
+      "sigma_dimensionless": -0.08269156167176865,
+      "pressure_dimensionless": 0.12920556511213846,
+      "nec_tangential_dimensionless": 0.04651400344036981,
+      "nec_nonnegative": true,
+      "conservation_residual": -1.118273501576894e-9
+    },
+    {
+      "q": 0.25,
+      "x": 1.1,
+      "sigma_dimensionless": -0.08540546639762979,
+      "pressure_dimensionless": 0.10190940817787016,
+      "nec_tangential_dimensionless": 0.016503941780240367,
+      "nec_nonnegative": true,
+      "conservation_residual": -2.45604703241753e-10
+    },
+    {
+      "q": 0.25,
+      "x": 1.25,
+      "sigma_dimensionless": -0.08541150521006123,
+      "pressure_dimensionless": 0.0747350670588036,
+      "nec_tangential_dimensionless": -0.010676438151257628,
+      "nec_nonnegative": false,
+      "conservation_residual": -4.022804311887285e-11
+    },
+    {
+      "q": 0.25,
+      "x": 1.5,
+      "sigma_dimensionless": -0.07905869000670072,
+      "pressure_dimensionless": 0.05726550188923019,
+      "nec_tangential_dimensionless": -0.02179318811747053,
+      "nec_nonnegative": false,
+      "conservation_residual": -7.9349513071314e-12
+    },
+    {
+      "q": 0.25,
+      "x": 2,
+      "sigma_dimensionless": -0.0653538391587456,
+      "pressure_dimensionless": 0.041039889166451474,
+      "nec_tangential_dimensionless": -0.024313949992294123,
+      "nec_nonnegative": false,
+      "conservation_residual": 6.047592981950345e-13
+    },
+    {
+      "q": 0.25,
+      "x": 3,
+      "sigma_dimensionless": -0.04705478728697955,
+      "pressure_dimensionless": 0.026811868358062256,
+      "nec_tangential_dimensionless": -0.020242918928917296,
+      "nec_nonnegative": false,
+      "conservation_residual": 3.1888450213735098e-12
+    },
+    {
+      "q": 0.25,
+      "x": 5,
+      "sigma_dimensionless": -0.02974775586110832,
+      "pressure_dimensionless": 0.01596769301762517,
+      "nec_tangential_dimensionless": -0.01378006284348315,
+      "nec_nonnegative": false,
+      "conservation_residual": 2.1068216615738322e-12
+    },
+    {
+      "q": 0.25,
+      "x": 10,
+      "sigma_dimensionless": -0.015407027537010305,
+      "pressure_dimensionless": 0.007963588342795242,
+      "nec_tangential_dimensionless": -0.007443439194215062,
+      "nec_nonnegative": false,
+      "conservation_residual": 1.3114405394976103e-12
+    },
+    {
+      "q": 0.5,
+      "x": 1.05,
+      "sigma_dimensionless": -0.0713896890131118,
+      "pressure_dimensionless": 0.1308526281507695,
+      "nec_tangential_dimensionless": 0.05946293913765771,
+      "nec_nonnegative": true,
+      "conservation_residual": -1.1259505411365112e-9
+    },
+    {
+      "q": 0.5,
+      "x": 1.1,
+      "sigma_dimensionless": -0.07524124379059469,
+      "pressure_dimensionless": 0.10328236110983247,
+      "nec_tangential_dimensionless": 0.02804111731923778,
+      "nec_nonnegative": true,
+      "conservation_residual": -2.516168939870056e-10
+    },
+    {
+      "q": 0.5,
+      "x": 1.25,
+      "sigma_dimensionless": -0.07778285726160707,
+      "pressure_dimensionless": 0.07558065628831064,
+      "nec_tangential_dimensionless": -0.002202200973296431,
+      "nec_nonnegative": false,
+      "conservation_residual": -4.437350487052072e-11
+    },
+    {
+      "q": 0.5,
+      "x": 1.5,
+      "sigma_dimensionless": -0.07394587203641491,
+      "pressure_dimensionless": 0.05770218867737999,
+      "nec_tangential_dimensionless": -0.01624368335903492,
+      "nec_nonnegative": false,
+      "conservation_residual": -1.0851992915394959e-11
+    },
+    {
+      "q": 0.5,
+      "x": 2,
+      "sigma_dimensionless": -0.06259294084377158,
+      "pressure_dimensionless": 0.04120169630551834,
+      "nec_tangential_dimensionless": -0.021391244538253237,
+      "nec_nonnegative": false,
+      "conservation_residual": -7.909020660612498e-13
+    },
+    {
+      "q": 0.5,
+      "x": 3,
+      "sigma_dimensionless": -0.04587289794256936,
+      "pressure_dimensionless": 0.026854462204316643,
+      "nec_tangential_dimensionless": -0.019018435738252716,
+      "nec_nonnegative": false,
+      "conservation_residual": 2.7496130372561822e-12
+    },
+    {
+      "q": 0.5,
+      "x": 5,
+      "sigma_dimensionless": -0.029334014499689653,
+      "pressure_dimensionless": 0.015976120529987023,
+      "nec_tangential_dimensionless": -0.01335789396970263,
+      "nec_nonnegative": false,
+      "conservation_residual": 2.0326032523776405e-12
+    },
+    {
+      "q": 0.5,
+      "x": 10,
+      "sigma_dimensionless": -0.015305634312055446,
+      "pressure_dimensionless": 0.007964578160362855,
+      "nec_tangential_dimensionless": -0.007341056151692591,
+      "nec_nonnegative": false,
+      "conservation_residual": 1.1921505449485892e-12
+    },
+    {
+      "q": 0.75,
+      "x": 1.05,
+      "sigma_dimensionless": -0.057048738760297715,
+      "pressure_dimensionless": 0.13653494756813242,
+      "nec_tangential_dimensionless": 0.0794862088078347,
+      "nec_nonnegative": true,
+      "conservation_residual": -1.1466126659254172e-9
+    },
+    {
+      "q": 0.75,
+      "x": 1.1,
+      "sigma_dimensionless": -0.06261932567043459,
+      "pressure_dimensionless": 0.1077012845228026,
+      "nec_tangential_dimensionless": 0.045081958852368015,
+      "nec_nonnegative": true,
+      "conservation_residual": -2.673276600084762e-10
+    },
+    {
+      "q": 0.75,
+      "x": 1.25,
+      "sigma_dimensionless": -0.06873387142027672,
+      "pressure_dimensionless": 0.07793620107817155,
+      "nec_tangential_dimensionless": 0.009202329657894831,
+      "nec_nonnegative": true,
+      "conservation_residual": -5.227013266662084e-11
+    },
+    {
+      "q": 0.75,
+      "x": 1.5,
+      "sigma_dimensionless": -0.06814256291886787,
+      "pressure_dimensionless": 0.058764267958898005,
+      "nec_tangential_dimensionless": -0.00937829495996987,
+      "nec_nonnegative": false,
+      "conservation_residual": -1.4390006547460032e-11
+    },
+    {
+      "q": 0.75,
+      "x": 2,
+      "sigma_dimensionless": -0.05959064244521397,
+      "pressure_dimensionless": 0.04154740607738003,
+      "nec_tangential_dimensionless": -0.01804323636783394,
+      "nec_nonnegative": false,
+      "conservation_residual": -2.0471263573185183e-12
+    },
+    {
+      "q": 0.75,
+      "x": 3,
+      "sigma_dimensionless": -0.044630281787954564,
+      "pressure_dimensionless": 0.026936757896253213,
+      "nec_tangential_dimensionless": -0.01769352389170135,
+      "nec_nonnegative": false,
+      "conservation_residual": 1.7043311206776934e-12
+    },
+    {
+      "q": 0.75,
+      "x": 5,
+      "sigma_dimensionless": -0.028908611602680028,
+      "pressure_dimensionless": 0.01599136313065574,
+      "nec_tangential_dimensionless": -0.012917248472024287,
+      "nec_nonnegative": false,
+      "conservation_residual": 1.653649439603555e-12
+    },
+    {
+      "q": 0.75,
+      "x": 10,
+      "sigma_dimensionless": -0.015202897954888191,
+      "pressure_dimensionless": 0.007966292868539223,
+      "nec_tangential_dimensionless": -0.007236605086348968,
+      "nec_nonnegative": false,
+      "conservation_residual": 1.3027530443299185e-12
+    },
+    {
+      "q": 1,
+      "x": 1.05,
+      "sigma_dimensionless": -0.03307662466870748,
+      "pressure_dimensionless": 0.18192143567789093,
+      "nec_tangential_dimensionless": 0.14884481100918345,
+      "nec_nonnegative": true,
+      "conservation_residual": -2.2432931068294693e-9
+    },
+    {
+      "q": 1,
+      "x": 1.1,
+      "sigma_dimensionless": -0.0436245644434862,
+      "pressure_dimensionless": 0.13087369333045853,
+      "nec_tangential_dimensionless": 0.08724912888697234,
+      "nec_nonnegative": true,
+      "conservation_residual": -4.978571721547809e-10
+    },
+    {
+      "q": 1,
+      "x": 1.25,
+      "sigma_dimensionless": -0.056941003473374156,
+      "pressure_dimensionless": 0.08541150521006127,
+      "nec_tangential_dimensionless": 0.028470501736687116,
+      "nec_nonnegative": true,
+      "conservation_residual": -8.574189969134949e-11
+    },
+    {
+      "q": 1,
+      "x": 1.5,
+      "sigma_dimensionless": -0.0612587661579769,
+      "pressure_dimensionless": 0.061258766157976895,
+      "nec_tangential_dimensionless": -6.938893903907228e-18,
+      "nec_nonnegative": true,
+      "conservation_residual": -2.3939197846267742e-11
+    },
+    {
+      "q": 1,
+      "x": 2,
+      "sigma_dimensionless": -0.056269769759819135,
+      "pressure_dimensionless": 0.04220232731986435,
+      "nec_tangential_dimensionless": -0.014067442439954787,
+      "nec_nonnegative": false,
+      "conservation_residual": -4.931628022619705e-12
+    },
+    {
+      "q": 1,
+      "x": 3,
+      "sigma_dimensionless": -0.04331648895742645,
+      "pressure_dimensionless": 0.027072805598391533,
+      "nec_tangential_dimensionless": -0.016243683359034918,
+      "nec_nonnegative": false,
+      "conservation_residual": 9.441336601412331e-13
+    },
+    {
+      "q": 1,
+      "x": 5,
+      "sigma_dimensionless": -0.02847050173668708,
+      "pressure_dimensionless": 0.016014657226886483,
+      "nec_tangential_dimensionless": -0.012455844509800598,
+      "nec_nonnegative": false,
+      "conservation_residual": 1.5816514764566136e-12
+    },
+    {
+      "q": 1,
+      "x": 10,
+      "sigma_dimensionless": -0.01509876363134611,
+      "pressure_dimensionless": 0.00796879191654378,
+      "nec_tangential_dimensionless": -0.007129971714802331,
+      "nec_nonnegative": false,
+      "conservation_residual": 1.1550413403504933e-12
+    }
+  ]
+}
