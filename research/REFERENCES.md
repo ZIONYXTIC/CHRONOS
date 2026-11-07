@@ -11,3 +11,5 @@
 As citações fornecem contexto teórico; não validam a realização física das identificações temporais simuladas.
 
 - Israel (1966). *Singular hypersurfaces and thin shells in general relativity*. DOI: https://doi.org/10.1007/BF02710419
+
+- Rodada 007 reutiliza as formulações de Israel (1966), Poisson & Visser (1995) e as limitações semiclássicas de Ford & Roman (1996), cujos DOI estão registrados acima. Nenhuma nova fonte experimental foi identificada nesta rodada.

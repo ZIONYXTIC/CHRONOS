@@ -23,3 +23,6 @@
 | H-015 | Junções Schwarzschild assimétricas de casca fina têm energia superficial negativa para a>max(r_s1,r_s2) | Confirmada analiticamente; 32/32 na grade (006) |
 | H-016 | A assimetria de massas preserva NEC tangencial não negativa em todos os raios | Refutada: somente 11/32 casos na grade (006) |
 | H-017 | Conservação estática x dS/dx+2(S+P)=0 para massas fixas e sem fluxo | Verificada numericamente, erro finito ≤ 2.243e-9 (006) |
+
+| H-018 | Casca assimétrica com equação de estado local pode ter V''>0 | Confirmado condicionalmente para 30/192 casos, todos com η negativo (007) |
+| H-019 | A grade com η∈[0,1] apresenta estabilidade radial linear | Refutada nos 96 casos estudados (007); não é teorema geral |

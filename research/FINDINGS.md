@@ -12,3 +12,5 @@
 **Interpretação:** as contagens acima usam testes diferentes e não devem ser somadas como se indicassem uma única probabilidade de viagem temporal. Nenhuma rodada produziu curva temporal fechada fisicamente admissível, fonte exótica realizável ou evidência experimental.
 
 | [006](runs/2026-11-06-asymmetric-schwarzschild-shell-006.md) | 2026-11-06 | Junção Schwarzschild assimétrica e conservação | 32 casos; 11 com NEC tangencial não negativa; conservação residual ≤ 2.243e-9 | Energia superficial negativa em todos; sem CTC, estabilidade ou limites quânticos |
+
+| [007](runs/2026-11-07-asymmetric-shell-linear-stability-007.md) | 2026-11-07 | Estabilidade radial linear de cascas assimétricas | 192 casos; 30 estáveis apenas com η negativo | Energia superficial negativa em todos; sem CTC nem estabilidade quântica |
