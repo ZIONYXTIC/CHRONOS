@@ -1,0 +1,229 @@
+{
+  "run_id": "2026-11-08-casimir-nec-scale-008",
+  "date": "2026-11-08",
+  "evidence": "numerical_model_comparison_not_self_consistent_semiclassical_solution",
+  "python_version": "Python 3 standard library",
+  "constants": {
+    "c_m_s": 299792458,
+    "G_SI": 6.6743e-11,
+    "hbar_J_s": 1.054571817e-34
+  },
+  "model": {
+    "wormhole": "Morris-Thorne b(r)=r0^2/r, Phi=0, NEC at throat = -c^4/(4pi G r0^2)",
+    "casimir": "ideal perfect parallel conducting plates u=-pi^2 hbar c/(720 d^4)",
+    "warning": "Compares magnitudes of different stress-energy contractions; not evidence Casimir plates source the throat; no CTC, backreaction, quantum inequality or dynamical stability checked"
+  },
+  "n": 30,
+  "results": [
+    {
+      "r0_m": 0.000001,
+      "d_m": 1e-9,
+      "required_radial_nec_magnitude_J_m3": 9.630907773444848e+54,
+      "ideal_casimir_energy_magnitude_J_m3": 433375257.48258436,
+      "dimensional_magnitude_ratio": 4.499838101217449e-47
+    },
+    {
+      "r0_m": 0.000001,
+      "d_m": 1e-8,
+      "required_radial_nec_magnitude_J_m3": 9.630907773444848e+54,
+      "ideal_casimir_energy_magnitude_J_m3": 43337.52574825844,
+      "dimensional_magnitude_ratio": 4.49983810121745e-51
+    },
+    {
+      "r0_m": 0.000001,
+      "d_m": 1e-7,
+      "required_radial_nec_magnitude_J_m3": 9.630907773444848e+54,
+      "ideal_casimir_energy_magnitude_J_m3": 4.333752574825845,
+      "dimensional_magnitude_ratio": 4.499838101217451e-55
+    },
+    {
+      "r0_m": 0.000001,
+      "d_m": 0.000001,
+      "required_radial_nec_magnitude_J_m3": 9.630907773444848e+54,
+      "ideal_casimir_energy_magnitude_J_m3": 0.0004333752574825846,
+      "dimensional_magnitude_ratio": 4.499838101217451e-59
+    },
+    {
+      "r0_m": 0.000001,
+      "d_m": 0.00001,
+      "required_radial_nec_magnitude_J_m3": 9.630907773444848e+54,
+      "ideal_casimir_energy_magnitude_J_m3": 4.333752574825843e-8,
+      "dimensional_magnitude_ratio": 4.4998381012174484e-63
+    },
+    {
+      "r0_m": 0.000001,
+      "d_m": 0.0001,
+      "required_radial_nec_magnitude_J_m3": 9.630907773444848e+54,
+      "ideal_casimir_energy_magnitude_J_m3": 4.333752574825843e-12,
+      "dimensional_magnitude_ratio": 4.499838101217449e-67
+    },
+    {
+      "r0_m": 0.001,
+      "d_m": 1e-9,
+      "required_radial_nec_magnitude_J_m3": 9.630907773444845e+48,
+      "ideal_casimir_energy_magnitude_J_m3": 433375257.48258436,
+      "dimensional_magnitude_ratio": 4.4998381012174505e-41
+    },
+    {
+      "r0_m": 0.001,
+      "d_m": 1e-8,
+      "required_radial_nec_magnitude_J_m3": 9.630907773444845e+48,
+      "ideal_casimir_energy_magnitude_J_m3": 43337.52574825844,
+      "dimensional_magnitude_ratio": 4.499838101217451e-45
+    },
+    {
+      "r0_m": 0.001,
+      "d_m": 1e-7,
+      "required_radial_nec_magnitude_J_m3": 9.630907773444845e+48,
+      "ideal_casimir_energy_magnitude_J_m3": 4.333752574825845,
+      "dimensional_magnitude_ratio": 4.499838101217452e-49
+    },
+    {
+      "r0_m": 0.001,
+      "d_m": 0.000001,
+      "required_radial_nec_magnitude_J_m3": 9.630907773444845e+48,
+      "ideal_casimir_energy_magnitude_J_m3": 0.0004333752574825846,
+      "dimensional_magnitude_ratio": 4.499838101217453e-53
+    },
+    {
+      "r0_m": 0.001,
+      "d_m": 0.00001,
+      "required_radial_nec_magnitude_J_m3": 9.630907773444845e+48,
+      "ideal_casimir_energy_magnitude_J_m3": 4.333752574825843e-8,
+      "dimensional_magnitude_ratio": 4.49983810121745e-57
+    },
+    {
+      "r0_m": 0.001,
+      "d_m": 0.0001,
+      "required_radial_nec_magnitude_J_m3": 9.630907773444845e+48,
+      "ideal_casimir_energy_magnitude_J_m3": 4.333752574825843e-12,
+      "dimensional_magnitude_ratio": 4.49983810121745e-61
+    },
+    {
+      "r0_m": 1,
+      "d_m": 1e-9,
+      "required_radial_nec_magnitude_J_m3": 9.630907773444846e+42,
+      "ideal_casimir_energy_magnitude_J_m3": 433375257.48258436,
+      "dimensional_magnitude_ratio": 4.49983810121745e-35
+    },
+    {
+      "r0_m": 1,
+      "d_m": 1e-8,
+      "required_radial_nec_magnitude_J_m3": 9.630907773444846e+42,
+      "ideal_casimir_energy_magnitude_J_m3": 43337.52574825844,
+      "dimensional_magnitude_ratio": 4.499838101217451e-39
+    },
+    {
+      "r0_m": 1,
+      "d_m": 1e-7,
+      "required_radial_nec_magnitude_J_m3": 9.630907773444846e+42,
+      "ideal_casimir_energy_magnitude_J_m3": 4.333752574825845,
+      "dimensional_magnitude_ratio": 4.499838101217452e-43
+    },
+    {
+      "r0_m": 1,
+      "d_m": 0.000001,
+      "required_radial_nec_magnitude_J_m3": 9.630907773444846e+42,
+      "ideal_casimir_energy_magnitude_J_m3": 0.0004333752574825846,
+      "dimensional_magnitude_ratio": 4.499838101217452e-47
+    },
+    {
+      "r0_m": 1,
+      "d_m": 0.00001,
+      "required_radial_nec_magnitude_J_m3": 9.630907773444846e+42,
+      "ideal_casimir_energy_magnitude_J_m3": 4.333752574825843e-8,
+      "dimensional_magnitude_ratio": 4.499838101217449e-51
+    },
+    {
+      "r0_m": 1,
+      "d_m": 0.0001,
+      "required_radial_nec_magnitude_J_m3": 9.630907773444846e+42,
+      "ideal_casimir_energy_magnitude_J_m3": 4.333752574825843e-12,
+      "dimensional_magnitude_ratio": 4.4998381012174496e-55
+    },
+    {
+      "r0_m": 1000,
+      "d_m": 1e-9,
+      "required_radial_nec_magnitude_J_m3": 9.630907773444846e+36,
+      "ideal_casimir_energy_magnitude_J_m3": 433375257.48258436,
+      "dimensional_magnitude_ratio": 4.4998381012174504e-29
+    },
+    {
+      "r0_m": 1000,
+      "d_m": 1e-8,
+      "required_radial_nec_magnitude_J_m3": 9.630907773444846e+36,
+      "ideal_casimir_energy_magnitude_J_m3": 43337.52574825844,
+      "dimensional_magnitude_ratio": 4.499838101217451e-33
+    },
+    {
+      "r0_m": 1000,
+      "d_m": 1e-7,
+      "required_radial_nec_magnitude_J_m3": 9.630907773444846e+36,
+      "ideal_casimir_energy_magnitude_J_m3": 4.333752574825845,
+      "dimensional_magnitude_ratio": 4.499838101217452e-37
+    },
+    {
+      "r0_m": 1000,
+      "d_m": 0.000001,
+      "required_radial_nec_magnitude_J_m3": 9.630907773444846e+36,
+      "ideal_casimir_energy_magnitude_J_m3": 0.0004333752574825846,
+      "dimensional_magnitude_ratio": 4.4998381012174525e-41
+    },
+    {
+      "r0_m": 1000,
+      "d_m": 0.00001,
+      "required_radial_nec_magnitude_J_m3": 9.630907773444846e+36,
+      "ideal_casimir_energy_magnitude_J_m3": 4.333752574825843e-8,
+      "dimensional_magnitude_ratio": 4.49983810121745e-45
+    },
+    {
+      "r0_m": 1000,
+      "d_m": 0.0001,
+      "required_radial_nec_magnitude_J_m3": 9.630907773444846e+36,
+      "ideal_casimir_energy_magnitude_J_m3": 4.333752574825843e-12,
+      "dimensional_magnitude_ratio": 4.49983810121745e-49
+    },
+    {
+      "r0_m": 1000000,
+      "d_m": 1e-9,
+      "required_radial_nec_magnitude_J_m3": 9.630907773444845e+30,
+      "ideal_casimir_energy_magnitude_J_m3": 433375257.48258436,
+      "dimensional_magnitude_ratio": 4.499838101217451e-23
+    },
+    {
+      "r0_m": 1000000,
+      "d_m": 1e-8,
+      "required_radial_nec_magnitude_J_m3": 9.630907773444845e+30,
+      "ideal_casimir_energy_magnitude_J_m3": 43337.52574825844,
+      "dimensional_magnitude_ratio": 4.4998381012174516e-27
+    },
+    {
+      "r0_m": 1000000,
+      "d_m": 1e-7,
+      "required_radial_nec_magnitude_J_m3": 9.630907773444845e+30,
+      "ideal_casimir_energy_magnitude_J_m3": 4.333752574825845,
+      "dimensional_magnitude_ratio": 4.499838101217452e-31
+    },
+    {
+      "r0_m": 1000000,
+      "d_m": 0.000001,
+      "required_radial_nec_magnitude_J_m3": 9.630907773444845e+30,
+      "ideal_casimir_energy_magnitude_J_m3": 0.0004333752574825846,
+      "dimensional_magnitude_ratio": 4.4998381012174526e-35
+    },
+    {
+      "r0_m": 1000000,
+      "d_m": 0.00001,
+      "required_radial_nec_magnitude_J_m3": 9.630907773444845e+30,
+      "ideal_casimir_energy_magnitude_J_m3": 4.333752574825843e-8,
+      "dimensional_magnitude_ratio": 4.49983810121745e-39
+    },
+    {
+      "r0_m": 1000000,
+      "d_m": 0.0001,
+      "required_radial_nec_magnitude_J_m3": 9.630907773444845e+30,
+      "ideal_casimir_energy_magnitude_J_m3": 4.333752574825843e-12,
+      "dimensional_magnitude_ratio": 4.49983810121745e-43
+    }
+  ]
+}
