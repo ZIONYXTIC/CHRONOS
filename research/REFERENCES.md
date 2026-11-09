@@ -1,2 +1,9 @@
-undefined
-- Casimir, H. B. G. (1948), *On the attraction between two perfectly conducting plates*. DOI: https://doi.org/10.1016/S0031-8914(48)80005-8 — expressão ideal de energia de vácuo entre placas; não implica sustentação de buraco de minhoca.
+# CHRONOS — Referências
+- Morris & Thorne (1988), https://doi.org/10.1119/1.15620
+- Morris, Thorne & Yurtsever (1988), https://doi.org/10.1103/PhysRevLett.61.1446
+- Israel (1966), https://doi.org/10.1007/BF02710419
+- Poisson & Visser (1995), https://doi.org/10.1103/PhysRevD.52.7318
+- Ford & Roman (1996), https://doi.org/10.1103/PhysRevD.53.5496 — QI de energia média em Minkowski; não confundir com cálculo renormalizado em espaço curvo.
+- Hawking (1992), https://doi.org/10.1103/PhysRevD.46.603
+- Kay, Radzikowski & Wald (1997), https://doi.org/10.1007/s002200050042
+- Casimir (1948), https://doi.org/10.1016/S0031-8914(48)80005-8

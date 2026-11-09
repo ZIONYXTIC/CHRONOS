@@ -1,0 +1,349 @@
+{
+  "run_id": "2026-11-09-flat-qi-surrogate-009",
+  "date": "2026-11-09",
+  "classification": "numerical conditional flat-space quantum inequality surrogate; not curved-spacetime QFT",
+  "software": "ECMAScript binary64 and independently Python 3.13.5",
+  "constants": {
+    "c_m_s": 299792458,
+    "G_SI": 6.6743e-11,
+    "hbar_J_s": 1.054571817e-34
+  },
+  "model": {
+    "metric": "Morris-Thorne ultrastatic Phi=0, b(r)=r0^2/r",
+    "rho_throat": "-c^4/(8*pi*G*r0^2) J/m^3",
+    "qi_flat": "Lorentzian sampled rho >= -3*hbar/(32*pi^2*c^3*tau^4), free massless scalar, inertial Minkowski worldline",
+    "sampling": "tau=epsilon*r0/c; constant throat density assumed, NOT renormalized tensor calculation"
+  },
+  "parameters": {
+    "radii_m": [
+      1e-30,
+      1e-25,
+      1e-20,
+      1e-15,
+      1e-9,
+      0.001,
+      1,
+      1000
+    ],
+    "epsilons": [
+      0.1,
+      0.01,
+      0.001,
+      0.0001
+    ]
+  },
+  "summary": {
+    "configurations": 32,
+    "exceeds_surrogate": 30,
+    "not_exceeding": 2,
+    "example": {
+      "r0_m": 1,
+      "epsilon": 0.01,
+      "tau_s": 3.335640951981521e-11,
+      "rho_at_throat_J_m3": -4.815453886722423e+42,
+      "qi_bound_abs_J_m3": 3.003090324481439e-20,
+      "ratio_required_to_bound": 1.6034995176356992e+62,
+      "violates_flat_QI_surrogate": true
+    }
+  },
+  "results": [
+    {
+      "r0_m": 1e-30,
+      "epsilon": 0.1,
+      "tau_s": 3.335640951981521e-40,
+      "rho_at_throat_J_m3": -4.815453886722422e+102,
+      "qi_bound_abs_J_m3": 3.003090324481439e+96,
+      "ratio_required_to_bound": 1603499.5176356991,
+      "violates_flat_QI_surrogate": true
+    },
+    {
+      "r0_m": 1e-30,
+      "epsilon": 0.01,
+      "tau_s": 3.3356409519815207e-41,
+      "rho_at_throat_J_m3": -4.815453886722422e+102,
+      "qi_bound_abs_J_m3": 3.00309032448144e+100,
+      "ratio_required_to_bound": 160.34995176356986,
+      "violates_flat_QI_surrogate": true
+    },
+    {
+      "r0_m": 1e-30,
+      "epsilon": 0.001,
+      "tau_s": 3.335640951981521e-42,
+      "rho_at_throat_J_m3": -4.815453886722422e+102,
+      "qi_bound_abs_J_m3": 3.003090324481439e+104,
+      "ratio_required_to_bound": 0.016034995176356988,
+      "violates_flat_QI_surrogate": false
+    },
+    {
+      "r0_m": 1e-30,
+      "epsilon": 0.0001,
+      "tau_s": 3.335640951981521e-43,
+      "rho_at_throat_J_m3": -4.815453886722422e+102,
+      "qi_bound_abs_J_m3": 3.0030903244814387e+108,
+      "ratio_required_to_bound": 0.000001603499517635699,
+      "violates_flat_QI_surrogate": false
+    },
+    {
+      "r0_m": 1e-25,
+      "epsilon": 0.1,
+      "tau_s": 3.3356409519815205e-35,
+      "rho_at_throat_J_m3": -4.8154538867224224e+92,
+      "qi_bound_abs_J_m3": 3.003090324481441e+76,
+      "ratio_required_to_bound": 16034995176356980,
+      "violates_flat_QI_surrogate": true
+    },
+    {
+      "r0_m": 1e-25,
+      "epsilon": 0.01,
+      "tau_s": 3.3356409519815205e-36,
+      "rho_at_throat_J_m3": -4.8154538867224224e+92,
+      "qi_bound_abs_J_m3": 3.0030903244814405e+80,
+      "ratio_required_to_bound": 1603499517635.6982,
+      "violates_flat_QI_surrogate": true
+    },
+    {
+      "r0_m": 1e-25,
+      "epsilon": 0.001,
+      "tau_s": 3.335640951981521e-37,
+      "rho_at_throat_J_m3": -4.8154538867224224e+92,
+      "qi_bound_abs_J_m3": 3.003090324481439e+84,
+      "ratio_required_to_bound": 160349951.7635699,
+      "violates_flat_QI_surrogate": true
+    },
+    {
+      "r0_m": 1e-25,
+      "epsilon": 0.0001,
+      "tau_s": 3.3356409519815206e-38,
+      "rho_at_throat_J_m3": -4.8154538867224224e+92,
+      "qi_bound_abs_J_m3": 3.0030903244814405e+88,
+      "ratio_required_to_bound": 16034.995176356982,
+      "violates_flat_QI_surrogate": true
+    },
+    {
+      "r0_m": 1e-20,
+      "epsilon": 0.1,
+      "tau_s": 3.33564095198152e-30,
+      "rho_at_throat_J_m3": -4.8154538867224235e+82,
+      "qi_bound_abs_J_m3": 3.0030903244814424e+56,
+      "ratio_required_to_bound": 1.6034995176356977e+26,
+      "violates_flat_QI_surrogate": true
+    },
+    {
+      "r0_m": 1e-20,
+      "epsilon": 0.01,
+      "tau_s": 3.3356409519815202e-31,
+      "rho_at_throat_J_m3": -4.8154538867224235e+82,
+      "qi_bound_abs_J_m3": 3.0030903244814418e+60,
+      "ratio_required_to_bound": 1.6034995176356979e+22,
+      "violates_flat_QI_surrogate": true
+    },
+    {
+      "r0_m": 1e-20,
+      "epsilon": 0.001,
+      "tau_s": 3.3356409519815205e-32,
+      "rho_at_throat_J_m3": -4.8154538867224235e+82,
+      "qi_bound_abs_J_m3": 3.00309032448144e+64,
+      "ratio_required_to_bound": 1603499517635699000,
+      "violates_flat_QI_surrogate": true
+    },
+    {
+      "r0_m": 1e-20,
+      "epsilon": 0.0001,
+      "tau_s": 3.3356409519815205e-33,
+      "rho_at_throat_J_m3": -4.8154538867224235e+82,
+      "qi_bound_abs_J_m3": 3.0030903244814403e+68,
+      "ratio_required_to_bound": 160349951763569.88,
+      "violates_flat_QI_surrogate": true
+    },
+    {
+      "r0_m": 1e-15,
+      "epsilon": 0.1,
+      "tau_s": 3.335640951981521e-25,
+      "rho_at_throat_J_m3": -4.815453886722422e+72,
+      "qi_bound_abs_J_m3": 3.003090324481439e+36,
+      "ratio_required_to_bound": 1.603499517635699e+36,
+      "violates_flat_QI_surrogate": true
+    },
+    {
+      "r0_m": 1e-15,
+      "epsilon": 0.01,
+      "tau_s": 3.335640951981521e-26,
+      "rho_at_throat_J_m3": -4.815453886722422e+72,
+      "qi_bound_abs_J_m3": 3.0030903244814393e+40,
+      "ratio_required_to_bound": 1.6034995176356987e+32,
+      "violates_flat_QI_surrogate": true
+    },
+    {
+      "r0_m": 1e-15,
+      "epsilon": 0.001,
+      "tau_s": 3.335640951981521e-27,
+      "rho_at_throat_J_m3": -4.815453886722422e+72,
+      "qi_bound_abs_J_m3": 3.00309032448144e+44,
+      "ratio_required_to_bound": 1.6034995176356984e+28,
+      "violates_flat_QI_surrogate": true
+    },
+    {
+      "r0_m": 1e-15,
+      "epsilon": 0.0001,
+      "tau_s": 3.335640951981521e-28,
+      "rho_at_throat_J_m3": -4.815453886722422e+72,
+      "qi_bound_abs_J_m3": 3.003090324481439e+48,
+      "ratio_required_to_bound": 1.603499517635699e+24,
+      "violates_flat_QI_surrogate": true
+    },
+    {
+      "r0_m": 1e-9,
+      "epsilon": 0.1,
+      "tau_s": 3.335640951981521e-19,
+      "rho_at_throat_J_m3": -4.815453886722422e+60,
+      "qi_bound_abs_J_m3": 3003090324481.439,
+      "ratio_required_to_bound": 1.603499517635699e+48,
+      "violates_flat_QI_surrogate": true
+    },
+    {
+      "r0_m": 1e-9,
+      "epsilon": 0.01,
+      "tau_s": 3.335640951981521e-20,
+      "rho_at_throat_J_m3": -4.815453886722422e+60,
+      "qi_bound_abs_J_m3": 30030903244814400,
+      "ratio_required_to_bound": 1.6034995176356986e+44,
+      "violates_flat_QI_surrogate": true
+    },
+    {
+      "r0_m": 1e-9,
+      "epsilon": 0.001,
+      "tau_s": 3.335640951981521e-21,
+      "rho_at_throat_J_m3": -4.815453886722422e+60,
+      "qi_bound_abs_J_m3": 300309032448143900000,
+      "ratio_required_to_bound": 1.6034995176356989e+40,
+      "violates_flat_QI_surrogate": true
+    },
+    {
+      "r0_m": 1e-9,
+      "epsilon": 0.0001,
+      "tau_s": 3.335640951981521e-22,
+      "rho_at_throat_J_m3": -4.815453886722422e+60,
+      "qi_bound_abs_J_m3": 3.003090324481438e+24,
+      "ratio_required_to_bound": 1.6034995176356995e+36,
+      "violates_flat_QI_surrogate": true
+    },
+    {
+      "r0_m": 0.001,
+      "epsilon": 0.1,
+      "tau_s": 3.3356409519815206e-13,
+      "rho_at_throat_J_m3": -4.8154538867224224e+48,
+      "qi_bound_abs_J_m3": 3.0030903244814402e-12,
+      "ratio_required_to_bound": 1.6034995176356983e+60,
+      "violates_flat_QI_surrogate": true
+    },
+    {
+      "r0_m": 0.001,
+      "epsilon": 0.01,
+      "tau_s": 3.335640951981521e-14,
+      "rho_at_throat_J_m3": -4.8154538867224224e+48,
+      "qi_bound_abs_J_m3": 3.0030903244814384e-8,
+      "ratio_required_to_bound": 1.6034995176356995e+56,
+      "violates_flat_QI_surrogate": true
+    },
+    {
+      "r0_m": 0.001,
+      "epsilon": 0.001,
+      "tau_s": 3.3356409519815205e-15,
+      "rho_at_throat_J_m3": -4.8154538867224224e+48,
+      "qi_bound_abs_J_m3": 0.00030030903244814407,
+      "ratio_required_to_bound": 1.6034995176356982e+52,
+      "violates_flat_QI_surrogate": true
+    },
+    {
+      "r0_m": 0.001,
+      "epsilon": 0.0001,
+      "tau_s": 3.335640951981521e-16,
+      "rho_at_throat_J_m3": -4.8154538867224224e+48,
+      "qi_bound_abs_J_m3": 3.003090324481439,
+      "ratio_required_to_bound": 1.603499517635699e+48,
+      "violates_flat_QI_surrogate": true
+    },
+    {
+      "r0_m": 1,
+      "epsilon": 0.1,
+      "tau_s": 3.3356409519815207e-10,
+      "rho_at_throat_J_m3": -4.815453886722423e+42,
+      "qi_bound_abs_J_m3": 3.00309032448144e-24,
+      "ratio_required_to_bound": 1.6034995176356988e+66,
+      "violates_flat_QI_surrogate": true
+    },
+    {
+      "r0_m": 1,
+      "epsilon": 0.01,
+      "tau_s": 3.335640951981521e-11,
+      "rho_at_throat_J_m3": -4.815453886722423e+42,
+      "qi_bound_abs_J_m3": 3.003090324481439e-20,
+      "ratio_required_to_bound": 1.6034995176356992e+62,
+      "violates_flat_QI_surrogate": true
+    },
+    {
+      "r0_m": 1,
+      "epsilon": 0.001,
+      "tau_s": 3.3356409519815207e-12,
+      "rho_at_throat_J_m3": -4.815453886722423e+42,
+      "qi_bound_abs_J_m3": 3.0030903244814395e-16,
+      "ratio_required_to_bound": 1.603499517635699e+58,
+      "violates_flat_QI_surrogate": true
+    },
+    {
+      "r0_m": 1,
+      "epsilon": 0.0001,
+      "tau_s": 3.3356409519815206e-13,
+      "rho_at_throat_J_m3": -4.815453886722423e+42,
+      "qi_bound_abs_J_m3": 3.0030903244814402e-12,
+      "ratio_required_to_bound": 1.6034995176356987e+54,
+      "violates_flat_QI_surrogate": true
+    },
+    {
+      "r0_m": 1000,
+      "epsilon": 0.1,
+      "tau_s": 3.3356409519815204e-7,
+      "rho_at_throat_J_m3": -4.815453886722423e+36,
+      "qi_bound_abs_J_m3": 3.0030903244814408e-36,
+      "ratio_required_to_bound": 1.6034995176356983e+72,
+      "violates_flat_QI_surrogate": true
+    },
+    {
+      "r0_m": 1000,
+      "epsilon": 0.01,
+      "tau_s": 3.3356409519815205e-8,
+      "rho_at_throat_J_m3": -4.815453886722423e+36,
+      "qi_bound_abs_J_m3": 3.0030903244814404e-32,
+      "ratio_required_to_bound": 1.6034995176356984e+68,
+      "violates_flat_QI_surrogate": true
+    },
+    {
+      "r0_m": 1000,
+      "epsilon": 0.001,
+      "tau_s": 3.3356409519815204e-9,
+      "rho_at_throat_J_m3": -4.815453886722423e+36,
+      "qi_bound_abs_J_m3": 3.0030903244814407e-28,
+      "ratio_required_to_bound": 1.6034995176356982e+64,
+      "violates_flat_QI_surrogate": true
+    },
+    {
+      "r0_m": 1000,
+      "epsilon": 0.0001,
+      "tau_s": 3.3356409519815207e-10,
+      "rho_at_throat_J_m3": -4.815453886722423e+36,
+      "qi_bound_abs_J_m3": 3.00309032448144e-24,
+      "ratio_required_to_bound": 1.6034995176356987e+60,
+      "violates_flat_QI_surrogate": true
+    }
+  ],
+  "limitations": [
+    "QI is flat spacetime, not directly valid for arbitrary curved worldline",
+    "constant density along sampling is assumed",
+    "no quantum state or renormalized stress tensor constructed",
+    "no backreaction, global CTC, boundary matching or stability demonstrated"
+  ],
+  "references": [
+    "https://doi.org/10.1103/PhysRevD.53.5496",
+    "https://doi.org/10.1119/1.15620"
+  ]
+}

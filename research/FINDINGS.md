@@ -1,2 +1,14 @@
-undefined
-| [008](runs/2026-11-08-casimir-nec-scale-008.md) | 2026-11-08 | Escalas NEC radial Morris–Thorne e Casimir ideal | 30 pares; razão dimensional Q de 4.500e-67 a 4.500e-23 | Componentes tensoriais diferentes; sem solução semiclássica autoconsistente, CTC ou estabilidade |
+# CHRONOS — Índice de achados
+| Rodada | Data | Investigação | Resultado e limitação |
+|---|---|---|---|
+| [001](runs/2026-11-01-baseline-001.md) | 2026-11-01 | Defasagem cinemática | 21/27 condições, sem CTC física |
+| [002](runs/2026-11-02-shape-family-002.md) | 2026-11-02 | Família Morris–Thorne | 16/16 NEC radial violada |
+| [003](runs/2026-11-03-null-geodesics-003.md) | 2026-11-03 | Geodésicas nulas | 12 integrações, sem CTC |
+| [004](runs/2026-11-04-global-identification-004.md) | 2026-11-04 | Identificação temporal imposta | 70/108 condições, sem solução global |
+| [005](runs/2026-11-05-schwarzschild-thin-shell-005.md) | 2026-11-05 | Casca simétrica | 50 configurações, 3 estáveis condicionalmente |
+| [006](runs/2026-11-06-asymmetric-schwarzschild-shell-006.md) | 2026-11-06 | Casca assimétrica | 32/32 energia superficial negativa |
+| [007](runs/2026-11-07-asymmetric-shell-linear-stability-007.md) | 2026-11-07 | Estabilidade radial | 30/192 estáveis condicionalmente |
+| [008](runs/2026-11-08-casimir-nec-scale-008.md) | 2026-11-08 | Escala NEC/Casimir | 30 pares, comparação dimensional |
+| [009](runs/2026-11-09-flat-qi-surrogate-009.md) | 2026-11-09 | QI plana, densidade constante hipotética | 30/32 excedem surrogate; **não é QI curva** |
+
+**Nenhuma rodada demonstrou viagem ao passado ou CTC física.** Contagens não são probabilidades.
