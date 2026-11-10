@@ -10,3 +10,5 @@
 - H-009: geometria rotativa fisicamente realizável produz CTC — **não testada**.
 
 **Próximo:** tensor <T_ab>_ren, amostragem em trajetórias timelike curvas e QIs com domínio de validade controlado.
+
+- H-010: mudança de sinal de g_tt em coordenadas rotativas basta para demonstrar CTC — **refutada** por controle negativo plano; 010. Não extrapolar para geometrias rotativas curvas.

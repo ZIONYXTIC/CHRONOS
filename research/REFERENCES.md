@@ -7,3 +7,8 @@
 - Hawking (1992), https://doi.org/10.1103/PhysRevD.46.603
 - Kay, Radzikowski & Wald (1997), https://doi.org/10.1007/s002200050042
 - Casimir (1948), https://doi.org/10.1016/S0031-8914(48)80005-8
+
+## Contexto da rodada 010
+- Hawking (1992), https://doi.org/10.1103/PhysRevD.46.603 — conjectura de proteção cronológica.
+- Morris, Thorne & Yurtsever (1988), https://doi.org/10.1103/PhysRevLett.61.1446 — condições gerais de buracos de minhoca/CTCs.
+- Métrica rotativa de Minkowski: derivada diretamente da transformação Phi=phi+omega*t; não requer fonte bibliográfica para a identidade algébrica.

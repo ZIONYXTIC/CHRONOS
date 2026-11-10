@@ -12,3 +12,4 @@
 | [009](runs/2026-11-09-flat-qi-surrogate-009.md) | 2026-11-09 | QI plana, densidade constante hipotética | 30/32 excedem surrogate; **não é QI curva** |
 
 **Nenhuma rodada demonstrou viagem ao passado ou CTC física.** Contagens não são probabilidades.
+| [010](runs/2026-11-10-rotating-minkowski-causality-010.md) | 2026-11-10 | Minkowski em coordenadas rotativas | 35 casos; 13 com g_tt>0, 0 CTC; sinal de g_tt não prova CTC |\n

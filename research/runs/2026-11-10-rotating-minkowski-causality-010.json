@@ -1,0 +1,787 @@
+{
+  "run_id": "2026-11-10-rotating-minkowski-causality-010",
+  "date": "2026-11-10",
+  "classification": "numerical calculation of rotating coordinates on exactly flat Minkowski; analytic coordinate transformation; not curved rotating spacetime or physical CTC",
+  "software": "ECMAScript IEEE-754 binary64; independently checked with Python 3 in container",
+  "units": "geometrized c=1, radius arbitrary length unit, omega inverse length",
+  "model": {
+    "inertial_coordinates": "T=t, Phi=phi+omega*t, R=r, Z=z",
+    "metric": "ds^2=-(1-omega^2*r^2)dt^2+2*omega*r^2*dt*dphi+dr^2+r^2*dphi^2+dz^2",
+    "g_inverse_tt": -1,
+    "causal_check": "g_phiphi=r^2>0 for r>0, and t=T is global time; periodic phi loops spacelike",
+    "nec": "Minkowski vacuum Einstein tensor=0; T_ab=0, NEC saturated (no negative energy)",
+    "boundary": "local rotating chart of flat Minkowski, periodic phi; no wormhole mouth, no horizon or junction; g_tt=0 is coordinate light cylinder",
+    "stability": "no perturbative matter/wormhole dynamics; flat vacuum exactly stable at background coordinate level only",
+    "quantum": "no renormalized stress tensor or curved-space QI computed; flat Minkowski vacuum not a source of exotic stress"
+  },
+  "parameters": {
+    "omega_inv_length": [
+      0,
+      0.1,
+      0.5,
+      1,
+      2
+    ],
+    "radius_length": [
+      0.25,
+      0.5,
+      1,
+      2,
+      4,
+      8,
+      16
+    ]
+  },
+  "summary": {
+    "configurations": 35,
+    "coordinate_stationary_vector_spacelike": 13,
+    "light_cylinder": 3,
+    "coordinate_stationary_vector_timelike": 19,
+    "closed_phi_circle_timelike": 0,
+    "ctc_demonstrated": 0,
+    "max_null_root_absolute_error": 0,
+    "nec_violations": 0
+  },
+  "results": [
+    {
+      "omega_inv_length": 0,
+      "radius_length": 0.25,
+      "g_tt": -1,
+      "g_tphi": 0,
+      "g_phiphi": 0.0625,
+      "g_inverse_tt": -1,
+      "light_cylinder_indicator": 1,
+      "angular_null_velocities": [
+        -4,
+        4
+      ],
+      "analytic_null_velocities": [
+        -4,
+        4
+      ],
+      "roots_max_abs_error": 0,
+      "coordinate_stationary_vector_spacelike": false,
+      "closed_phi_circle_timelike": false,
+      "flat_riemann_zero_by_coordinate_transform": true
+    },
+    {
+      "omega_inv_length": 0,
+      "radius_length": 0.5,
+      "g_tt": -1,
+      "g_tphi": 0,
+      "g_phiphi": 0.25,
+      "g_inverse_tt": -1,
+      "light_cylinder_indicator": 1,
+      "angular_null_velocities": [
+        -2,
+        2
+      ],
+      "analytic_null_velocities": [
+        -2,
+        2
+      ],
+      "roots_max_abs_error": 0,
+      "coordinate_stationary_vector_spacelike": false,
+      "closed_phi_circle_timelike": false,
+      "flat_riemann_zero_by_coordinate_transform": true
+    },
+    {
+      "omega_inv_length": 0,
+      "radius_length": 1,
+      "g_tt": -1,
+      "g_tphi": 0,
+      "g_phiphi": 1,
+      "g_inverse_tt": -1,
+      "light_cylinder_indicator": 1,
+      "angular_null_velocities": [
+        -1,
+        1
+      ],
+      "analytic_null_velocities": [
+        -1,
+        1
+      ],
+      "roots_max_abs_error": 0,
+      "coordinate_stationary_vector_spacelike": false,
+      "closed_phi_circle_timelike": false,
+      "flat_riemann_zero_by_coordinate_transform": true
+    },
+    {
+      "omega_inv_length": 0,
+      "radius_length": 2,
+      "g_tt": -1,
+      "g_tphi": 0,
+      "g_phiphi": 4,
+      "g_inverse_tt": -1,
+      "light_cylinder_indicator": 1,
+      "angular_null_velocities": [
+        -0.5,
+        0.5
+      ],
+      "analytic_null_velocities": [
+        -0.5,
+        0.5
+      ],
+      "roots_max_abs_error": 0,
+      "coordinate_stationary_vector_spacelike": false,
+      "closed_phi_circle_timelike": false,
+      "flat_riemann_zero_by_coordinate_transform": true
+    },
+    {
+      "omega_inv_length": 0,
+      "radius_length": 4,
+      "g_tt": -1,
+      "g_tphi": 0,
+      "g_phiphi": 16,
+      "g_inverse_tt": -1,
+      "light_cylinder_indicator": 1,
+      "angular_null_velocities": [
+        -0.25,
+        0.25
+      ],
+      "analytic_null_velocities": [
+        -0.25,
+        0.25
+      ],
+      "roots_max_abs_error": 0,
+      "coordinate_stationary_vector_spacelike": false,
+      "closed_phi_circle_timelike": false,
+      "flat_riemann_zero_by_coordinate_transform": true
+    },
+    {
+      "omega_inv_length": 0,
+      "radius_length": 8,
+      "g_tt": -1,
+      "g_tphi": 0,
+      "g_phiphi": 64,
+      "g_inverse_tt": -1,
+      "light_cylinder_indicator": 1,
+      "angular_null_velocities": [
+        -0.125,
+        0.125
+      ],
+      "analytic_null_velocities": [
+        -0.125,
+        0.125
+      ],
+      "roots_max_abs_error": 0,
+      "coordinate_stationary_vector_spacelike": false,
+      "closed_phi_circle_timelike": false,
+      "flat_riemann_zero_by_coordinate_transform": true
+    },
+    {
+      "omega_inv_length": 0,
+      "radius_length": 16,
+      "g_tt": -1,
+      "g_tphi": 0,
+      "g_phiphi": 256,
+      "g_inverse_tt": -1,
+      "light_cylinder_indicator": 1,
+      "angular_null_velocities": [
+        -0.0625,
+        0.0625
+      ],
+      "analytic_null_velocities": [
+        -0.0625,
+        0.0625
+      ],
+      "roots_max_abs_error": 0,
+      "coordinate_stationary_vector_spacelike": false,
+      "closed_phi_circle_timelike": false,
+      "flat_riemann_zero_by_coordinate_transform": true
+    },
+    {
+      "omega_inv_length": 0.1,
+      "radius_length": 0.25,
+      "g_tt": -0.999375,
+      "g_tphi": 0.00625,
+      "g_phiphi": 0.0625,
+      "g_inverse_tt": -1,
+      "light_cylinder_indicator": 0.999375,
+      "angular_null_velocities": [
+        -4.1,
+        3.9
+      ],
+      "analytic_null_velocities": [
+        -4.1,
+        3.9
+      ],
+      "roots_max_abs_error": 0,
+      "coordinate_stationary_vector_spacelike": false,
+      "closed_phi_circle_timelike": false,
+      "flat_riemann_zero_by_coordinate_transform": true
+    },
+    {
+      "omega_inv_length": 0.1,
+      "radius_length": 0.5,
+      "g_tt": -0.9975,
+      "g_tphi": 0.025,
+      "g_phiphi": 0.25,
+      "g_inverse_tt": -1,
+      "light_cylinder_indicator": 0.9975,
+      "angular_null_velocities": [
+        -2.1,
+        1.9
+      ],
+      "analytic_null_velocities": [
+        -2.1,
+        1.9
+      ],
+      "roots_max_abs_error": 0,
+      "coordinate_stationary_vector_spacelike": false,
+      "closed_phi_circle_timelike": false,
+      "flat_riemann_zero_by_coordinate_transform": true
+    },
+    {
+      "omega_inv_length": 0.1,
+      "radius_length": 1,
+      "g_tt": -0.99,
+      "g_tphi": 0.1,
+      "g_phiphi": 1,
+      "g_inverse_tt": -1,
+      "light_cylinder_indicator": 0.99,
+      "angular_null_velocities": [
+        -1.1,
+        0.9
+      ],
+      "analytic_null_velocities": [
+        -1.1,
+        0.9
+      ],
+      "roots_max_abs_error": 0,
+      "coordinate_stationary_vector_spacelike": false,
+      "closed_phi_circle_timelike": false,
+      "flat_riemann_zero_by_coordinate_transform": true
+    },
+    {
+      "omega_inv_length": 0.1,
+      "radius_length": 2,
+      "g_tt": -0.96,
+      "g_tphi": 0.4,
+      "g_phiphi": 4,
+      "g_inverse_tt": -1,
+      "light_cylinder_indicator": 0.96,
+      "angular_null_velocities": [
+        -0.6,
+        0.4
+      ],
+      "analytic_null_velocities": [
+        -0.6,
+        0.4
+      ],
+      "roots_max_abs_error": 0,
+      "coordinate_stationary_vector_spacelike": false,
+      "closed_phi_circle_timelike": false,
+      "flat_riemann_zero_by_coordinate_transform": true
+    },
+    {
+      "omega_inv_length": 0.1,
+      "radius_length": 4,
+      "g_tt": -0.84,
+      "g_tphi": 1.6,
+      "g_phiphi": 16,
+      "g_inverse_tt": -1,
+      "light_cylinder_indicator": 0.84,
+      "angular_null_velocities": [
+        -0.35,
+        0.15
+      ],
+      "analytic_null_velocities": [
+        -0.35,
+        0.15
+      ],
+      "roots_max_abs_error": 0,
+      "coordinate_stationary_vector_spacelike": false,
+      "closed_phi_circle_timelike": false,
+      "flat_riemann_zero_by_coordinate_transform": true
+    },
+    {
+      "omega_inv_length": 0.1,
+      "radius_length": 8,
+      "g_tt": -0.3599999999999999,
+      "g_tphi": 6.4,
+      "g_phiphi": 64,
+      "g_inverse_tt": -1,
+      "light_cylinder_indicator": 0.3599999999999999,
+      "angular_null_velocities": [
+        -0.225,
+        0.024999999999999994
+      ],
+      "analytic_null_velocities": [
+        -0.225,
+        0.024999999999999994
+      ],
+      "roots_max_abs_error": 0,
+      "coordinate_stationary_vector_spacelike": false,
+      "closed_phi_circle_timelike": false,
+      "flat_riemann_zero_by_coordinate_transform": true
+    },
+    {
+      "omega_inv_length": 0.1,
+      "radius_length": 16,
+      "g_tt": 1.5600000000000005,
+      "g_tphi": 25.6,
+      "g_phiphi": 256,
+      "g_inverse_tt": -1,
+      "light_cylinder_indicator": -1.5600000000000005,
+      "angular_null_velocities": [
+        -0.1625,
+        -0.037500000000000006
+      ],
+      "analytic_null_velocities": [
+        -0.1625,
+        -0.037500000000000006
+      ],
+      "roots_max_abs_error": 0,
+      "coordinate_stationary_vector_spacelike": true,
+      "closed_phi_circle_timelike": false,
+      "flat_riemann_zero_by_coordinate_transform": true
+    },
+    {
+      "omega_inv_length": 0.5,
+      "radius_length": 0.25,
+      "g_tt": -0.984375,
+      "g_tphi": 0.03125,
+      "g_phiphi": 0.0625,
+      "g_inverse_tt": -1,
+      "light_cylinder_indicator": 0.984375,
+      "angular_null_velocities": [
+        -4.5,
+        3.5
+      ],
+      "analytic_null_velocities": [
+        -4.5,
+        3.5
+      ],
+      "roots_max_abs_error": 0,
+      "coordinate_stationary_vector_spacelike": false,
+      "closed_phi_circle_timelike": false,
+      "flat_riemann_zero_by_coordinate_transform": true
+    },
+    {
+      "omega_inv_length": 0.5,
+      "radius_length": 0.5,
+      "g_tt": -0.9375,
+      "g_tphi": 0.125,
+      "g_phiphi": 0.25,
+      "g_inverse_tt": -1,
+      "light_cylinder_indicator": 0.9375,
+      "angular_null_velocities": [
+        -2.5,
+        1.5
+      ],
+      "analytic_null_velocities": [
+        -2.5,
+        1.5
+      ],
+      "roots_max_abs_error": 0,
+      "coordinate_stationary_vector_spacelike": false,
+      "closed_phi_circle_timelike": false,
+      "flat_riemann_zero_by_coordinate_transform": true
+    },
+    {
+      "omega_inv_length": 0.5,
+      "radius_length": 1,
+      "g_tt": -0.75,
+      "g_tphi": 0.5,
+      "g_phiphi": 1,
+      "g_inverse_tt": -1,
+      "light_cylinder_indicator": 0.75,
+      "angular_null_velocities": [
+        -1.5,
+        0.5
+      ],
+      "analytic_null_velocities": [
+        -1.5,
+        0.5
+      ],
+      "roots_max_abs_error": 0,
+      "coordinate_stationary_vector_spacelike": false,
+      "closed_phi_circle_timelike": false,
+      "flat_riemann_zero_by_coordinate_transform": true
+    },
+    {
+      "omega_inv_length": 0.5,
+      "radius_length": 2,
+      "g_tt": 0,
+      "g_tphi": 2,
+      "g_phiphi": 4,
+      "g_inverse_tt": -1,
+      "light_cylinder_indicator": 0,
+      "angular_null_velocities": [
+        -1,
+        0
+      ],
+      "analytic_null_velocities": [
+        -1,
+        0
+      ],
+      "roots_max_abs_error": 0,
+      "coordinate_stationary_vector_spacelike": false,
+      "closed_phi_circle_timelike": false,
+      "flat_riemann_zero_by_coordinate_transform": true
+    },
+    {
+      "omega_inv_length": 0.5,
+      "radius_length": 4,
+      "g_tt": 3,
+      "g_tphi": 8,
+      "g_phiphi": 16,
+      "g_inverse_tt": -1,
+      "light_cylinder_indicator": -3,
+      "angular_null_velocities": [
+        -0.75,
+        -0.25
+      ],
+      "analytic_null_velocities": [
+        -0.75,
+        -0.25
+      ],
+      "roots_max_abs_error": 0,
+      "coordinate_stationary_vector_spacelike": true,
+      "closed_phi_circle_timelike": false,
+      "flat_riemann_zero_by_coordinate_transform": true
+    },
+    {
+      "omega_inv_length": 0.5,
+      "radius_length": 8,
+      "g_tt": 15,
+      "g_tphi": 32,
+      "g_phiphi": 64,
+      "g_inverse_tt": -1,
+      "light_cylinder_indicator": -15,
+      "angular_null_velocities": [
+        -0.625,
+        -0.375
+      ],
+      "analytic_null_velocities": [
+        -0.625,
+        -0.375
+      ],
+      "roots_max_abs_error": 0,
+      "coordinate_stationary_vector_spacelike": true,
+      "closed_phi_circle_timelike": false,
+      "flat_riemann_zero_by_coordinate_transform": true
+    },
+    {
+      "omega_inv_length": 0.5,
+      "radius_length": 16,
+      "g_tt": 63,
+      "g_tphi": 128,
+      "g_phiphi": 256,
+      "g_inverse_tt": -1,
+      "light_cylinder_indicator": -63,
+      "angular_null_velocities": [
+        -0.5625,
+        -0.4375
+      ],
+      "analytic_null_velocities": [
+        -0.5625,
+        -0.4375
+      ],
+      "roots_max_abs_error": 0,
+      "coordinate_stationary_vector_spacelike": true,
+      "closed_phi_circle_timelike": false,
+      "flat_riemann_zero_by_coordinate_transform": true
+    },
+    {
+      "omega_inv_length": 1,
+      "radius_length": 0.25,
+      "g_tt": -0.9375,
+      "g_tphi": 0.0625,
+      "g_phiphi": 0.0625,
+      "g_inverse_tt": -1,
+      "light_cylinder_indicator": 0.9375,
+      "angular_null_velocities": [
+        -5,
+        3
+      ],
+      "analytic_null_velocities": [
+        -5,
+        3
+      ],
+      "roots_max_abs_error": 0,
+      "coordinate_stationary_vector_spacelike": false,
+      "closed_phi_circle_timelike": false,
+      "flat_riemann_zero_by_coordinate_transform": true
+    },
+    {
+      "omega_inv_length": 1,
+      "radius_length": 0.5,
+      "g_tt": -0.75,
+      "g_tphi": 0.25,
+      "g_phiphi": 0.25,
+      "g_inverse_tt": -1,
+      "light_cylinder_indicator": 0.75,
+      "angular_null_velocities": [
+        -3,
+        1
+      ],
+      "analytic_null_velocities": [
+        -3,
+        1
+      ],
+      "roots_max_abs_error": 0,
+      "coordinate_stationary_vector_spacelike": false,
+      "closed_phi_circle_timelike": false,
+      "flat_riemann_zero_by_coordinate_transform": true
+    },
+    {
+      "omega_inv_length": 1,
+      "radius_length": 1,
+      "g_tt": 0,
+      "g_tphi": 1,
+      "g_phiphi": 1,
+      "g_inverse_tt": -1,
+      "light_cylinder_indicator": 0,
+      "angular_null_velocities": [
+        -2,
+        0
+      ],
+      "analytic_null_velocities": [
+        -2,
+        0
+      ],
+      "roots_max_abs_error": 0,
+      "coordinate_stationary_vector_spacelike": false,
+      "closed_phi_circle_timelike": false,
+      "flat_riemann_zero_by_coordinate_transform": true
+    },
+    {
+      "omega_inv_length": 1,
+      "radius_length": 2,
+      "g_tt": 3,
+      "g_tphi": 4,
+      "g_phiphi": 4,
+      "g_inverse_tt": -1,
+      "light_cylinder_indicator": -3,
+      "angular_null_velocities": [
+        -1.5,
+        -0.5
+      ],
+      "analytic_null_velocities": [
+        -1.5,
+        -0.5
+      ],
+      "roots_max_abs_error": 0,
+      "coordinate_stationary_vector_spacelike": true,
+      "closed_phi_circle_timelike": false,
+      "flat_riemann_zero_by_coordinate_transform": true
+    },
+    {
+      "omega_inv_length": 1,
+      "radius_length": 4,
+      "g_tt": 15,
+      "g_tphi": 16,
+      "g_phiphi": 16,
+      "g_inverse_tt": -1,
+      "light_cylinder_indicator": -15,
+      "angular_null_velocities": [
+        -1.25,
+        -0.75
+      ],
+      "analytic_null_velocities": [
+        -1.25,
+        -0.75
+      ],
+      "roots_max_abs_error": 0,
+      "coordinate_stationary_vector_spacelike": true,
+      "closed_phi_circle_timelike": false,
+      "flat_riemann_zero_by_coordinate_transform": true
+    },
+    {
+      "omega_inv_length": 1,
+      "radius_length": 8,
+      "g_tt": 63,
+      "g_tphi": 64,
+      "g_phiphi": 64,
+      "g_inverse_tt": -1,
+      "light_cylinder_indicator": -63,
+      "angular_null_velocities": [
+        -1.125,
+        -0.875
+      ],
+      "analytic_null_velocities": [
+        -1.125,
+        -0.875
+      ],
+      "roots_max_abs_error": 0,
+      "coordinate_stationary_vector_spacelike": true,
+      "closed_phi_circle_timelike": false,
+      "flat_riemann_zero_by_coordinate_transform": true
+    },
+    {
+      "omega_inv_length": 1,
+      "radius_length": 16,
+      "g_tt": 255,
+      "g_tphi": 256,
+      "g_phiphi": 256,
+      "g_inverse_tt": -1,
+      "light_cylinder_indicator": -255,
+      "angular_null_velocities": [
+        -1.0625,
+        -0.9375
+      ],
+      "analytic_null_velocities": [
+        -1.0625,
+        -0.9375
+      ],
+      "roots_max_abs_error": 0,
+      "coordinate_stationary_vector_spacelike": true,
+      "closed_phi_circle_timelike": false,
+      "flat_riemann_zero_by_coordinate_transform": true
+    },
+    {
+      "omega_inv_length": 2,
+      "radius_length": 0.25,
+      "g_tt": -0.75,
+      "g_tphi": 0.125,
+      "g_phiphi": 0.0625,
+      "g_inverse_tt": -1,
+      "light_cylinder_indicator": 0.75,
+      "angular_null_velocities": [
+        -6,
+        2
+      ],
+      "analytic_null_velocities": [
+        -6,
+        2
+      ],
+      "roots_max_abs_error": 0,
+      "coordinate_stationary_vector_spacelike": false,
+      "closed_phi_circle_timelike": false,
+      "flat_riemann_zero_by_coordinate_transform": true
+    },
+    {
+      "omega_inv_length": 2,
+      "radius_length": 0.5,
+      "g_tt": 0,
+      "g_tphi": 0.5,
+      "g_phiphi": 0.25,
+      "g_inverse_tt": -1,
+      "light_cylinder_indicator": 0,
+      "angular_null_velocities": [
+        -4,
+        0
+      ],
+      "analytic_null_velocities": [
+        -4,
+        0
+      ],
+      "roots_max_abs_error": 0,
+      "coordinate_stationary_vector_spacelike": false,
+      "closed_phi_circle_timelike": false,
+      "flat_riemann_zero_by_coordinate_transform": true
+    },
+    {
+      "omega_inv_length": 2,
+      "radius_length": 1,
+      "g_tt": 3,
+      "g_tphi": 2,
+      "g_phiphi": 1,
+      "g_inverse_tt": -1,
+      "light_cylinder_indicator": -3,
+      "angular_null_velocities": [
+        -3,
+        -1
+      ],
+      "analytic_null_velocities": [
+        -3,
+        -1
+      ],
+      "roots_max_abs_error": 0,
+      "coordinate_stationary_vector_spacelike": true,
+      "closed_phi_circle_timelike": false,
+      "flat_riemann_zero_by_coordinate_transform": true
+    },
+    {
+      "omega_inv_length": 2,
+      "radius_length": 2,
+      "g_tt": 15,
+      "g_tphi": 8,
+      "g_phiphi": 4,
+      "g_inverse_tt": -1,
+      "light_cylinder_indicator": -15,
+      "angular_null_velocities": [
+        -2.5,
+        -1.5
+      ],
+      "analytic_null_velocities": [
+        -2.5,
+        -1.5
+      ],
+      "roots_max_abs_error": 0,
+      "coordinate_stationary_vector_spacelike": true,
+      "closed_phi_circle_timelike": false,
+      "flat_riemann_zero_by_coordinate_transform": true
+    },
+    {
+      "omega_inv_length": 2,
+      "radius_length": 4,
+      "g_tt": 63,
+      "g_tphi": 32,
+      "g_phiphi": 16,
+      "g_inverse_tt": -1,
+      "light_cylinder_indicator": -63,
+      "angular_null_velocities": [
+        -2.25,
+        -1.75
+      ],
+      "analytic_null_velocities": [
+        -2.25,
+        -1.75
+      ],
+      "roots_max_abs_error": 0,
+      "coordinate_stationary_vector_spacelike": true,
+      "closed_phi_circle_timelike": false,
+      "flat_riemann_zero_by_coordinate_transform": true
+    },
+    {
+      "omega_inv_length": 2,
+      "radius_length": 8,
+      "g_tt": 255,
+      "g_tphi": 128,
+      "g_phiphi": 64,
+      "g_inverse_tt": -1,
+      "light_cylinder_indicator": -255,
+      "angular_null_velocities": [
+        -2.125,
+        -1.875
+      ],
+      "analytic_null_velocities": [
+        -2.125,
+        -1.875
+      ],
+      "roots_max_abs_error": 0,
+      "coordinate_stationary_vector_spacelike": true,
+      "closed_phi_circle_timelike": false,
+      "flat_riemann_zero_by_coordinate_transform": true
+    },
+    {
+      "omega_inv_length": 2,
+      "radius_length": 16,
+      "g_tt": 1023,
+      "g_tphi": 512,
+      "g_phiphi": 256,
+      "g_inverse_tt": -1,
+      "light_cylinder_indicator": -1023,
+      "angular_null_velocities": [
+        -2.0625,
+        -1.9375
+      ],
+      "analytic_null_velocities": [
+        -2.0625,
+        -1.9375
+      ],
+      "roots_max_abs_error": 0,
+      "coordinate_stationary_vector_spacelike": true,
+      "closed_phi_circle_timelike": false,
+      "flat_riemann_zero_by_coordinate_transform": true
+    }
+  ],
+  "comparison": "009 examined 32 surrogate QI cases with negative assumed throat energy; 010 instead tests rotating coordinate causal diagnostics on exactly flat vacuum; neither demonstrates CTC",
+  "references": [
+    "https://doi.org/10.1103/PhysRevD.46.603",
+    "https://doi.org/10.1103/PhysRevLett.61.1446"
+  ]
+}
