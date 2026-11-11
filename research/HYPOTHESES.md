@@ -12,3 +12,4 @@
 **Próximo:** tensor <T_ab>_ren, amostragem em trajetórias timelike curvas e QIs com domínio de validade controlado.
 
 - H-010: mudança de sinal de g_tt em coordenadas rotativas basta para demonstrar CTC — **refutada** por controle negativo plano; 010. Não extrapolar para geometrias rotativas curvas.
+- H-011: na extensão analítica equatorial de Kerr, órbitas azimutais com g_φφ<0 são curvas temporais fechadas matemáticas — **confirmado para 8/36 pontos com r<0; nenhuma acessibilidade física demonstrada** (011). Não são geodésicas.

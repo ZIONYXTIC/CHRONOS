@@ -12,3 +12,7 @@
 - Hawking (1992), https://doi.org/10.1103/PhysRevD.46.603 — conjectura de proteção cronológica.
 - Morris, Thorne & Yurtsever (1988), https://doi.org/10.1103/PhysRevLett.61.1446 — condições gerais de buracos de minhoca/CTCs.
 - Métrica rotativa de Minkowski: derivada diretamente da transformação Phi=phi+omega*t; não requer fonte bibliográfica para a identidade algébrica.
+## Contexto da rodada 011
+- Kerr (1963), *Gravitational Field of a Spinning Mass as an Example of Algebraically Special Metrics*, https://doi.org/10.1103/PhysRevLett.11.237 — solução exata de vácuo rotativa.
+- Hawking (1992), https://doi.org/10.1103/PhysRevD.46.603 — proteção cronológica; não equivale a prova de exclusão universal.
+- Kay, Radzikowski & Wald (1997), https://doi.org/10.1007/s002200050042 — limites da teoria quântica em horizontes de Cauchy.

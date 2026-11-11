@@ -13,3 +13,4 @@
 
 **Nenhuma rodada demonstrou viagem ao passado ou CTC física.** Contagens não são probabilidades.
 | [010](runs/2026-11-10-rotating-minkowski-causality-010.md) | 2026-11-10 | Minkowski em coordenadas rotativas | 35 casos; 13 com g_tt>0, 0 CTC; sinal de g_tt não prova CTC |\n
+| [011](runs/2026-11-11-kerr-azimuthal-causality-011.md) | 2026-11-11 | Kerr equatorial, extensão analítica | 8/36 órbitas azimutais temporais fechadas em r<0; 0 em r>0; não demonstra realização física |

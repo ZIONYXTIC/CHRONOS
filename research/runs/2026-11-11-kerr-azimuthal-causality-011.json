@@ -1,0 +1,419 @@
+{
+  "run_id": "2026-11-11-kerr-azimuthal-causality-011",
+  "date": "2026-11-11",
+  "classification": "numerical evaluation of exact Kerr metric; closed timelike azimuthal orbits in analytic extension only, not physically realized time machine",
+  "units": "geometrized G=c=M=1; equatorial theta=pi/2",
+  "metric": "Boyer-Lindquist Kerr; Sigma=r²+a²cos²θ; Delta=r²−2Mr+a²; g_phiphi=sin²θ (r²+a²+2Mra²sin²θ/Sigma)",
+  "summary": {
+    "cases": 36,
+    "negative_gphiphi": 8,
+    "positive_r_negative_gphiphi": 0,
+    "negative_r_negative_gphiphi": 8,
+    "spins": [
+      0.2,
+      0.5,
+      0.9,
+      1.1
+    ],
+    "radii": [
+      -2,
+      -1,
+      -0.5,
+      -0.1,
+      0.1,
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "rows": [
+    {
+      "a": 0.2,
+      "r": -2,
+      "delta": 8.04,
+      "g_phi_phi": 4,
+      "g_tt": -2,
+      "azimuthal_timelike": false,
+      "positive_r_exterior": false,
+      "K": 0.75
+    },
+    {
+      "a": 0.2,
+      "r": -1,
+      "delta": 3.04,
+      "g_phi_phi": 0.96,
+      "g_tt": -3,
+      "azimuthal_timelike": false,
+      "positive_r_exterior": false,
+      "K": 48
+    },
+    {
+      "a": 0.2,
+      "r": -0.5,
+      "delta": 1.29,
+      "g_phi_phi": 0.13,
+      "g_tt": -5,
+      "azimuthal_timelike": false,
+      "positive_r_exterior": false,
+      "K": 3072
+    },
+    {
+      "a": 0.2,
+      "r": -0.1,
+      "delta": 0.25,
+      "g_phi_phi": -0.7500000000000001,
+      "g_tt": -21,
+      "azimuthal_timelike": true,
+      "positive_r_exterior": false,
+      "K": 47999999.999999985
+    },
+    {
+      "a": 0.2,
+      "r": 0.1,
+      "delta": -0.15,
+      "g_phi_phi": 0.8500000000000002,
+      "g_tt": 19,
+      "azimuthal_timelike": false,
+      "positive_r_exterior": false,
+      "K": 47999999.999999985
+    },
+    {
+      "a": 0.2,
+      "r": 0.5,
+      "delta": -0.71,
+      "g_phi_phi": 0.45000000000000007,
+      "g_tt": 3,
+      "azimuthal_timelike": false,
+      "positive_r_exterior": false,
+      "K": 3072
+    },
+    {
+      "a": 0.2,
+      "r": 1,
+      "delta": -0.96,
+      "g_phi_phi": 1.12,
+      "g_tt": 1,
+      "azimuthal_timelike": false,
+      "positive_r_exterior": false,
+      "K": 48
+    },
+    {
+      "a": 0.2,
+      "r": 2,
+      "delta": 0.04000000000000001,
+      "g_phi_phi": 4.08,
+      "g_tt": 0,
+      "azimuthal_timelike": false,
+      "positive_r_exterior": true,
+      "K": 0.75
+    },
+    {
+      "a": 0.2,
+      "r": 3,
+      "delta": 3.04,
+      "g_phi_phi": 9.066666666666666,
+      "g_tt": -0.33333333333333337,
+      "azimuthal_timelike": false,
+      "positive_r_exterior": true,
+      "K": 0.06584362139917696
+    },
+    {
+      "a": 0.5,
+      "r": -2,
+      "delta": 8.25,
+      "g_phi_phi": 4,
+      "g_tt": -2,
+      "azimuthal_timelike": false,
+      "positive_r_exterior": false,
+      "K": 0.75
+    },
+    {
+      "a": 0.5,
+      "r": -1,
+      "delta": 3.25,
+      "g_phi_phi": 0.75,
+      "g_tt": -3,
+      "azimuthal_timelike": false,
+      "positive_r_exterior": false,
+      "K": 48
+    },
+    {
+      "a": 0.5,
+      "r": -0.5,
+      "delta": 1.5,
+      "g_phi_phi": -0.5,
+      "g_tt": -5,
+      "azimuthal_timelike": true,
+      "positive_r_exterior": false,
+      "K": 3072
+    },
+    {
+      "a": 0.5,
+      "r": -0.1,
+      "delta": 0.46,
+      "g_phi_phi": -4.74,
+      "g_tt": -21,
+      "azimuthal_timelike": true,
+      "positive_r_exterior": false,
+      "K": 47999999.999999985
+    },
+    {
+      "a": 0.5,
+      "r": 0.1,
+      "delta": 0.06,
+      "g_phi_phi": 5.26,
+      "g_tt": 19,
+      "azimuthal_timelike": false,
+      "positive_r_exterior": false,
+      "K": 47999999.999999985
+    },
+    {
+      "a": 0.5,
+      "r": 0.5,
+      "delta": -0.5,
+      "g_phi_phi": 1.5,
+      "g_tt": 3,
+      "azimuthal_timelike": false,
+      "positive_r_exterior": false,
+      "K": 3072
+    },
+    {
+      "a": 0.5,
+      "r": 1,
+      "delta": -0.75,
+      "g_phi_phi": 1.75,
+      "g_tt": 1,
+      "azimuthal_timelike": false,
+      "positive_r_exterior": false,
+      "K": 48
+    },
+    {
+      "a": 0.5,
+      "r": 2,
+      "delta": 0.25,
+      "g_phi_phi": 4.5,
+      "g_tt": 0,
+      "azimuthal_timelike": false,
+      "positive_r_exterior": true,
+      "K": 0.75
+    },
+    {
+      "a": 0.5,
+      "r": 3,
+      "delta": 3.25,
+      "g_phi_phi": 9.416666666666666,
+      "g_tt": -0.33333333333333337,
+      "azimuthal_timelike": false,
+      "positive_r_exterior": true,
+      "K": 0.06584362139917696
+    },
+    {
+      "a": 0.9,
+      "r": -2,
+      "delta": 8.81,
+      "g_phi_phi": 4,
+      "g_tt": -2,
+      "azimuthal_timelike": false,
+      "positive_r_exterior": false,
+      "K": 0.75
+    },
+    {
+      "a": 0.9,
+      "r": -1,
+      "delta": 3.81,
+      "g_phi_phi": 0.18999999999999995,
+      "g_tt": -3,
+      "azimuthal_timelike": false,
+      "positive_r_exterior": false,
+      "K": 48
+    },
+    {
+      "a": 0.9,
+      "r": -0.5,
+      "delta": 2.06,
+      "g_phi_phi": -2.18,
+      "g_tt": -5,
+      "azimuthal_timelike": true,
+      "positive_r_exterior": false,
+      "K": 3072
+    },
+    {
+      "a": 0.9,
+      "r": -0.1,
+      "delta": 1.02,
+      "g_phi_phi": -15.379999999999999,
+      "g_tt": -21,
+      "azimuthal_timelike": true,
+      "positive_r_exterior": false,
+      "K": 47999999.999999985
+    },
+    {
+      "a": 0.9,
+      "r": 0.1,
+      "delta": 0.6200000000000001,
+      "g_phi_phi": 17.02,
+      "g_tt": 19,
+      "azimuthal_timelike": false,
+      "positive_r_exterior": false,
+      "K": 47999999.999999985
+    },
+    {
+      "a": 0.9,
+      "r": 0.5,
+      "delta": 0.06000000000000005,
+      "g_phi_phi": 4.300000000000001,
+      "g_tt": 3,
+      "azimuthal_timelike": false,
+      "positive_r_exterior": false,
+      "K": 3072
+    },
+    {
+      "a": 0.9,
+      "r": 1,
+      "delta": -0.18999999999999995,
+      "g_phi_phi": 3.43,
+      "g_tt": 1,
+      "azimuthal_timelike": false,
+      "positive_r_exterior": false,
+      "K": 48
+    },
+    {
+      "a": 0.9,
+      "r": 2,
+      "delta": 0.81,
+      "g_phi_phi": 5.620000000000001,
+      "g_tt": 0,
+      "azimuthal_timelike": false,
+      "positive_r_exterior": true,
+      "K": 0.75
+    },
+    {
+      "a": 0.9,
+      "r": 3,
+      "delta": 3.81,
+      "g_phi_phi": 10.350000000000001,
+      "g_tt": -0.33333333333333337,
+      "azimuthal_timelike": false,
+      "positive_r_exterior": true,
+      "K": 0.06584362139917696
+    },
+    {
+      "a": 1.1,
+      "r": -2,
+      "delta": 9.21,
+      "g_phi_phi": 4,
+      "g_tt": -2,
+      "azimuthal_timelike": false,
+      "positive_r_exterior": null,
+      "K": 0.75
+    },
+    {
+      "a": 1.1,
+      "r": -1,
+      "delta": 4.21,
+      "g_phi_phi": -0.2100000000000004,
+      "g_tt": -3,
+      "azimuthal_timelike": true,
+      "positive_r_exterior": null,
+      "K": 48
+    },
+    {
+      "a": 1.1,
+      "r": -0.5,
+      "delta": 2.46,
+      "g_phi_phi": -3.380000000000001,
+      "g_tt": -5,
+      "azimuthal_timelike": true,
+      "positive_r_exterior": null,
+      "K": 3072
+    },
+    {
+      "a": 1.1,
+      "r": -0.1,
+      "delta": 1.4200000000000002,
+      "g_phi_phi": -22.980000000000004,
+      "g_tt": -21,
+      "azimuthal_timelike": true,
+      "positive_r_exterior": null,
+      "K": 47999999.999999985
+    },
+    {
+      "a": 1.1,
+      "r": 0.1,
+      "delta": 1.0200000000000002,
+      "g_phi_phi": 25.42,
+      "g_tt": 19,
+      "azimuthal_timelike": false,
+      "positive_r_exterior": null,
+      "K": 47999999.999999985
+    },
+    {
+      "a": 1.1,
+      "r": 0.5,
+      "delta": 0.4600000000000002,
+      "g_phi_phi": 6.300000000000001,
+      "g_tt": 3,
+      "azimuthal_timelike": false,
+      "positive_r_exterior": null,
+      "K": 3072
+    },
+    {
+      "a": 1.1,
+      "r": 1,
+      "delta": 0.2100000000000002,
+      "g_phi_phi": 4.630000000000001,
+      "g_tt": 1,
+      "azimuthal_timelike": false,
+      "positive_r_exterior": null,
+      "K": 48
+    },
+    {
+      "a": 1.1,
+      "r": 2,
+      "delta": 1.2100000000000002,
+      "g_phi_phi": 6.42,
+      "g_tt": 0,
+      "azimuthal_timelike": false,
+      "positive_r_exterior": null,
+      "K": 0.75
+    },
+    {
+      "a": 1.1,
+      "r": 3,
+      "delta": 4.21,
+      "g_phi_phi": 11.016666666666667,
+      "g_tt": -0.33333333333333337,
+      "azimuthal_timelike": false,
+      "positive_r_exterior": null,
+      "K": 0.06584362139917696
+    }
+  ],
+  "tests": {
+    "row_count": 36,
+    "positive_r_azimuthal_spacelike": true,
+    "negative_r_timelike_only": true,
+    "negative_r_delta_positive": true
+  },
+  "software": {
+    "python": "3.x stdlib script provided; independently checked with JavaScript arithmetic",
+    "stdlib": [
+      "math",
+      "json",
+      "platform"
+    ]
+  },
+  "limitations": [
+    "r<0 belongs to maximal analytic extension, not demonstrated as physically accessible",
+    "ring singularity at r=0 theta=pi/2; curvature diverges there",
+    "a>1 is overextremal Kerr without horizon, not established as astrophysically viable",
+    "vacuum Ricci tensor zero and NEC saturated only away from ring singularity",
+    "no junction, stability, renormalized quantum stress tensor, or quantum inequality computed",
+    "azimuthal circles at fixed t,r,theta are timelike when g_phiphi<0; these are not timelike geodesics"
+  ],
+  "references": [
+    "https://doi.org/10.1103/PhysRevLett.11.237",
+    "https://doi.org/10.1103/PhysRevD.46.603",
+    "https://doi.org/10.1007/s002200050042"
+  ]
+}
