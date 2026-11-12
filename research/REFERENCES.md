@@ -21,3 +21,8 @@
 - OpenStax, *University Physics Vol. 2* 14.3, densidade de energia magnética: https://openstax.org/books/university-physics-volume-2/pages/14-3-energy-in-a-magnetic-field
 - Naval History and Heritage Command, *Philadelphia Experiment*: https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/p/philadelphia-experiment.html — ausência de registros confirmatórios do alegado Project Rainbow.
 - Harvard, *Gravitational Lens*, demonstração óptica por refração: https://sciencedemonstrations.fas.harvard.edu/presentations/gravitational-lens
+
+## Rodada 013 — Einstein–Maxwell/Reissner–Nordström (2026-11-12)
+- Poisson & Israel (1989), *Inner-horizon instability and mass inflation in black holes*: https://doi.org/10.1103/PhysRevLett.63.1663
+- Hawking (1992), *Chronology protection conjecture*: https://doi.org/10.1103/PhysRevD.46.603
+- Morris & Thorne (1988), contexto de NEC e gargantas: https://doi.org/10.1119/1.15620

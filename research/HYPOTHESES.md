@@ -16,3 +16,5 @@
 - H-012: campo Maxwell clássico fornece NEC negativa para sustentar garganta de Morris–Thorne — **não**; Maxwell satisfaz NEC, independentemente da intensidade. Cálculos numéricos de densidade em 012.
 - H-013: maquete LAB-01 permite medir curva gravitacional do espaço-tempo — **não**; faz analogia óptica, leitura Hall e visualização de software, sem alterar causalidade.
 - H-014: solução Einstein–Maxwell física e regular com CTC — **não demonstrada; pesquisar somente com condições de contorno e estabilidade explícitas**.
+- H-015: Reissner–Nordström estática apresenta CTCs azimutais em r>0 — **refutada** pela identidade gφφ=r²sin²θ>0 fora do eixo; 25 pontos testados em 013. Não é prova de causalidade global de toda a extensão.
+- H-016: Kerr–Newman pode conservar regiões matemáticas com gφφ<0 sem singularidade/instabilidade — **não testada**; próxima investigação.

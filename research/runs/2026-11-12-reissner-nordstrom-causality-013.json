@@ -1,0 +1,303 @@
+{
+  "id": "2026-11-12-reissner-nordstrom-causality-013",
+  "date": "2026-11-12",
+  "classification": "numerical mathematical exact solution; no physical experiment",
+  "software": "Python 3.13.5 executed independently; JavaScript recomputation for commit",
+  "units": "geometrized G=c=4*pi*epsilon0=1; M=1",
+  "equations": {
+    "f": "1-2/r+q^2/r^2",
+    "g_phiphi_equator": "r^2",
+    "K": "8*(6*r^2-12*q^2*r+7*q^4)/r^8",
+    "NEC_proxy": "q^2/r^4 nonnegative (normalization suppressed)"
+  },
+  "parameters": {
+    "q": [
+      0,
+      0.5,
+      0.9,
+      1,
+      1.1
+    ],
+    "r": [
+      0.1,
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "horizons": [
+    {
+      "q": 0,
+      "r_plus": 2,
+      "r_minus": 0
+    },
+    {
+      "q": 0.5,
+      "r_plus": 1.8660254037844386,
+      "r_minus": 0.1339745962155614
+    },
+    {
+      "q": 0.9,
+      "r_plus": 1.4358898943540672,
+      "r_minus": 0.5641101056459328
+    },
+    {
+      "q": 1,
+      "r_plus": 1,
+      "r_minus": 1
+    },
+    {
+      "q": 1.1,
+      "r_plus": null,
+      "r_minus": null
+    }
+  ],
+  "rows": [
+    {
+      "q": 0,
+      "r": 0.1,
+      "f": -19,
+      "g_phiphi_equator": 0.010000000000000002,
+      "em_null_contraction_scale": 0,
+      "K": 47999999.999999985,
+      "static_t_timelike": false
+    },
+    {
+      "q": 0,
+      "r": 0.5,
+      "f": -3,
+      "g_phiphi_equator": 0.25,
+      "em_null_contraction_scale": 0,
+      "K": 3072,
+      "static_t_timelike": false
+    },
+    {
+      "q": 0,
+      "r": 1,
+      "f": -1,
+      "g_phiphi_equator": 1,
+      "em_null_contraction_scale": 0,
+      "K": 48,
+      "static_t_timelike": false
+    },
+    {
+      "q": 0,
+      "r": 2,
+      "f": 0,
+      "g_phiphi_equator": 4,
+      "em_null_contraction_scale": 0,
+      "K": 0.75,
+      "static_t_timelike": false
+    },
+    {
+      "q": 0,
+      "r": 3,
+      "f": 0.33333333333333337,
+      "g_phiphi_equator": 9,
+      "em_null_contraction_scale": 0,
+      "K": 0.06584362139917696,
+      "static_t_timelike": true
+    },
+    {
+      "q": 0.5,
+      "r": 0.1,
+      "f": 5.9999999999999964,
+      "g_phiphi_equator": 0.010000000000000002,
+      "em_null_contraction_scale": 2499.9999999999995,
+      "K": 157999999.99999988,
+      "static_t_timelike": true
+    },
+    {
+      "q": 0.5,
+      "r": 0.5,
+      "f": -2,
+      "g_phiphi_equator": 0.25,
+      "em_null_contraction_scale": 4,
+      "K": 896,
+      "static_t_timelike": false
+    },
+    {
+      "q": 0.5,
+      "r": 1,
+      "f": -0.75,
+      "g_phiphi_equator": 1,
+      "em_null_contraction_scale": 0.25,
+      "K": 27.5,
+      "static_t_timelike": false
+    },
+    {
+      "q": 0.5,
+      "r": 2,
+      "f": 0.0625,
+      "g_phiphi_equator": 4,
+      "em_null_contraction_scale": 0.015625,
+      "K": 0.576171875,
+      "static_t_timelike": true
+    },
+    {
+      "q": 0.5,
+      "r": 3,
+      "f": 0.36111111111111116,
+      "g_phiphi_equator": 9,
+      "em_null_contraction_scale": 0.0030864197530864196,
+      "K": 0.055403139765279684,
+      "static_t_timelike": true
+    },
+    {
+      "q": 0.9,
+      "r": 0.1,
+      "f": 61.999999999999986,
+      "g_phiphi_equator": 0.010000000000000002,
+      "em_null_contraction_scale": 8099.999999999999,
+      "K": 2944559999.9999986,
+      "static_t_timelike": true
+    },
+    {
+      "q": 0.9,
+      "r": 0.5,
+      "f": 0.2400000000000002,
+      "g_phiphi_equator": 0.25,
+      "em_null_contraction_scale": 12.96,
+      "K": 2524.569599999999,
+      "static_t_timelike": true
+    },
+    {
+      "q": 0.9,
+      "r": 1,
+      "f": -0.18999999999999995,
+      "g_phiphi_equator": 1,
+      "em_null_contraction_scale": 0.81,
+      "K": 6.981599999999993,
+      "static_t_timelike": false
+    },
+    {
+      "q": 0.9,
+      "r": 2,
+      "f": 0.2025,
+      "g_phiphi_equator": 4,
+      "em_null_contraction_scale": 0.050625,
+      "K": 0.286021875,
+      "static_t_timelike": true
+    },
+    {
+      "q": 0.9,
+      "r": 3,
+      "f": 0.4233333333333334,
+      "g_phiphi_equator": 9,
+      "em_null_contraction_scale": 0.01,
+      "K": 0.0358880658436214,
+      "static_t_timelike": true
+    },
+    {
+      "q": 1,
+      "r": 0.1,
+      "f": 80.99999999999999,
+      "g_phiphi_equator": 0.010000000000000002,
+      "em_null_contraction_scale": 9999.999999999998,
+      "K": 4687999999.999997,
+      "static_t_timelike": true
+    },
+    {
+      "q": 1,
+      "r": 0.5,
+      "f": 1,
+      "g_phiphi_equator": 0.25,
+      "em_null_contraction_scale": 16,
+      "K": 5120,
+      "static_t_timelike": true
+    },
+    {
+      "q": 1,
+      "r": 1,
+      "f": 0,
+      "g_phiphi_equator": 1,
+      "em_null_contraction_scale": 1,
+      "K": 8,
+      "static_t_timelike": false
+    },
+    {
+      "q": 1,
+      "r": 2,
+      "f": 0.25,
+      "g_phiphi_equator": 4,
+      "em_null_contraction_scale": 0.0625,
+      "K": 0.21875,
+      "static_t_timelike": true
+    },
+    {
+      "q": 1,
+      "r": 3,
+      "f": 0.4444444444444445,
+      "g_phiphi_equator": 9,
+      "em_null_contraction_scale": 0.012345679012345678,
+      "K": 0.030483158055174518,
+      "static_t_timelike": true
+    },
+    {
+      "q": 1.1,
+      "r": 0.1,
+      "f": 102,
+      "g_phiphi_equator": 0.010000000000000002,
+      "em_null_contraction_scale": 12100,
+      "K": 7085359999.999999,
+      "static_t_timelike": true
+    },
+    {
+      "q": 1.1,
+      "r": 0.5,
+      "f": 1.8400000000000007,
+      "g_phiphi_equator": 0.25,
+      "em_null_contraction_scale": 19.360000000000003,
+      "K": 9192.857600000003,
+      "static_t_timelike": true
+    },
+    {
+      "q": 1.1,
+      "r": 1,
+      "f": 0.2100000000000002,
+      "g_phiphi_equator": 1,
+      "em_null_contraction_scale": 1.2100000000000002,
+      "K": 13.8296,
+      "static_t_timelike": true
+    },
+    {
+      "q": 1.1,
+      "r": 2,
+      "f": 0.30250000000000005,
+      "g_phiphi_equator": 4,
+      "em_null_contraction_scale": 0.07562500000000001,
+      "K": 0.1627718749999999,
+      "static_t_timelike": true
+    },
+    {
+      "q": 1.1,
+      "r": 3,
+      "f": 0.46777777777777785,
+      "g_phiphi_equator": 9,
+      "em_null_contraction_scale": 0.014938271604938274,
+      "K": 0.025226276482243553,
+      "static_t_timelike": true
+    }
+  ],
+  "checks": {
+    "gphi_positive": true,
+    "NEC_nonnegative": true,
+    "K_nonnegative": true,
+    "schwarzschild_K": true,
+    "extremal_horizon": true
+  },
+  "summary": {
+    "configurations": 25,
+    "static_t_timelike": 17,
+    "NEC_positive": 20,
+    "negative_gphiphi": 0
+  },
+  "limitations": [
+    "No global CTC exclusion proven by sampled circular curves",
+    "Charged static electrovac solution not a traversable wormhole",
+    "RN ideal point charge singular at r=0; maximal extension not a stable physical device",
+    "No semiclassical stress tensor or perturbation evolution",
+    "q>1 has naked singularity and is not regular"
+  ]
+}
