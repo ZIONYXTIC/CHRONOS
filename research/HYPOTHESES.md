@@ -13,3 +13,6 @@
 
 - H-010: mudança de sinal de g_tt em coordenadas rotativas basta para demonstrar CTC — **refutada** por controle negativo plano; 010. Não extrapolar para geometrias rotativas curvas.
 - H-011: na extensão analítica equatorial de Kerr, órbitas azimutais com g_φφ<0 são curvas temporais fechadas matemáticas — **confirmado para 8/36 pontos com r<0; nenhuma acessibilidade física demonstrada** (011). Não são geodésicas.
+- H-012: campo Maxwell clássico fornece NEC negativa para sustentar garganta de Morris–Thorne — **não**; Maxwell satisfaz NEC, independentemente da intensidade. Cálculos numéricos de densidade em 012.
+- H-013: maquete LAB-01 permite medir curva gravitacional do espaço-tempo — **não**; faz analogia óptica, leitura Hall e visualização de software, sem alterar causalidade.
+- H-014: solução Einstein–Maxwell física e regular com CTC — **não demonstrada; pesquisar somente com condições de contorno e estabilidade explícitas**.

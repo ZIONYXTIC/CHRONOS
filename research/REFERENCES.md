@@ -16,3 +16,8 @@
 - Kerr (1963), *Gravitational Field of a Spinning Mass as an Example of Algebraically Special Metrics*, https://doi.org/10.1103/PhysRevLett.11.237 — solução exata de vácuo rotativa.
 - Hawking (1992), https://doi.org/10.1103/PhysRevD.46.603 — proteção cronológica; não equivale a prova de exclusão universal.
 - Kay, Radzikowski & Wald (1997), https://doi.org/10.1007/s002200050042 — limites da teoria quântica em horizontes de Cauchy.
+
+## CHRONOS-EM / protótipo LAB-01 (2026-11-11)
+- OpenStax, *University Physics Vol. 2* 14.3, densidade de energia magnética: https://openstax.org/books/university-physics-volume-2/pages/14-3-energy-in-a-magnetic-field
+- Naval History and Heritage Command, *Philadelphia Experiment*: https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/p/philadelphia-experiment.html — ausência de registros confirmatórios do alegado Project Rainbow.
+- Harvard, *Gravitational Lens*, demonstração óptica por refração: https://sciencedemonstrations.fas.harvard.edu/presentations/gravitational-lens

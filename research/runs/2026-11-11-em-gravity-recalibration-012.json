@@ -1,0 +1,70 @@
+{
+  "run_id": "2026-11-11-em-gravity-recalibration-012",
+  "date": "2026-11-11",
+  "category": "numerical_theoretical_baseline",
+  "not_experiment": true,
+  "title": "Magnetic energy-density and Einstein source-scale baseline",
+  "provenance": "Executed by JavaScript numerical evaluation against SI constants; four consistency tests",
+  "assumptions": [
+    "Uniform static magnetic field in vacuum",
+    "Classical Maxwell stress tensor; no curved-spacetime solution",
+    "Einstein source term scalar magnitude, not a curvature scalar",
+    "No claims of CTCs or time travel",
+    "10 T is an abstract benchmark, not a prototype setting"
+  ],
+  "constants": {
+    "G_SI": 6.6743e-11,
+    "c_m_s": 299792458,
+    "mu0_H_m": 0.00000125663706127,
+    "prior_NECRadialMagnitude_J_m3": 9.63e+42
+  },
+  "sweep": [
+    {
+      "B_T": 0.001,
+      "u_B_J_m3": 0.39788735778227247,
+      "rho_energy_equiv_kg_m3": 4.427093909394716e-18,
+      "einstein_source_scale_m_minus_2": 8.262717640788985e-44,
+      "ratio_energy_density_to_prior_radial_NEC_magnitude": 4.1317482635749995e-44
+    },
+    {
+      "B_T": 0.01,
+      "u_B_J_m3": 39.78873577822725,
+      "rho_energy_equiv_kg_m3": 4.4270939093947167e-16,
+      "einstein_source_scale_m_minus_2": 8.262717640788987e-42,
+      "ratio_energy_density_to_prior_radial_NEC_magnitude": 4.131748263575e-42
+    },
+    {
+      "B_T": 0.1,
+      "u_B_J_m3": 3978.8735778227256,
+      "rho_energy_equiv_kg_m3": 4.427093909394717e-14,
+      "einstein_source_scale_m_minus_2": 8.262717640788987e-40,
+      "ratio_energy_density_to_prior_radial_NEC_magnitude": 4.1317482635750005e-40
+    },
+    {
+      "B_T": 1,
+      "u_B_J_m3": 397887.3577822725,
+      "rho_energy_equiv_kg_m3": 4.4270939093947164e-12,
+      "einstein_source_scale_m_minus_2": 8.262717640788986e-38,
+      "ratio_energy_density_to_prior_radial_NEC_magnitude": 4.131748263575e-38
+    },
+    {
+      "B_T": 10,
+      "u_B_J_m3": 39788735.77822725,
+      "rho_energy_equiv_kg_m3": 4.427093909394716e-10,
+      "einstein_source_scale_m_minus_2": 8.262717640788986e-36,
+      "ratio_energy_density_to_prior_radial_NEC_magnitude": 4.131748263575e-36
+    }
+  ],
+  "tests": {
+    "quadratic_u": true,
+    "positive_density": true,
+    "monotonic": true,
+    "10T_benchmark": true
+  },
+  "conclusions": [
+    "Classical Maxwell fields obey NEC; field energy alone is not NEC-violating exotic matter.",
+    "Energy density and Einstein source coupling increase as B squared but remain negligible at laboratory scales.",
+    "Optical analog models bending by refraction, not real spacetime curvature.",
+    "Relative ratio to historical wormhole NEC is heuristic because comparing different tensor quantities."
+  ]
+}
