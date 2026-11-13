@@ -18,3 +18,5 @@
 - H-014: solução Einstein–Maxwell física e regular com CTC — **não demonstrada; pesquisar somente com condições de contorno e estabilidade explícitas**.
 - H-015: Reissner–Nordström estática apresenta CTCs azimutais em r>0 — **refutada** pela identidade gφφ=r²sin²θ>0 fora do eixo; 25 pontos testados em 013. Não é prova de causalidade global de toda a extensão.
 - H-016: Kerr–Newman pode conservar regiões matemáticas com gφφ<0 sem singularidade/instabilidade — **não testada**; próxima investigação.
+- H-016 (rodada 014): Kerr–Newman apresenta regiões matemáticas com gφφ<0 inclusive em r>0 — **sim na grade**, mas somente abaixo de horizonte interno subextremal ou em configurações superextremais; sem regularidade global, estabilidade ou acessibilidade demonstrada.
+- H-017: CTCs azimutais internas sobrevivem à inflação de massa e retroação quântica — **não testada**.

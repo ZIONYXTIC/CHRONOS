@@ -17,3 +17,4 @@
 | [011](runs/2026-11-11-kerr-azimuthal-causality-011.md) | 2026-11-11 | Kerr equatorial, extensão analítica | 8/36 órbitas azimutais temporais fechadas em r<0; 0 em r>0; não demonstra realização física |
 | [012](runs/2026-11-11-em-gravity-recalibration-012.md) | 2026-11-11 | Einstein–Maxwell: densidade magnética e escala gravitacional | 5 cálculos teóricos, 4 testes; nenhuma CTC, nenhuma medida física |
 | [013](runs/2026-11-12-reissner-nordstrom-causality-013.md) | 2026-11-12 | Reissner–Nordström Einstein–Maxwell | 25 pontos, NEC Maxwell não negativa, 0 órbitas azimutais temporais; não exclui CTC global |
+| [014](runs/2026-11-13-kerr-newman-azimuthal-014.md) | 2026-11-13 | Kerr–Newman equatorial | 61/200 órbitas azimutais temporais matemáticas (12 em r>0); todas em extensões internas ou superextremais; sem acessibilidade demonstrada |
