@@ -20,3 +20,5 @@
 - H-016: Kerr–Newman pode conservar regiões matemáticas com gφφ<0 sem singularidade/instabilidade — **não testada**; próxima investigação.
 - H-016 (rodada 014): Kerr–Newman apresenta regiões matemáticas com gφφ<0 inclusive em r>0 — **sim na grade**, mas somente abaixo de horizonte interno subextremal ou em configurações superextremais; sem regularidade global, estabilidade ou acessibilidade demonstrada.
 - H-017: CTCs azimutais internas sobrevivem à inflação de massa e retroação quântica — **não testada**.
+- H-017 (rodada 015): a extensão estacionária interna de Kerr–Newman é robusta sob perturbações — **não testada fisicamente**; 48 avaliações de um diagnóstico cinemático de blueshift sugerem sensibilidade, mas não resolvem perturbações nem retroação.
+- H-018: um modelo Einstein–Maxwell–campo escalar de duplo nulo com dados iniciais definidos permite testar inflação de massa quantitativamente — **próxima hipótese, ainda não executada**.

@@ -32,3 +32,9 @@
 - Poisson & Israel (1989), instabilidade do horizonte interno: https://doi.org/10.1103/PhysRevLett.63.1663
 - Hawking (1992), proteção cronológica: https://doi.org/10.1103/PhysRevD.46.603
 - Kay, Radzikowski & Wald (1997), limites semiclássicos: https://doi.org/10.1007/s002200050042
+
+## Rodada 015 — horizonte de Cauchy e blueshift (2026-11-14)
+- Newman et al. (1965), *Metric of a Rotating, Charged Mass*: https://doi.org/10.1063/1.1704351
+- Poisson & Israel (1989), *Inner-horizon instability and mass inflation in black holes*: https://doi.org/10.1103/PhysRevLett.63.1663 — resultado físico-teórico sobre instabilidade, não reproduzido pelo surrogate 015.
+- Hawking (1992), proteção cronológica: https://doi.org/10.1103/PhysRevD.46.603
+- Kay, Radzikowski & Wald (1997), limites semiclássicos: https://doi.org/10.1007/s002200050042
