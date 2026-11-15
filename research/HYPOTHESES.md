@@ -22,3 +22,5 @@
 - H-017: CTCs azimutais internas sobrevivem à inflação de massa e retroação quântica — **não testada**.
 - H-017 (rodada 015): a extensão estacionária interna de Kerr–Newman é robusta sob perturbações — **não testada fisicamente**; 48 avaliações de um diagnóstico cinemático de blueshift sugerem sensibilidade, mas não resolvem perturbações nem retroação.
 - H-018: um modelo Einstein–Maxwell–campo escalar de duplo nulo com dados iniciais definidos permite testar inflação de massa quantitativamente — **próxima hipótese, ainda não executada**.
+- H-018 (estado em 016): sistema dinâmico Einstein–Maxwell–campo escalar de duplo nulo — **ainda não integrado**; 016 fornece apenas controle de fundo RN.
+- H-019: crescimento de v no horizonte interno de RN implica por si só divergência de curvatura física — **refutado no fundo exato**: K(r-) finito para 0<q<1; isso não exclui inflação de massa após perturbação.

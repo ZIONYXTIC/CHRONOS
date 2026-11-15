@@ -38,3 +38,8 @@
 - Poisson & Israel (1989), *Inner-horizon instability and mass inflation in black holes*: https://doi.org/10.1103/PhysRevLett.63.1663 — resultado físico-teórico sobre instabilidade, não reproduzido pelo surrogate 015.
 - Hawking (1992), proteção cronológica: https://doi.org/10.1103/PhysRevD.46.603
 - Kay, Radzikowski & Wald (1997), limites semiclássicos: https://doi.org/10.1007/s002200050042
+
+## Rodada 016 — horizonte interno RN e limite do diagnóstico coordenado (2026-11-15)
+- Poisson & Israel (1989), *Inner-horizon instability and mass inflation in black holes*: https://doi.org/10.1103/PhysRevLett.63.1663 — perturbações dinâmicas não incluídas no fundo exato da rodada 016.
+- Hawking (1992), https://doi.org/10.1103/PhysRevD.46.603 — proteção cronológica.
+- Kay, Radzikowski & Wald (1997), https://doi.org/10.1007/s002200050042 — limites de campo quântico em horizontes de Cauchy.
