@@ -20,3 +20,4 @@
 | [014](runs/2026-11-13-kerr-newman-azimuthal-014.md) | 2026-11-13 | Kerr–Newman equatorial | 61/200 órbitas azimutais temporais matemáticas (12 em r>0); todas em extensões internas ou superextremais; sem acessibilidade demonstrada |
 | [015](runs/2026-11-14-inner-horizon-blueshift-surrogate-015.md) | 2026-11-14 | Kerr–Newman: blueshift interno (surrogate) | 48 avaliações em 8 parâmetros e 6 tempos; crescimento exponencial formal, sem cálculo de inflação de massa ou CTC física |
 | [016](runs/2026-11-15-rn-inner-horizon-null-016.md) | 2026-11-15 | RN: coordenadas nulas e curvatura no horizonte interno | 20 pontos; crescimento logarítmico de v, K de fundo finito, sem evolução perturbativa/CTC |
+| [017](runs/2026-11-16-charged-vaidya-null-flux-017.md) | 2026-11-16 | Vaidya carregada: acreção nula entrante | 45 pontos, 7 verificações; raízes marginais mudam, sem duas correntes/inflação de massa/CTC |

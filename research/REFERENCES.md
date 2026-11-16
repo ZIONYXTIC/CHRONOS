@@ -43,3 +43,9 @@
 - Poisson & Israel (1989), *Inner-horizon instability and mass inflation in black holes*: https://doi.org/10.1103/PhysRevLett.63.1663 — perturbações dinâmicas não incluídas no fundo exato da rodada 016.
 - Hawking (1992), https://doi.org/10.1103/PhysRevD.46.603 — proteção cronológica.
 - Kay, Radzikowski & Wald (1997), https://doi.org/10.1007/s002200050042 — limites de campo quântico em horizontes de Cauchy.
+
+## Rodada 017 — Vaidya carregada e fluxo entrante (2026-11-16)
+- Poisson & Israel (1989), inflação de massa em horizontes internos: https://doi.org/10.1103/PhysRevLett.63.1663
+- Hawking (1992), proteção cronológica: https://doi.org/10.1103/PhysRevD.46.603
+- Kay, Radzikowski & Wald (1997), limitações semiclássicas: https://doi.org/10.1007/s002200050042
+- Solução Bonnor–Vaidya: equações e parametrização explícitas no relatório 017; referência histórica precisa de checagem editorial antes de inclusão como DOI verificado.
