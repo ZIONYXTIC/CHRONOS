@@ -21,3 +21,4 @@
 | [015](runs/2026-11-14-inner-horizon-blueshift-surrogate-015.md) | 2026-11-14 | Kerr–Newman: blueshift interno (surrogate) | 48 avaliações em 8 parâmetros e 6 tempos; crescimento exponencial formal, sem cálculo de inflação de massa ou CTC física |
 | [016](runs/2026-11-15-rn-inner-horizon-null-016.md) | 2026-11-15 | RN: coordenadas nulas e curvatura no horizonte interno | 20 pontos; crescimento logarítmico de v, K de fundo finito, sem evolução perturbativa/CTC |
 | [017](runs/2026-11-16-charged-vaidya-null-flux-017.md) | 2026-11-16 | Vaidya carregada: acreção nula entrante | 45 pontos, 7 verificações; raízes marginais mudam, sem duas correntes/inflação de massa/CTC |
+| [018](runs/2026-11-17-two-null-stream-invariant-018.md) | 2026-11-17 | Duas correntes nulas: invariante local | 64 configurações; 5 verificações; T²=2xyb², NEC satisfeita; sem Einstein dinâmico/CTC |

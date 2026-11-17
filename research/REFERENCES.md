@@ -49,3 +49,8 @@
 - Hawking (1992), proteção cronológica: https://doi.org/10.1103/PhysRevD.46.603
 - Kay, Radzikowski & Wald (1997), limitações semiclássicas: https://doi.org/10.1007/s002200050042
 - Solução Bonnor–Vaidya: equações e parametrização explícitas no relatório 017; referência histórica precisa de checagem editorial antes de inclusão como DOI verificado.
+
+## Rodada 018 — duas correntes nulas (2026-11-17)
+- Poisson & Israel (1989), *Inner-horizon instability and mass inflation in black holes*: https://doi.org/10.1103/PhysRevLett.63.1663 — motivação; não reproduzido numericamente.
+- Hawking (1992), *Chronology protection conjecture*: https://doi.org/10.1103/PhysRevD.46.603 — contexto de causalidade.
+- Kay, Radzikowski & Wald (1997): https://doi.org/10.1007/s002200050042 — limites semiclássicos.

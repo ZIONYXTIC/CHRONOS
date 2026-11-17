@@ -1,0 +1,480 @@
+{
+  "id": "CHRONOS-018",
+  "date": "2026-11-17",
+  "classification": "algebraic and numerical stress-tensor surrogate, not Einstein evolution",
+  "software": "Python 3.13.5 stdlib (local) and ECMAScript V8 (independent recomputation)",
+  "units": "dimensionless local orthonormal frame; rho are arbitrary normalized stress densities; b=-l.n",
+  "metric_signature": "(-,+,+,+)",
+  "model": "T_ab=rho_in*l_a*l_b+rho_out*n_a*n_b; l.l=n.n=0; l.n=-b",
+  "formula": "T_ab*T^ab=2*rho_in*rho_out*b^2",
+  "grid": [
+    {
+      "rho_in": 0,
+      "rho_out": 0,
+      "minus_l_dot_n": 1,
+      "T_ab_T_ab": 0,
+      "NEC_min": 0
+    },
+    {
+      "rho_in": 0,
+      "rho_out": 0,
+      "minus_l_dot_n": 10,
+      "T_ab_T_ab": 0,
+      "NEC_min": 0
+    },
+    {
+      "rho_in": 0,
+      "rho_out": 0,
+      "minus_l_dot_n": 100,
+      "T_ab_T_ab": 0,
+      "NEC_min": 0
+    },
+    {
+      "rho_in": 0,
+      "rho_out": 0,
+      "minus_l_dot_n": 1000,
+      "T_ab_T_ab": 0,
+      "NEC_min": 0
+    },
+    {
+      "rho_in": 0,
+      "rho_out": 0.000001,
+      "minus_l_dot_n": 1,
+      "T_ab_T_ab": 0,
+      "NEC_min": 0
+    },
+    {
+      "rho_in": 0,
+      "rho_out": 0.000001,
+      "minus_l_dot_n": 10,
+      "T_ab_T_ab": 0,
+      "NEC_min": 0
+    },
+    {
+      "rho_in": 0,
+      "rho_out": 0.000001,
+      "minus_l_dot_n": 100,
+      "T_ab_T_ab": 0,
+      "NEC_min": 0
+    },
+    {
+      "rho_in": 0,
+      "rho_out": 0.000001,
+      "minus_l_dot_n": 1000,
+      "T_ab_T_ab": 0,
+      "NEC_min": 0
+    },
+    {
+      "rho_in": 0,
+      "rho_out": 0.0001,
+      "minus_l_dot_n": 1,
+      "T_ab_T_ab": 0,
+      "NEC_min": 0
+    },
+    {
+      "rho_in": 0,
+      "rho_out": 0.0001,
+      "minus_l_dot_n": 10,
+      "T_ab_T_ab": 0,
+      "NEC_min": 0
+    },
+    {
+      "rho_in": 0,
+      "rho_out": 0.0001,
+      "minus_l_dot_n": 100,
+      "T_ab_T_ab": 0,
+      "NEC_min": 0
+    },
+    {
+      "rho_in": 0,
+      "rho_out": 0.0001,
+      "minus_l_dot_n": 1000,
+      "T_ab_T_ab": 0,
+      "NEC_min": 0
+    },
+    {
+      "rho_in": 0,
+      "rho_out": 0.01,
+      "minus_l_dot_n": 1,
+      "T_ab_T_ab": 0,
+      "NEC_min": 0
+    },
+    {
+      "rho_in": 0,
+      "rho_out": 0.01,
+      "minus_l_dot_n": 10,
+      "T_ab_T_ab": 0,
+      "NEC_min": 0
+    },
+    {
+      "rho_in": 0,
+      "rho_out": 0.01,
+      "minus_l_dot_n": 100,
+      "T_ab_T_ab": 0,
+      "NEC_min": 0
+    },
+    {
+      "rho_in": 0,
+      "rho_out": 0.01,
+      "minus_l_dot_n": 1000,
+      "T_ab_T_ab": 0,
+      "NEC_min": 0
+    },
+    {
+      "rho_in": 0.000001,
+      "rho_out": 0,
+      "minus_l_dot_n": 1,
+      "T_ab_T_ab": 0,
+      "NEC_min": 0
+    },
+    {
+      "rho_in": 0.000001,
+      "rho_out": 0,
+      "minus_l_dot_n": 10,
+      "T_ab_T_ab": 0,
+      "NEC_min": 0
+    },
+    {
+      "rho_in": 0.000001,
+      "rho_out": 0,
+      "minus_l_dot_n": 100,
+      "T_ab_T_ab": 0,
+      "NEC_min": 0
+    },
+    {
+      "rho_in": 0.000001,
+      "rho_out": 0,
+      "minus_l_dot_n": 1000,
+      "T_ab_T_ab": 0,
+      "NEC_min": 0
+    },
+    {
+      "rho_in": 0.000001,
+      "rho_out": 0.000001,
+      "minus_l_dot_n": 1,
+      "T_ab_T_ab": 2e-12,
+      "NEC_min": 0
+    },
+    {
+      "rho_in": 0.000001,
+      "rho_out": 0.000001,
+      "minus_l_dot_n": 10,
+      "T_ab_T_ab": 1.9999999999999998e-10,
+      "NEC_min": 0
+    },
+    {
+      "rho_in": 0.000001,
+      "rho_out": 0.000001,
+      "minus_l_dot_n": 100,
+      "T_ab_T_ab": 2e-8,
+      "NEC_min": 0
+    },
+    {
+      "rho_in": 0.000001,
+      "rho_out": 0.000001,
+      "minus_l_dot_n": 1000,
+      "T_ab_T_ab": 0.0000020000000000000003,
+      "NEC_min": 0
+    },
+    {
+      "rho_in": 0.000001,
+      "rho_out": 0.0001,
+      "minus_l_dot_n": 1,
+      "T_ab_T_ab": 2e-10,
+      "NEC_min": 0
+    },
+    {
+      "rho_in": 0.000001,
+      "rho_out": 0.0001,
+      "minus_l_dot_n": 10,
+      "T_ab_T_ab": 2e-8,
+      "NEC_min": 0
+    },
+    {
+      "rho_in": 0.000001,
+      "rho_out": 0.0001,
+      "minus_l_dot_n": 100,
+      "T_ab_T_ab": 0.000002,
+      "NEC_min": 0
+    },
+    {
+      "rho_in": 0.000001,
+      "rho_out": 0.0001,
+      "minus_l_dot_n": 1000,
+      "T_ab_T_ab": 0.0002,
+      "NEC_min": 0
+    },
+    {
+      "rho_in": 0.000001,
+      "rho_out": 0.01,
+      "minus_l_dot_n": 1,
+      "T_ab_T_ab": 2e-8,
+      "NEC_min": 0
+    },
+    {
+      "rho_in": 0.000001,
+      "rho_out": 0.01,
+      "minus_l_dot_n": 10,
+      "T_ab_T_ab": 0.000002,
+      "NEC_min": 0
+    },
+    {
+      "rho_in": 0.000001,
+      "rho_out": 0.01,
+      "minus_l_dot_n": 100,
+      "T_ab_T_ab": 0.00019999999999999998,
+      "NEC_min": 0
+    },
+    {
+      "rho_in": 0.000001,
+      "rho_out": 0.01,
+      "minus_l_dot_n": 1000,
+      "T_ab_T_ab": 0.02,
+      "NEC_min": 0
+    },
+    {
+      "rho_in": 0.0001,
+      "rho_out": 0,
+      "minus_l_dot_n": 1,
+      "T_ab_T_ab": 0,
+      "NEC_min": 0
+    },
+    {
+      "rho_in": 0.0001,
+      "rho_out": 0,
+      "minus_l_dot_n": 10,
+      "T_ab_T_ab": 0,
+      "NEC_min": 0
+    },
+    {
+      "rho_in": 0.0001,
+      "rho_out": 0,
+      "minus_l_dot_n": 100,
+      "T_ab_T_ab": 0,
+      "NEC_min": 0
+    },
+    {
+      "rho_in": 0.0001,
+      "rho_out": 0,
+      "minus_l_dot_n": 1000,
+      "T_ab_T_ab": 0,
+      "NEC_min": 0
+    },
+    {
+      "rho_in": 0.0001,
+      "rho_out": 0.000001,
+      "minus_l_dot_n": 1,
+      "T_ab_T_ab": 2e-10,
+      "NEC_min": 0
+    },
+    {
+      "rho_in": 0.0001,
+      "rho_out": 0.000001,
+      "minus_l_dot_n": 10,
+      "T_ab_T_ab": 2e-8,
+      "NEC_min": 0
+    },
+    {
+      "rho_in": 0.0001,
+      "rho_out": 0.000001,
+      "minus_l_dot_n": 100,
+      "T_ab_T_ab": 0.000002,
+      "NEC_min": 0
+    },
+    {
+      "rho_in": 0.0001,
+      "rho_out": 0.000001,
+      "minus_l_dot_n": 1000,
+      "T_ab_T_ab": 0.0002,
+      "NEC_min": 0
+    },
+    {
+      "rho_in": 0.0001,
+      "rho_out": 0.0001,
+      "minus_l_dot_n": 1,
+      "T_ab_T_ab": 2e-8,
+      "NEC_min": 0
+    },
+    {
+      "rho_in": 0.0001,
+      "rho_out": 0.0001,
+      "minus_l_dot_n": 10,
+      "T_ab_T_ab": 0.000002,
+      "NEC_min": 0
+    },
+    {
+      "rho_in": 0.0001,
+      "rho_out": 0.0001,
+      "minus_l_dot_n": 100,
+      "T_ab_T_ab": 0.00019999999999999998,
+      "NEC_min": 0
+    },
+    {
+      "rho_in": 0.0001,
+      "rho_out": 0.0001,
+      "minus_l_dot_n": 1000,
+      "T_ab_T_ab": 0.02,
+      "NEC_min": 0
+    },
+    {
+      "rho_in": 0.0001,
+      "rho_out": 0.01,
+      "minus_l_dot_n": 1,
+      "T_ab_T_ab": 0.0000020000000000000003,
+      "NEC_min": 0
+    },
+    {
+      "rho_in": 0.0001,
+      "rho_out": 0.01,
+      "minus_l_dot_n": 10,
+      "T_ab_T_ab": 0.00020000000000000004,
+      "NEC_min": 0
+    },
+    {
+      "rho_in": 0.0001,
+      "rho_out": 0.01,
+      "minus_l_dot_n": 100,
+      "T_ab_T_ab": 0.020000000000000004,
+      "NEC_min": 0
+    },
+    {
+      "rho_in": 0.0001,
+      "rho_out": 0.01,
+      "minus_l_dot_n": 1000,
+      "T_ab_T_ab": 2.0000000000000004,
+      "NEC_min": 0
+    },
+    {
+      "rho_in": 0.01,
+      "rho_out": 0,
+      "minus_l_dot_n": 1,
+      "T_ab_T_ab": 0,
+      "NEC_min": 0
+    },
+    {
+      "rho_in": 0.01,
+      "rho_out": 0,
+      "minus_l_dot_n": 10,
+      "T_ab_T_ab": 0,
+      "NEC_min": 0
+    },
+    {
+      "rho_in": 0.01,
+      "rho_out": 0,
+      "minus_l_dot_n": 100,
+      "T_ab_T_ab": 0,
+      "NEC_min": 0
+    },
+    {
+      "rho_in": 0.01,
+      "rho_out": 0,
+      "minus_l_dot_n": 1000,
+      "T_ab_T_ab": 0,
+      "NEC_min": 0
+    },
+    {
+      "rho_in": 0.01,
+      "rho_out": 0.000001,
+      "minus_l_dot_n": 1,
+      "T_ab_T_ab": 2e-8,
+      "NEC_min": 0
+    },
+    {
+      "rho_in": 0.01,
+      "rho_out": 0.000001,
+      "minus_l_dot_n": 10,
+      "T_ab_T_ab": 0.000002,
+      "NEC_min": 0
+    },
+    {
+      "rho_in": 0.01,
+      "rho_out": 0.000001,
+      "minus_l_dot_n": 100,
+      "T_ab_T_ab": 0.00019999999999999998,
+      "NEC_min": 0
+    },
+    {
+      "rho_in": 0.01,
+      "rho_out": 0.000001,
+      "minus_l_dot_n": 1000,
+      "T_ab_T_ab": 0.02,
+      "NEC_min": 0
+    },
+    {
+      "rho_in": 0.01,
+      "rho_out": 0.0001,
+      "minus_l_dot_n": 1,
+      "T_ab_T_ab": 0.0000020000000000000003,
+      "NEC_min": 0
+    },
+    {
+      "rho_in": 0.01,
+      "rho_out": 0.0001,
+      "minus_l_dot_n": 10,
+      "T_ab_T_ab": 0.00020000000000000004,
+      "NEC_min": 0
+    },
+    {
+      "rho_in": 0.01,
+      "rho_out": 0.0001,
+      "minus_l_dot_n": 100,
+      "T_ab_T_ab": 0.020000000000000004,
+      "NEC_min": 0
+    },
+    {
+      "rho_in": 0.01,
+      "rho_out": 0.0001,
+      "minus_l_dot_n": 1000,
+      "T_ab_T_ab": 2.0000000000000004,
+      "NEC_min": 0
+    },
+    {
+      "rho_in": 0.01,
+      "rho_out": 0.01,
+      "minus_l_dot_n": 1,
+      "T_ab_T_ab": 0.0002,
+      "NEC_min": 0
+    },
+    {
+      "rho_in": 0.01,
+      "rho_out": 0.01,
+      "minus_l_dot_n": 10,
+      "T_ab_T_ab": 0.02,
+      "NEC_min": 0
+    },
+    {
+      "rho_in": 0.01,
+      "rho_out": 0.01,
+      "minus_l_dot_n": 100,
+      "T_ab_T_ab": 2,
+      "NEC_min": 0
+    },
+    {
+      "rho_in": 0.01,
+      "rho_out": 0.01,
+      "minus_l_dot_n": 1000,
+      "T_ab_T_ab": 200,
+      "NEC_min": 0
+    }
+  ],
+  "checks": {
+    "size": true,
+    "nonnegative": true,
+    "single_stream_zero": true,
+    "sample": true,
+    "quadratic_boost": true
+  },
+  "scope_exclusions": [
+    "No dynamical metric solution",
+    "No mass inflation computation",
+    "No gauge-invariant prediction of curvature without Einstein solution",
+    "No global CTC",
+    "No quantum backreaction",
+    "No physical measurements"
+  ],
+  "sources": [
+    "https://doi.org/10.1103/PhysRevLett.63.1663",
+    "https://doi.org/10.1103/PhysRevD.46.603",
+    "https://doi.org/10.1007/s002200050042"
+  ]
+}

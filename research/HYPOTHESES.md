@@ -25,3 +25,5 @@
 - H-018 (estado em 016): sistema dinâmico Einstein–Maxwell–campo escalar de duplo nulo — **ainda não integrado**; 016 fornece apenas controle de fundo RN.
 - H-019: crescimento de v no horizonte interno de RN implica por si só divergência de curvatura física — **refutado no fundo exato**: K(r-) finito para 0<q<1; isso não exclui inflação de massa após perturbação.
 - H-020 (rodada 017): uma corrente nula entrante com massa prescrita em Vaidya carregada é suficiente para reproduzir inflação de massa — **não demonstrado**; 017 calculou somente acreção entrante, raízes marginais e K local. Próximo: duas correntes com dados característicos e restrições monitoradas.
+- H-021 (rodada 018): duas correntes nulas clássicas geram invariante local T_ab T^ab não nulo sem violar NEC — **confirmado algebricamente e em 64 avaliações**, condicionado à normalização física dos fluxos; não é prova de inflação de massa.
+- H-022 (próxima): resolver Einstein–Maxwell–campo escalar em duplo nulo com restrições e convergência — **ainda não executada**.
