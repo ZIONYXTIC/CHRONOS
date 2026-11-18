@@ -22,3 +22,4 @@
 | [016](runs/2026-11-15-rn-inner-horizon-null-016.md) | 2026-11-15 | RN: coordenadas nulas e curvatura no horizonte interno | 20 pontos; crescimento logarítmico de v, K de fundo finito, sem evolução perturbativa/CTC |
 | [017](runs/2026-11-16-charged-vaidya-null-flux-017.md) | 2026-11-16 | Vaidya carregada: acreção nula entrante | 45 pontos, 7 verificações; raízes marginais mudam, sem duas correntes/inflação de massa/CTC |
 | [018](runs/2026-11-17-two-null-stream-invariant-018.md) | 2026-11-17 | Duas correntes nulas: invariante local | 64 configurações; 5 verificações; T²=2xyb², NEC satisfeita; sem Einstein dinâmico/CTC |
+| [019](runs/2026-11-18-rn-tail-blueshift-019.md) | 2026-11-18 | Cauda de potência versus blueshift em RN (surrogate) | 72 casos, 5 testes; 60 lnA>0; sem evolução Einstein/inflação de massa/CTC |

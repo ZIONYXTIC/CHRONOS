@@ -27,3 +27,5 @@
 - H-020 (rodada 017): uma corrente nula entrante com massa prescrita em Vaidya carregada é suficiente para reproduzir inflação de massa — **não demonstrado**; 017 calculou somente acreção entrante, raízes marginais e K local. Próximo: duas correntes com dados característicos e restrições monitoradas.
 - H-021 (rodada 018): duas correntes nulas clássicas geram invariante local T_ab T^ab não nulo sem violar NEC — **confirmado algebricamente e em 64 avaliações**, condicionado à normalização física dos fluxos; não é prova de inflação de massa.
 - H-022 (próxima): resolver Einstein–Maxwell–campo escalar em duplo nulo com restrições e convergência — **ainda não executada**.
+- H-023 (rodada 019): cauda prescrita (1+v)^(-p) suprime definitivamente blueshift exp(kappa_- v) em RN subextremal fixo — **não** no surrogate: taxa logarítmica torna-se positiva para v>p/kappa_--1; não é conclusão sobre estabilidade dinâmica ou massa.
+- H-024 (próxima): integração duplo-nula Einstein–Maxwell–campo escalar com duas correntes e convergência revela evolução invariante da massa — **não executada**.
