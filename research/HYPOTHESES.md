@@ -29,3 +29,5 @@
 - H-022 (próxima): resolver Einstein–Maxwell–campo escalar em duplo nulo com restrições e convergência — **ainda não executada**.
 - H-023 (rodada 019): cauda prescrita (1+v)^(-p) suprime definitivamente blueshift exp(kappa_- v) em RN subextremal fixo — **não** no surrogate: taxa logarítmica torna-se positiva para v>p/kappa_--1; não é conclusão sobre estabilidade dinâmica ou massa.
 - H-024 (próxima): integração duplo-nula Einstein–Maxwell–campo escalar com duas correntes e convergência revela evolução invariante da massa — **não executada**.
+- H-025 (rodada 020): discretização diamond para ∂u∂vψ+Vψ=0 converge em segunda ordem para potencial gaussiano prescrito — **sustentada numericamente** por razões ≈4 nas malhas testadas. Não valida Einstein–Maxwell–campo escalar nem inflação de massa.
+- H-026 (próxima): evolução esfericamente simétrica Einstein–Maxwell–escalar com dados característicos consistentes e restrições monitoradas pode ser implementada com convergência demonstrada — **não testada**.

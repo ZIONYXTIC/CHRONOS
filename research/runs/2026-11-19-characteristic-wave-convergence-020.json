@@ -1,0 +1,86 @@
+{
+  "run_id": "2026-11-19-characteristic-wave-convergence-020",
+  "date": "2026-11-19",
+  "classification": "numerical numerical-method validation only",
+  "not_experiment": true,
+  "not_gravitational_solution": true,
+  "not_ctc_test": true,
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "platform": "Linux"
+  },
+  "equation": "d_u d_v psi + V(u,v) psi = 0",
+  "domain": {
+    "u": [
+      0,
+      1
+    ],
+    "v": [
+      0,
+      1
+    ]
+  },
+  "boundary": {
+    "u_axis": "exp(-((u-0.30)/0.09)^2)",
+    "v_axis": "exp(-((v-0.65)/0.11)^2)+psi(0,0)-exp(-((0-0.65)/0.11)^2)"
+  },
+  "potential": "A exp(-((u-0.5)^2+(v-0.5)^2)/0.10)",
+  "amplitudes": [
+    0,
+    0.2,
+    1
+  ],
+  "grids": [
+    40,
+    80,
+    160,
+    320
+  ],
+  "scheme": "centered characteristic diamond implicit midpoint potential; second-order",
+  "results": {
+    "0": {
+      "maxnorm_differences": [
+        5.329070518200751e-15,
+        2.3092638912203256e-14,
+        1.0502709812953981e-13
+      ],
+      "endpoint": 0.00004010670848630937
+    },
+    "1": {
+      "maxnorm_differences": [
+        0.000246696457853246,
+        0.0000616455055304499,
+        0.000015485808913195953
+      ],
+      "ratios": [
+        4.001856351577649,
+        3.980774002572109
+      ],
+      "endpoint": -0.13018153531739857
+    },
+    "0.2": {
+      "maxnorm_differences": [
+        0.00004949401455467406,
+        0.00001240831781623708,
+        0.0000031119771968235455
+      ],
+      "ratios": [
+        3.9887771483341576,
+        3.987277872377242
+      ],
+      "endpoint": -0.02758981192476399
+    }
+  },
+  "tests": {
+    "zero_potential_roundoff": true,
+    "second_order_amp_0_2": true,
+    "second_order_amp_1": true,
+    "finite_output": true
+  },
+  "limitations": [
+    "This PDE is a scalar wave with prescribed external potential, not a self-consistent Einstein-Maxwell-scalar system.",
+    "No gravity constraints, energy conditions, curvature, Misner-Sharp mass, stability of a horizon or CTCs were computed.",
+    "Convergence ratios compare numerical grids, not convergence to an independently known physical solution."
+  ]
+}
