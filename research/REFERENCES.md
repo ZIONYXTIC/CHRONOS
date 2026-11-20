@@ -66,3 +66,9 @@
 - Poisson & Israel (1989), https://doi.org/10.1103/PhysRevLett.63.1663 — motivação da inflação de massa; não reproduzida.
 - Hawking (1992), https://doi.org/10.1103/PhysRevD.46.603 — proteção cronológica.
 - Kay, Radzikowski & Wald (1997), https://doi.org/10.1007/s002200050042 — limites da gravidade semiclássica em horizontes de Cauchy.
+
+## Rodada 021 — RN duplo-nulo (2026-11-20)
+- Dafermos (2003), https://arxiv.org/abs/gr-qc/0307013 — sistema acoplado não integrado aqui.
+- Poisson & Israel (1989), https://doi.org/10.1103/PhysRevLett.63.1663 — inflação de massa não reproduzida.
+- Hawking (1992), https://doi.org/10.1103/PhysRevD.46.603 — proteção cronológica.
+- Kay, Radzikowski & Wald (1997), https://doi.org/10.1007/s002200050042 — limites semiclássicos.

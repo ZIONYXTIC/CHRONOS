@@ -31,3 +31,5 @@
 - H-024 (próxima): integração duplo-nula Einstein–Maxwell–campo escalar com duas correntes e convergência revela evolução invariante da massa — **não executada**.
 - H-025 (rodada 020): discretização diamond para ∂u∂vψ+Vψ=0 converge em segunda ordem para potencial gaussiano prescrito — **sustentada numericamente** por razões ≈4 nas malhas testadas. Não valida Einstein–Maxwell–campo escalar nem inflação de massa.
 - H-026 (próxima): evolução esfericamente simétrica Einstein–Maxwell–escalar com dados característicos consistentes e restrições monitoradas pode ser implementada com convergência demonstrada — **não testada**.
+- H-027 (021): restrições duplo-nulas e massa RN exterior consistentes — **confirmado numericamente em 30 pontos**, apenas fundo estático exato.
+- H-028 (próxima): evolução Einstein–Maxwell–escalar com dados característicos consistentes e convergência — **não testada**.
