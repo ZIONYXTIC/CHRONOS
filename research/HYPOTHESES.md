@@ -33,3 +33,5 @@
 - H-026 (próxima): evolução esfericamente simétrica Einstein–Maxwell–escalar com dados característicos consistentes e restrições monitoradas pode ser implementada com convergência demonstrada — **não testada**.
 - H-027 (021): restrições duplo-nulas e massa RN exterior consistentes — **confirmado numericamente em 30 pontos**, apenas fundo estático exato.
 - H-028 (próxima): evolução Einstein–Maxwell–escalar com dados característicos consistentes e convergência — **não testada**.
+
+- H-029 (022): pulso escalar clássico pode inverter expansão nula na fronteira afim — sustentada para A=0.6 nesta grade; H-028 permanece parcialmente implementada, sem evolução acoplada.

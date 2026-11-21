@@ -25,3 +25,5 @@
 | [019](runs/2026-11-18-rn-tail-blueshift-019.md) | 2026-11-18 | Cauda de potência versus blueshift em RN (surrogate) | 72 casos, 5 testes; 60 lnA>0; sem evolução Einstein/inflação de massa/CTC |
 | [020](runs/2026-11-19-characteristic-wave-convergence-020.md) | 2026-11-19 | Teste de integrador duplo-nulo em EDP escalar com potencial prescrito | N=40–320; razões de convergência ≈4 (ordem 2); sem Einstein dinâmico, NEC ou CTC |
 | [021](runs/2026-11-20-rn-double-null-constraints-021.md) | 2026-11-20 | RN externo duplo-nulo: restrições e massa | 30 avaliações, 6 verificações; resíduos ≤1,2×10⁻¹⁵; sem Einstein–escalar dinâmico ou CTC |
+
+| [022](runs/2026-11-21-null-scalar-boundary-focusing-022.md) | 2026-11-21 | Restrição nula com pulso escalar | 32 integrações RK4; focalização, sem evolução acoplada ou CTC |

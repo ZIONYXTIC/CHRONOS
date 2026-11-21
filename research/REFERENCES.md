@@ -72,3 +72,7 @@
 - Poisson & Israel (1989), https://doi.org/10.1103/PhysRevLett.63.1663 — inflação de massa não reproduzida.
 - Hawking (1992), https://doi.org/10.1103/PhysRevD.46.603 — proteção cronológica.
 - Kay, Radzikowski & Wald (1997), https://doi.org/10.1007/s002200050042 — limites semiclássicos.
+
+## Rodada 022 — dados característicos escalares (2026-11-21)
+- Dafermos, https://arxiv.org/abs/gr-qc/0307013 — contexto Einstein–Maxwell–escalar; somente a restrição de fronteira integrada aqui.
+- Hawking, https://doi.org/10.1103/PhysRevD.46.603 ; Kay et al., https://doi.org/10.1007/s002200050042 — contexto, sem cálculo semiclássico.
