@@ -76,3 +76,8 @@
 ## Rodada 022 — dados característicos escalares (2026-11-21)
 - Dafermos, https://arxiv.org/abs/gr-qc/0307013 — contexto Einstein–Maxwell–escalar; somente a restrição de fronteira integrada aqui.
 - Hawking, https://doi.org/10.1103/PhysRevD.46.603 ; Kay et al., https://doi.org/10.1007/s002200050042 — contexto, sem cálculo semiclássico.
+
+## Rodada 023 — duas fronteiras características (2026-11-22)
+- Dafermos, https://arxiv.org/abs/gr-qc/0307013 — contexto de evolução Einstein–Maxwell–escalar; não resolvida integralmente.
+- Hawking (1992), https://doi.org/10.1103/PhysRevD.46.603 — proteção cronológica.
+- Kay, Radzikowski & Wald (1997), https://doi.org/10.1007/s002200050042 — limites da descrição semiclássica.
