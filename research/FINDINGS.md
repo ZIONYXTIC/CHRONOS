@@ -27,3 +27,5 @@
 | [021](runs/2026-11-20-rn-double-null-constraints-021.md) | 2026-11-20 | RN externo duplo-nulo: restrições e massa | 30 avaliações, 6 verificações; resíduos ≤1,2×10⁻¹⁵; sem Einstein–escalar dinâmico ou CTC |
 
 | [022](runs/2026-11-21-null-scalar-boundary-focusing-022.md) | 2026-11-21 | Restrição nula com pulso escalar | 32 integrações RK4; focalização, sem evolução acoplada ou CTC |
+
+| [023](runs/2026-11-22-two-null-boundary-compatibility-023.md) | 2026-11-22 | Duas fronteiras características com campo escalar constante | 16 pares A,B; 32 integrações de fronteira N=160; erro máximo 1,94×10⁻¹² contra solução exata; NEC satisfeita; sem interior 2D, CTC ou evolução Einstein acoplada |
