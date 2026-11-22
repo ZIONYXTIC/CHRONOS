@@ -35,3 +35,5 @@
 - H-028 (próxima): evolução Einstein–Maxwell–escalar com dados característicos consistentes e convergência — **não testada**.
 
 - H-029 (022): pulso escalar clássico pode inverter expansão nula na fronteira afim — sustentada para A=0.6 nesta grade; H-028 permanece parcialmente implementada, sem evolução acoplada.
+
+- H-030 (023): duas fronteiras características com dados de canto comuns e gradientes escalares constantes satisfazem separadamente as restrições nulas — **sustentada numericamente** em 16 pares, erro máximo 1,94×10⁻¹²; não demonstra compatibilidade das equações mistas nem solução interior. Próxima: evolução 2D Einstein–Maxwell–escalar com testes de restrições e convergência.
