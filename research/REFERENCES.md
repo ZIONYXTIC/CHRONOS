@@ -81,3 +81,9 @@
 - Dafermos, https://arxiv.org/abs/gr-qc/0307013 — contexto de evolução Einstein–Maxwell–escalar; não resolvida integralmente.
 - Hawking (1992), https://doi.org/10.1103/PhysRevD.46.603 — proteção cronológica.
 - Kay, Radzikowski & Wald (1997), https://doi.org/10.1007/s002200050042 — limites da descrição semiclássica.
+
+## Rodada 024 — redshift Morris–Thorne e NEC (2026-11-23)
+- Morris & Thorne (1988), https://doi.org/10.1119/1.15620 — equações de tensão-energia para garganta estática.
+- Morris, Thorne & Yurtsever (1988), https://doi.org/10.1103/PhysRevLett.61.1446 — defasagem temporal entre bocas, não simulada nesta rodada.
+- Ford & Roman (1996), https://doi.org/10.1103/PhysRevD.53.5496 — restrições quânticas, não calculadas em 024.
+- Hawking (1992), https://doi.org/10.1103/PhysRevD.46.603 — proteção cronológica, contexto.
