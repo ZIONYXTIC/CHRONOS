@@ -87,3 +87,10 @@
 - Morris, Thorne & Yurtsever (1988), https://doi.org/10.1103/PhysRevLett.61.1446 — defasagem temporal entre bocas, não simulada nesta rodada.
 - Ford & Roman (1996), https://doi.org/10.1103/PhysRevD.53.5496 — restrições quânticas, não calculadas em 024.
 - Hawking (1992), https://doi.org/10.1103/PhysRevD.46.603 — proteção cronológica, contexto.
+
+## Rodada 025 — ANEC radial afim (2026-11-24)
+- https://doi.org/10.1119/1.15620
+- https://doi.org/10.1103/PhysRevLett.61.1446
+- https://doi.org/10.1103/PhysRevD.53.5496
+- https://doi.org/10.1103/PhysRevD.46.603
+Referências de contexto já registradas; identidade ANEC derivada no relatório, sem cálculo quântico renormalizado.
