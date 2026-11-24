@@ -39,3 +39,5 @@
 - H-030 (023): duas fronteiras características com dados de canto comuns e gradientes escalares constantes satisfazem separadamente as restrições nulas — **sustentada numericamente** em 16 pares, erro máximo 1,94×10⁻¹²; não demonstra compatibilidade das equações mistas nem solução interior. Próxima: evolução 2D Einstein–Maxwell–escalar com testes de restrições e convergência.
 
 - H-031 (024): alterar Φ(r)=α(r0/r)² com b=r0²/r elimina NEC radial negativa na garganta — **refutada analiticamente**, 8πr0²(ρ+p_r)=-2 para todo α finito; 35 avaliações, sem matéria física ou CTC.
+
+- H-032 (025): variar redshift regular elimina ANEC radial completa na família da rodada 024 — **refutada analiticamente e em 15 casos**; sem junção temporal ou estabilidade. Próximo: ANEC incluindo cascas de junção a exterior finito.
