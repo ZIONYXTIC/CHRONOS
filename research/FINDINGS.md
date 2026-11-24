@@ -31,3 +31,5 @@
 | [023](runs/2026-11-22-two-null-boundary-compatibility-023.md) | 2026-11-22 | Duas fronteiras características com campo escalar constante | 16 pares A,B; 32 integrações de fronteira N=160; erro máximo 1,94×10⁻¹² contra solução exata; NEC satisfeita; sem interior 2D, CTC ou evolução Einstein acoplada |
 
 | [024](runs/2026-11-23-morris-thorne-redshift-nec-024.md) | 2026-11-23 | Morris–Thorne: redshift variável e NEC radial | 35 pontos, NEC negativa em 25; na garganta negativa para 5/5 redshifts; nenhuma CTC ou estabilidade demonstrada |
+
+| [025](runs/2026-11-24-morris-thorne-affine-anec-025.md) | 2026-11-24 | ANEC radial afim Morris–Thorne | 15 casos, todos negativos; identidade analítica, controle por quadratura direta; sem CTC ou estabilidade |
