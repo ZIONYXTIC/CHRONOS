@@ -33,3 +33,5 @@
 | [024](runs/2026-11-23-morris-thorne-redshift-nec-024.md) | 2026-11-23 | Morris–Thorne: redshift variável e NEC radial | 35 pontos, NEC negativa em 25; na garganta negativa para 5/5 redshifts; nenhuma CTC ou estabilidade demonstrada |
 
 | [025](runs/2026-11-24-morris-thorne-affine-anec-025.md) | 2026-11-24 | ANEC radial afim Morris–Thorne | 15 casos, todos negativos; identidade analítica, controle por quadratura direta; sem CTC ou estabilidade |
+
+| [026](runs/2026-11-25-finite-throat-shell-anec-026.md) | 2026-11-25 | Garganta finita com cascas Schwarzschild | 18/18 ANEC negativa incluindo cascas; sem estabilidade ou CTC |
