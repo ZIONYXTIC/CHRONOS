@@ -41,3 +41,5 @@
 - H-031 (024): alterar Φ(r)=α(r0/r)² com b=r0²/r elimina NEC radial negativa na garganta — **refutada analiticamente**, 8πr0²(ρ+p_r)=-2 para todo α finito; 35 avaliações, sem matéria física ou CTC.
 
 - H-032 (025): variar redshift regular elimina ANEC radial completa na família da rodada 024 — **refutada analiticamente e em 15 casos**; sem junção temporal ou estabilidade. Próximo: ANEC incluindo cascas de junção a exterior finito.
+
+- H-033 (026): truncar garganta ultrastática e juntar exteriores Schwarzschild elimina ANEC radial negativa — **refutada** analiticamente e em 18 casos; próximo: camada suave e estabilidade com matéria especificada.
