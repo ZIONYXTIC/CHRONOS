@@ -98,3 +98,8 @@ Referências de contexto já registradas; identidade ANEC derivada no relatório
 ## Rodada 026 — junções e ANEC (2026-11-25)
 - Israel (1966), https://doi.org/10.1007/BF02710419 — condições de junção.
 - Morris–Thorne, https://doi.org/10.1119/1.15620 ; Ford–Roman, https://doi.org/10.1103/PhysRevD.53.5496 ; Hawking, https://doi.org/10.1103/PhysRevD.46.603 — contexto já registrado, sem nova consulta editorial.
+
+## Rodada 030 — 2026-11-29
+- Morris & Thorne, https://doi.org/10.1119/1.15620 — contexto geométrico.
+- Ford & Roman, https://doi.org/10.1103/PhysRevD.53.5496 — limites quânticos, não calculados nesta rodada.
+- Hawking, https://doi.org/10.1103/PhysRevD.46.603 — proteção cronológica; sem nova consulta editorial.
