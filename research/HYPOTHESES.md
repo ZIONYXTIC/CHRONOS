@@ -43,3 +43,6 @@
 - H-032 (025): variar redshift regular elimina ANEC radial completa na família da rodada 024 — **refutada analiticamente e em 15 casos**; sem junção temporal ou estabilidade. Próximo: ANEC incluindo cascas de junção a exterior finito.
 
 - H-033 (026): truncar garganta ultrastática e juntar exteriores Schwarzschild elimina ANEC radial negativa — **refutada** analiticamente e em 18 casos; próximo: camada suave e estabilidade com matéria especificada.
+
+- H-034 (029): fonte escalar radial mínima única para garganta alongada — refutada para a≠1.
+- Rodada 030: escalar radial mínimo + Maxwell livre radial com carga constante sustenta garganta alongada — refutada analiticamente para a≠1; a=1 exige Q=0. Próxima: acoplamento escalar-Maxwell variável, ainda não testado.
