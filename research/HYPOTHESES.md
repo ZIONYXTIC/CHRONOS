@@ -46,3 +46,5 @@
 
 - H-034 (029): fonte escalar radial mínima única para garganta alongada — refutada para a≠1.
 - Rodada 030: escalar radial mínimo + Maxwell livre radial com carga constante sustenta garganta alongada — refutada analiticamente para a≠1; a=1 exige Q=0. Próxima: acoplamento escalar-Maxwell variável, ainda não testado.
+
+- Rodada 032: alterar perfil radial permite acoplamento Maxwell constante positivo e regular — sustentada analiticamente e em 30 avaliações; estabilidade e admissibilidade quântica não testadas. Próxima: perturbações radiais com potencial fixado.
