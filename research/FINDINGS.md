@@ -39,3 +39,5 @@
 | [028](runs/2026-11-27-smooth-throat-tradeoff-028.md) | 2026-11-27 | Garganta alongada | NEC/ANEC reduzidas, travessia maior; sem CTC |
 | [029](runs/2026-11-28-smooth-throat-scalar-source-029.md) | 2026-11-28 | Fonte escalar | Apenas a=1 compatível com escalar mínimo radial phantom |
 | [030](runs/2026-11-29-scalar-maxwell-flux-030.md) | 2026-11-29 | Fonte escalar + Maxwell livre | 42 pontos; carga requerida não constante para a≠1; sem CTC |
+
+- 032 (2026-12-01): b=(1+d ln r)/r, 0<d<2, permite fonte phantom + Maxwell com f=4/d constante e V=d/(32πr⁴); 30 avaliações, NEC negativa, sem CTC ou estabilidade demonstrada.
