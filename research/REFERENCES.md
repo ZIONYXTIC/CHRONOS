@@ -103,3 +103,5 @@ Referências de contexto já registradas; identidade ANEC derivada no relatório
 - Morris & Thorne, https://doi.org/10.1119/1.15620 — contexto geométrico.
 - Ford & Roman, https://doi.org/10.1103/PhysRevD.53.5496 — limites quânticos, não calculados nesta rodada.
 - Hawking, https://doi.org/10.1103/PhysRevD.46.603 — proteção cronológica; sem nova consulta editorial.
+
+- Rodada 032 (2026-12-01), fundamentação: https://doi.org/10.1119/1.15620 ; https://doi.org/10.1103/PhysRevD.53.5496 ; https://doi.org/10.1103/PhysRevD.46.603 (referências de base, não validação experimental).
