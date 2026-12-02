@@ -1,0 +1,12 @@
+# CHRONOS 033 — 2026-12-02
+Escopo, README, hipóteses, runs, índices e 032 consultados. Novo teste: limite de degeneração da garganta logarítmica da rodada 032, não estabilidade dinâmica.
+G=c=r0=1, ultrastática, h=1-(1+δ ln r)/r², ε=2−δ>0. NEC na garganta =−ε/(8π). Distância própria entre seções r=2 nos dois lados: L=2∫_1^2 dr/√h. Com x=r−1, h=εx+(2−5ε/2)x²+O(x³); portanto L=√2 ln(1/ε)+O(1) quando ε→0. Em ε=0 a distância até r=1 diverge; não é garganta atravessável a distância finita. h>0 para r>1, t global, sem CTC. Defasagem hipotética com exterior plano D=10 exige Δt>D+L para percurso timelike idealizado; nenhuma junção global implementada.
+## Cálculo
+JavaScript V8, precisão dupla, versão exata indisponível. Simpson em u=√(r−1), N=16384 e 32768. Integrando 2u/√h, limite em u=0 é 2/√ε; multiplicar integral por 2. h=[x(2+x)−(2−ε)log1p(x)]/(1+x)². Código reproduzível e entradas no JSON. Resultados:
+{"epsilon":1,"delta":1,"nec":-0.039788735772973836,"length":4.4092921923711135,"error":2.7533531010703882e-14,"offset_threshold_D10":14.409292192371113}
+{"epsilon":0.1,"delta":1.9,"nec":-0.0039788735772973835,"length":7.804378938714618,"error":1.4210854715202004e-14,"offset_threshold_D10":17.804378938714617}
+{"epsilon":0.01,"delta":1.99,"nec":-0.0003978873577297384,"length":11.133398273112052,"error":6.217248937900877e-14,"offset_threshold_D10":21.13339827311205}
+{"epsilon":0.001,"delta":1.999,"nec":-0.00003978873577297384,"length":14.40412380886555,"error":1.0658141036401503e-14,"offset_threshold_D10":24.40412380886555}
+{"epsilon":0.0001,"delta":1.9999,"nec":-0.0000039788735772973834,"length":17.66263863441315,"error":1.0658141036401503e-14,"offset_threshold_D10":27.66263863441315}
+{"epsilon":0.00001,"delta":1.99999,"nec":-3.978873577297384e-7,"length":20.919275711390092,"error":6.235012506294879e-12,"offset_threshold_D10":30.919275711390092}
+Diferença entre malhas é diagnóstico, não limite rigoroso de erro. Sem perturbações acopladas, sem tensor quântico renormalizado, sem evidência experimental. O phantom da rodada 032 continua necessário na reconstrução. Próximo: derivar operador de perturbação radial regular na garganta com potencial fixado; testar convergência e modos negativos. Referências de contexto: https://doi.org/10.1119/1.15620 ; https://doi.org/10.1103/PhysRevLett.61.1446 ; https://doi.org/10.1103/PhysRevD.53.5496 ; https://doi.org/10.1103/PhysRevD.46.603 .

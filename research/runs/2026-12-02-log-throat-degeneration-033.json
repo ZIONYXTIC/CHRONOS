@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-02",
+  "software": "JavaScript V8 binary64; version unavailable",
+  "units": "G=c=r0=1",
+  "N": [
+    16384,
+    32768
+  ],
+  "code": "function length(e,N){let s=0;for(let i=0;i<=N;i++){let u=i/N,x=u*u;let h=x===0?0:(x*(2+x)-(2-e)*Math.log1p(x))/((1+x)**2);let y=i===0?2/Math.sqrt(e):2*u/Math.sqrt(h);s+=(i===0||i===N?1:i%2?4:2)*y;}return 2*s/(3*N);}",
+  "rows": [
+    {
+      "epsilon": 1,
+      "delta": 1,
+      "nec": -0.039788735772973836,
+      "length": 4.4092921923711135,
+      "error": 2.7533531010703882e-14,
+      "offset_threshold_D10": 14.409292192371113
+    },
+    {
+      "epsilon": 0.1,
+      "delta": 1.9,
+      "nec": -0.0039788735772973835,
+      "length": 7.804378938714618,
+      "error": 1.4210854715202004e-14,
+      "offset_threshold_D10": 17.804378938714617
+    },
+    {
+      "epsilon": 0.01,
+      "delta": 1.99,
+      "nec": -0.0003978873577297384,
+      "length": 11.133398273112052,
+      "error": 6.217248937900877e-14,
+      "offset_threshold_D10": 21.13339827311205
+    },
+    {
+      "epsilon": 0.001,
+      "delta": 1.999,
+      "nec": -0.00003978873577297384,
+      "length": 14.40412380886555,
+      "error": 1.0658141036401503e-14,
+      "offset_threshold_D10": 24.40412380886555
+    },
+    {
+      "epsilon": 0.0001,
+      "delta": 1.9999,
+      "nec": -0.0000039788735772973834,
+      "length": 17.66263863441315,
+      "error": 1.0658141036401503e-14,
+      "offset_threshold_D10": 27.66263863441315
+    },
+    {
+      "epsilon": 0.00001,
+      "delta": 1.99999,
+      "nec": -3.978873577297384e-7,
+      "length": 20.919275711390092,
+      "error": 6.235012506294879e-12,
+      "offset_threshold_D10": 30.919275711390092
+    }
+  ]
+}

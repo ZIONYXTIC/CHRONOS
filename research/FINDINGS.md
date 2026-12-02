@@ -41,3 +41,5 @@
 | [030](runs/2026-11-29-scalar-maxwell-flux-030.md) | 2026-11-29 | Fonte escalar + Maxwell livre | 42 pontos; carga requerida não constante para a≠1; sem CTC |
 
 - 032 (2026-12-01): b=(1+d ln r)/r, 0<d<2, permite fonte phantom + Maxwell com f=4/d constante e V=d/(32πr⁴); 30 avaliações, NEC negativa, sem CTC ou estabilidade demonstrada.
+
+- 033 (2026-12-02): garganta logarítmica, distância L diverge como √2 ln(1/ε), seis quadraturas; NEC tende a zero mas travessia diverge; sem CTC ou estabilidade.
