@@ -50,3 +50,5 @@
 - Rodada 032: alterar perfil radial permite acoplamento Maxwell constante positivo e regular — sustentada analiticamente e em 30 avaliações; estabilidade e admissibilidade quântica não testadas. Próxima: perturbações radiais com potencial fixado.
 
 - Rodada 033: limite ε→0 elimina NEC local mantendo travessia finita — refutado analiticamente; seis quadraturas. Estabilidade permanece pendente.
+
+- Rodada 034: NEC local→0 implica ANEC→0 na família logarítmica — refutada analiticamente e por quadratura. Estabilidade radial acoplada pendente.
