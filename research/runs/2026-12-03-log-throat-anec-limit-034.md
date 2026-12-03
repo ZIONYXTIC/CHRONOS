@@ -1,0 +1,11 @@
+# CHRONOS 034 — 2026-12-03
+Escopo, README, hipóteses, índices, listagem runs e 033 consultados. Novo teste: ANEC global da família logarítmica, não estabilidade radial (adiada por exigir operador acoplado regular).
+G=c=r0=1; ultrastática; h=1-(1+δ ln r)/r²; ε=2−δ. Para ε>0, h>0 em r>1, dois extremos planos, t global, sem CTC. NEC garganta=−ε/(8π). Para geodésica radial nula completa com energia de Killing 1, rho+p_r=−r''/(4πr); integração por partes com r'/r→0 nos extremos dá I=−(1/4π)∫(r'/r)² dl=−(1/2π)∫_1^∞ sqrt(h)/r² dr. Com x=1/r, I=−(1/2π)∫_0^1 sqrt(1−x²+(2−ε)x² ln x) dx. Por convergência dominada, limite ε→0+ é estritamente negativo; integrando positivo no interior. ε=0 é apenas limite da integral, não trajetória atravessável. ε=2 controle Ellis, I=−1/8. Simpson 32768 e 65536, JavaScript V8 precisão dupla (versão exata indisponível); diferença de malhas não é cota rigorosa. Código no JSON.
+{"e":2,"anec":-0.1249999989108465,"difference":1.9914419557842677e-9,"nec":-0.07957747154594767}
+{"e":1,"anec":-0.11183606433877248,"difference":1.4081591587222775e-9,"nec":-0.039788735772973836}
+{"e":0.1,"anec":-0.09666532612071511,"difference":4.4527095899304925e-10,"nec":-0.0039788735772973835}
+{"e":0.01,"anec":-0.09470792005469703,"difference":1.407220173721413e-10,"nec":-0.0003978873577297384}
+{"e":0.001,"anec":-0.09449849342779305,"difference":4.422408272919398e-11,"nec":-0.00003978873577297384}
+{"e":0.00001,"anec":-0.0944751587249746,"difference":2.464126125367727e-12,"nec":-3.978873577297384e-7}
+{"e":0,"anec":-0.09447492254751441,"difference":1.3600232051658168e-15,"nec":0}
+Redução local de NEC não elimina ANEC; limite ≈−0.09447492, 75.58% da magnitude Ellis. Não é energia total em joules. Sem estabilidade dinâmica, junção temporal, tensor renormalizado, evidência experimental. Referências de contexto previamente registradas, sem nova consulta editorial: https://doi.org/10.1119/1.15620 ; https://doi.org/10.1103/PhysRevD.53.5496 ; https://doi.org/10.1103/PhysRevD.46.603. Próximo: operador radial acoplado com potencial fixo e condições de contorno regulares.
