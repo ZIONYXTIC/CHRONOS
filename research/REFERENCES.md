@@ -107,3 +107,5 @@ Referências de contexto já registradas; identidade ANEC derivada no relatório
 - Rodada 032 (2026-12-01), fundamentação: https://doi.org/10.1119/1.15620 ; https://doi.org/10.1103/PhysRevD.53.5496 ; https://doi.org/10.1103/PhysRevD.46.603 (referências de base, não validação experimental).
 
 - Rodada 033: Morris–Thorne https://doi.org/10.1119/1.15620 ; Morris–Thorne–Yurtsever https://doi.org/10.1103/PhysRevLett.61.1446 ; Ford–Roman https://doi.org/10.1103/PhysRevD.53.5496 ; Hawking https://doi.org/10.1103/PhysRevD.46.603 — contexto, sem cálculo quântico.
+
+- Rodada 034: https://doi.org/10.1119/1.15620 ; https://doi.org/10.1103/PhysRevD.53.5496 ; https://doi.org/10.1103/PhysRevD.46.603 — contexto previamente registrado; sem cálculo quântico ou nova consulta editorial.
