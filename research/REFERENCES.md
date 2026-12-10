@@ -111,3 +111,8 @@ Referências de contexto já registradas; identidade ANEC derivada no relatório
 - Rodada 034: https://doi.org/10.1119/1.15620 ; https://doi.org/10.1103/PhysRevD.53.5496 ; https://doi.org/10.1103/PhysRevD.46.603 — contexto previamente registrado; sem cálculo quântico ou nova consulta editorial.
 
 - Rodada 037: González, Guzmán e Sarbach, Instability of wormholes supported by a ghost scalar field I, https://arxiv.org/abs/0806.0608 — operador mestre de referência; bibliografia não relida nesta execução.
+
+## Rodada 041 — 2026-12-10
+- https://doi.org/10.1103/PhysRevD.97.124040
+- https://doi.org/10.3390/universe5020052
+- https://arxiv.org/abs/1812.07022
