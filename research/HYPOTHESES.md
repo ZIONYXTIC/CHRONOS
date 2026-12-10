@@ -54,3 +54,5 @@
 - Rodada 034: NEC local→0 implica ANEC→0 na família logarítmica — refutada analiticamente e por quadratura. Estabilidade radial acoplada pendente.
 
 - Rodada 037: estabilidade do setor radial acoplado de Ellis simétrico — refutada pelo operador mestre publicado, teste variacional e nove discretizações. Próximo: operador regular para garganta logarítmica; não extrapolar.
+
+- Rodada 041: Horndeski estática esférica assintoticamente plana não contorna o teorema de estabilidade publicado sob suas hipóteses; 16 cotas condicionais. Próximo: ação beyond Horndeski explícita e estabilidade completa.
