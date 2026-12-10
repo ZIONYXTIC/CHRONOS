@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-10",
+  "id": "2026-12-10-horndeski-integral-obstruction-041",
+  "classification": "literature review and algebraic numerical bounds",
+  "software": "JavaScript V8 double precision",
+  "formula": "2*abs(y0)/F",
+  "code": "for(const F of [0.1,0.5,1,2]) for(const y0 of [-4,-1,1,4]) console.log({F,y0,direction:y0<0?1:-1,bound:2*Math.abs(y0)/F});",
+  "rows": [
+    {
+      "F": 0.1,
+      "y0": -4,
+      "direction": 1,
+      "bound": 80
+    },
+    {
+      "F": 0.1,
+      "y0": -1,
+      "direction": 1,
+      "bound": 20
+    },
+    {
+      "F": 0.1,
+      "y0": 1,
+      "direction": -1,
+      "bound": 20
+    },
+    {
+      "F": 0.1,
+      "y0": 4,
+      "direction": -1,
+      "bound": 80
+    },
+    {
+      "F": 0.5,
+      "y0": -4,
+      "direction": 1,
+      "bound": 16
+    },
+    {
+      "F": 0.5,
+      "y0": -1,
+      "direction": 1,
+      "bound": 4
+    },
+    {
+      "F": 0.5,
+      "y0": 1,
+      "direction": -1,
+      "bound": 4
+    },
+    {
+      "F": 0.5,
+      "y0": 4,
+      "direction": -1,
+      "bound": 16
+    },
+    {
+      "F": 1,
+      "y0": -4,
+      "direction": 1,
+      "bound": 8
+    },
+    {
+      "F": 1,
+      "y0": -1,
+      "direction": 1,
+      "bound": 2
+    },
+    {
+      "F": 1,
+      "y0": 1,
+      "direction": -1,
+      "bound": 2
+    },
+    {
+      "F": 1,
+      "y0": 4,
+      "direction": -1,
+      "bound": 8
+    },
+    {
+      "F": 2,
+      "y0": -4,
+      "direction": 1,
+      "bound": 4
+    },
+    {
+      "F": 2,
+      "y0": -1,
+      "direction": 1,
+      "bound": 1
+    },
+    {
+      "F": 2,
+      "y0": 1,
+      "direction": -1,
+      "bound": 1
+    },
+    {
+      "F": 2,
+      "y0": 4,
+      "direction": -1,
+      "bound": 4
+    }
+  ],
+  "refs": [
+    "https://doi.org/10.1103/PhysRevD.97.124040",
+    "https://doi.org/10.3390/universe5020052",
+    "https://arxiv.org/abs/1812.07022"
+  ],
+  "limitations": "No field evolution, physical NEC, quantum backreaction or CTC calculation"
+}
