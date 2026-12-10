@@ -47,3 +47,5 @@
 - 034 (2026-12-03): ANEC radial logarítmica permanece negativa no limite de degeneração; seis geometrias e um limite formal; sem estabilidade ou CTC. [Relatório](runs/2026-12-03-log-throat-anec-limit-034.md)
 
 - 037 (2026-12-06): controle Ellis acoplado, autovalor negativo ≈−1.3971, nove malhas/domínios; instabilidade linear, sem CTC. [Relatório](runs/2026-12-06-ellis-coupled-mode-037.md)
+
+- 041 (2026-12-10): obstrução integral Horndeski, 16 cotas algébricas condicionais, 1–80; sem evolução ou CTC. [Relatório](runs/2026-12-10-horndeski-integral-obstruction-041.md)
