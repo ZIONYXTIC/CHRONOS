@@ -116,3 +116,5 @@ Referências de contexto já registradas; identidade ANEC derivada no relatório
 - https://doi.org/10.1103/PhysRevD.97.124040
 - https://doi.org/10.3390/universe5020052
 - https://arxiv.org/abs/1812.07022
+
+- Rodada 043: Hawking https://doi.org/10.1103/PhysRevD.46.603 ; Kay et al. https://doi.org/10.1007/s002200050042 — contexto já cadastrado, sem releitura editorial.

@@ -49,3 +49,5 @@
 - 037 (2026-12-06): controle Ellis acoplado, autovalor negativo ≈−1.3971, nove malhas/domínios; instabilidade linear, sem CTC. [Relatório](runs/2026-12-06-ellis-coupled-mode-037.md)
 
 - 041 (2026-12-10): obstrução integral Horndeski, 16 cotas algébricas condicionais, 1–80; sem evolução ou CTC. [Relatório](runs/2026-12-10-horndeski-integral-obstruction-041.md)
+
+- 043 (2026-12-11): perfil axial localizado da rodada 042, NEC direcional negativa em x=1 para todo α≠0; 36 avaliações; sem fonte física ou estabilidade. [Relatório](runs/2026-12-11-axial-nec-diagnostic-043.md)
