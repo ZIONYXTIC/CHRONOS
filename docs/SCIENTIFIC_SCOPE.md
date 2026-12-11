@@ -10,3 +10,6 @@
 
 ## Atualização 2026-11-11
 O estudo passa a ter trilhas GR, EM e Q documentadas em [RECALIBRATION_2026-11-11](RECALIBRATION_2026-11-11.md). A trilha EM usa Einstein–Maxwell apenas onde existirem soluções e testes matemáticos consistentes. O demonstrador LAB-01 é uma maquete didática com medições magnéticas e analogia óptica, **não um gerador de curvatura gravitacional ou máquina do tempo**.
+
+## Diretriz de investigação independente (2026-12-11)
+A partir de 2026-12-11, priorizar novos modelos originais e testes independentes conforme [PROTOCOLO_DE_PESQUISA_INDEPENDENTE.md](PROTOCOLO_DE_PESQUISA_INDEPENDENTE.md). Pesquisas anteriores são fontes de contexto e verificação, não justificativa para encerrar uma linha apenas por insucesso alheio. Resultados físicos estabelecidos e teoremas só podem ser contestados com definição precisa de hipóteses alternativas e testes reprodutíveis. Preservar rigor, diferenciação entre teoria/simulação/experimento e integridade do histórico.
