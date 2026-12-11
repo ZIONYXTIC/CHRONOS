@@ -51,3 +51,5 @@
 - 041 (2026-12-10): obstrução integral Horndeski, 16 cotas algébricas condicionais, 1–80; sem evolução ou CTC. [Relatório](runs/2026-12-10-horndeski-integral-obstruction-041.md)
 
 - 043 (2026-12-11): perfil axial localizado da rodada 042, NEC direcional negativa em x=1 para todo α≠0; 36 avaliações; sem fonte física ou estabilidade. [Relatório](runs/2026-12-11-axial-nec-diagnostic-043.md)
+
+- 044 (2026-12-11): DTC-02, 30 pares, 15 CTC amostradas, 29 violações NEC; obstrução analítica para toda a família não trivial. [Relatório](runs/2026-12-11-axial-spatial-deformation-044.md)

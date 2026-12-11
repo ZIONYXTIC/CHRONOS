@@ -58,3 +58,5 @@
 - Rodada 041: Horndeski estática esférica assintoticamente plana não contorna o teorema de estabilidade publicado sob suas hipóteses; 16 cotas condicionais. Próximo: ação beyond Horndeski explícita e estabilidade completa.
 
 - Rodada 043: hipótese de NEC preservada no perfil axial gaussiano refutada pela contração nula direcional em x=1. Próximo: B variável e localização axial.
+
+- Rodada 044: deformação B gaussiana elimina NEC negativa global preservando CTC — refutada dentro da família; compensação local não elimina violação na cauda. Próximo: lapse variável e localização axial.
