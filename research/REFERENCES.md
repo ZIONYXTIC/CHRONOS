@@ -122,3 +122,5 @@ Referências de contexto já registradas; identidade ANEC derivada no relatório
 - Rodada 044: Hawking https://doi.org/10.1103/PhysRevD.46.603 ; Kay et al. https://doi.org/10.1007/s002200050042 — contexto previamente cadastrado, sem nova leitura editorial.
 
 - Rodada 045: https://doi.org/10.1103/PhysRevD.46.603 ; https://doi.org/10.1007/s002200050042 — contexto previamente registrado, sem nova leitura editorial.
+
+- Rodada 046: https://doi.org/10.1103/PhysRevD.46.603 ; https://doi.org/10.1007/s002200050042 — contexto previamente cadastrado, sem releitura editorial.

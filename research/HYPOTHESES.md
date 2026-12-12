@@ -62,3 +62,5 @@
 - Rodada 044: deformação B gaussiana elimina NEC negativa global preservando CTC — refutada dentro da família; compensação local não elimina violação na cauda. Próximo: lapse variável e localização axial.
 
 - Rodada 045: lapse gaussiano elimina NEC negativa preservando CTC — não sustentada na grade; próximo: localização axial e validação tensorial independente.
+
+- Rodada 046: localização longitudinal gaussiana elimina NEC negativa na base plana — refutada analiticamente e por diferenças finitas. Próximo: base espacial curva localizada; estabilidade pendente.

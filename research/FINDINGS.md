@@ -55,3 +55,5 @@
 - 044 (2026-12-11): DTC-02, 30 pares, 15 CTC amostradas, 29 violações NEC; obstrução analítica para toda a família não trivial. [Relatório](runs/2026-12-11-axial-spatial-deformation-044.md)
 
 - 045 (2026-12-12): DTC-03, lapse variável, 30 pares triplos, 13 CTC amostradas, 13 com NEC negativa direcional. [Relatório](runs/2026-12-12-axial-lapse-nec-045.md)
+
+- 046 (2026-12-12): DTC-04 base plana, localização longitudinal; 25 pares, 10 CTC matemáticas, 20 violações NEC; obstrução analítica local para α≠0. [Relatório](runs/2026-12-12-localized-axial-nec-046.md)
