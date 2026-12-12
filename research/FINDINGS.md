@@ -53,3 +53,5 @@
 - 043 (2026-12-11): perfil axial localizado da rodada 042, NEC direcional negativa em x=1 para todo α≠0; 36 avaliações; sem fonte física ou estabilidade. [Relatório](runs/2026-12-11-axial-nec-diagnostic-043.md)
 
 - 044 (2026-12-11): DTC-02, 30 pares, 15 CTC amostradas, 29 violações NEC; obstrução analítica para toda a família não trivial. [Relatório](runs/2026-12-11-axial-spatial-deformation-044.md)
+
+- 045 (2026-12-12): DTC-03, lapse variável, 30 pares triplos, 13 CTC amostradas, 13 com NEC negativa direcional. [Relatório](runs/2026-12-12-axial-lapse-nec-045.md)
