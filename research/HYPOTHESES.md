@@ -66,3 +66,5 @@
 - Rodada 046: localização longitudinal gaussiana elimina NEC negativa na base plana — refutada analiticamente e por diferenças finitas. Próximo: base espacial curva localizada; estabilidade pendente.
 
 - Rodada 047: compensação conforme da NEC direcional no ponto crítico: 0 candidatos com CTC equatorial sem violação nas três direções; NEC completa/global não demonstrada. Próximo: varredura fora do ponto.
+
+- Rodada 048: escalas conformes independentes permitem compensação local com CTC; sustentada em um candidato, mas NEC global refutada por testemunha radial. Próximo: caudas alternativas e validação tensorial.

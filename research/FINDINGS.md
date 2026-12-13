@@ -59,3 +59,5 @@
 - 046 (2026-12-12): DTC-04 base plana, localização longitudinal; 25 pares, 10 CTC matemáticas, 20 violações NEC; obstrução analítica local para α≠0. [Relatório](runs/2026-12-12-localized-axial-nec-046.md)
 
 - 047 (2026-12-12): DTC-05 base conforme, 75 configurações, 39 testemunhas CTC, 0 sem violação nas três direções no ponto crítico; NEC global não testada. [Relatório](runs/2026-12-12-conformal-base-nec-047.md)
+
+- 048 (2026-12-13): DTC-06, 180 configurações, 114 CTC amostradas, uma com NEC local preservada no ponto crítico, refutada globalmente por testemunha radial em r=5. [Relatório](runs/2026-12-13-independent-conformal-scales-048.md)
