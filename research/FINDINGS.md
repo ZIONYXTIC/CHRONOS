@@ -61,3 +61,5 @@
 - 047 (2026-12-12): DTC-05 base conforme, 75 configurações, 39 testemunhas CTC, 0 sem violação nas três direções no ponto crítico; NEC global não testada. [Relatório](runs/2026-12-12-conformal-base-nec-047.md)
 
 - 048 (2026-12-13): DTC-06, 180 configurações, 114 CTC amostradas, uma com NEC local preservada no ponto crítico, refutada globalmente por testemunha radial em r=5. [Relatório](runs/2026-12-13-independent-conformal-scales-048.md)
+
+- 049 (2026-12-13): DTC-07 cauda positiva de potência, 324 configurações, 153 CTC amostradas; obstrução NEC assintótica para β,n>0. [Relatório](runs/2026-12-13-power-tail-nec-049.md)

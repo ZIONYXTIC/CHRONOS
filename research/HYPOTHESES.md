@@ -68,3 +68,5 @@
 - Rodada 047: compensação conforme da NEC direcional no ponto crítico: 0 candidatos com CTC equatorial sem violação nas três direções; NEC completa/global não demonstrada. Próximo: varredura fora do ponto.
 
 - Rodada 048: escalas conformes independentes permitem compensação local com CTC; sustentada em um candidato, mas NEC global refutada por testemunha radial. Próximo: caudas alternativas e validação tensorial.
+
+- Rodada 049: cauda conforme positiva de potência elimina NEC periférica — refutada analiticamente sob as hipóteses do modelo. Próximo: perfil com mudança de sinal e validação tensorial.
