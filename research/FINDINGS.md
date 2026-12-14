@@ -65,3 +65,5 @@
 - 049 (2026-12-13): DTC-07 cauda positiva de potência, 324 configurações, 153 CTC amostradas; obstrução NEC assintótica para β,n>0. [Relatório](runs/2026-12-13-power-tail-nec-049.md)
 
 | [051](runs/2026-12-14-signed-spherical-nec-051.md) | 2026-12-14 | DTC-08 caudas assinadas esféricas | 122/122 CTC amostradas com testemunha NEC negativa; sem viabilidade física |
+
+- 052: DTC-04, novo observável: 12 geodésicas temporais fechadas, todas orbitalmente instáveis; 6 controles. [Relatório](runs/2026-12-14-closed-geodesic-stability-052.md)

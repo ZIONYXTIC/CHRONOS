@@ -72,3 +72,5 @@
 - Rodada 049: cauda conforme positiva de potência elimina NEC periférica — refutada analiticamente sob as hipóteses do modelo. Próximo: perfil com mudança de sinal e validação tensorial.
 
 - Rodada 051: caudas assinadas esféricas preservam NEC global com CTC — não sustentada na grade; 122/122 candidatos refutados por testemunha. Próximo: validação tensorial independente e lapse variável.
+
+- H-052: geodésica temporal fechada estável na DTC-04 — refutada para a órbita circular externa; testar lapse independente.
