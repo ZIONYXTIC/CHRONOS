@@ -67,3 +67,5 @@
 | [051](runs/2026-12-14-signed-spherical-nec-051.md) | 2026-12-14 | DTC-08 caudas assinadas esféricas | 122/122 CTC amostradas com testemunha NEC negativa; sem viabilidade física |
 
 - 052: DTC-04, novo observável: 12 geodésicas temporais fechadas, todas orbitalmente instáveis; 6 controles. [Relatório](runs/2026-12-14-closed-geodesic-stability-052.md)
+
+- 053: lapse localizado, 28/48 casos com modos transversais oscilatórios; NEC testemunha permanece negativa. [Relatório](runs/2026-12-14-local-lapse-orbital-053.md)
