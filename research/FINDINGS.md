@@ -63,3 +63,5 @@
 - 048 (2026-12-13): DTC-06, 180 configurações, 114 CTC amostradas, uma com NEC local preservada no ponto crítico, refutada globalmente por testemunha radial em r=5. [Relatório](runs/2026-12-13-independent-conformal-scales-048.md)
 
 - 049 (2026-12-13): DTC-07 cauda positiva de potência, 324 configurações, 153 CTC amostradas; obstrução NEC assintótica para β,n>0. [Relatório](runs/2026-12-13-power-tail-nec-049.md)
+
+| [051](runs/2026-12-14-signed-spherical-nec-051.md) | 2026-12-14 | DTC-08 caudas assinadas esféricas | 122/122 CTC amostradas com testemunha NEC negativa; sem viabilidade física |

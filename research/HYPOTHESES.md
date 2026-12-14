@@ -70,3 +70,5 @@
 - Rodada 048: escalas conformes independentes permitem compensação local com CTC; sustentada em um candidato, mas NEC global refutada por testemunha radial. Próximo: caudas alternativas e validação tensorial.
 
 - Rodada 049: cauda conforme positiva de potência elimina NEC periférica — refutada analiticamente sob as hipóteses do modelo. Próximo: perfil com mudança de sinal e validação tensorial.
+
+- Rodada 051: caudas assinadas esféricas preservam NEC global com CTC — não sustentada na grade; 122/122 candidatos refutados por testemunha. Próximo: validação tensorial independente e lapse variável.
