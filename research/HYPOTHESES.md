@@ -76,3 +76,5 @@
 - H-052: geodésica temporal fechada estável na DTC-04 — refutada para a órbita circular externa; testar lapse independente.
 
 - H-053: lapse localizado estabiliza modos transversais lineares de geodésica fechada — sustentada na grade, não estabilidade gravitacional nem admissibilidade energética.
+
+- H-056: lapse e fator conforme gaussianos combinados preservam CTC sem testemunha NEC negativa — refutada na grade de 27 casos, 15 candidatos CTC. Próximo: escalas independentes e minimização angular completa.
