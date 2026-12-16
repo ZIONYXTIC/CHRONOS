@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 800" width="1120" height="800">
+<defs><marker id="arr" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto-start-reverse"><path d="M0 0 8 4 0 8z" fill="#385a72"/></marker><style>text{font-family:Arial,sans-serif;fill:#19364b;font-size:14px}.dim{stroke:#385a72;stroke-width:1.3;fill:none;marker-start:url(#arr);marker-end:url(#arr)}.ext{stroke:#8495a4;stroke-width:1;fill:none}.line{stroke:#19364b;stroke-width:2;fill:none}.note{font-size:12px}.head{font-size:21px;font-weight:bold}.small{font-size:11px}</style></defs>
+<rect width="1120" height="800" fill="#f8fbfd"/><rect x="18" y="18" width="1084" height="764" fill="none" stroke="#19364b" stroke-width="2"/>
+<text x="42" y="54" class="head">CHRONOS MK-01 | ARRANJO MECÂNICO PRELIMINAR</text>
+<text x="42" y="79">JFP Sistemas Ltda. • REV 0.1 • cotas nominais em mm • NÃO LIBERADO PARA FABRICAÇÃO</text>
+<!-- top: 1 px per mm -->
+<text x="90" y="114" font-weight="bold">VISTA SUPERIOR — base 500 × 400</text>
+<rect x="90" y="145" width="500" height="400" rx="4" fill="#e0e8ee" stroke="#19364b" stroke-width="2"/>
+<rect x="100" y="175" width="340" height="340" rx="4" fill="#c8eaf1" fill-opacity=".50" stroke="#1d7792" stroke-width="2"/>
+<circle cx="270" cy="345" r="120" fill="#a4bdc9" stroke="#19364b" stroke-width="2"/>
+<circle cx="270" cy="345" r="13" fill="#fff" stroke="#19364b" stroke-width="2"/>
+<path d="M125 345H415 M270 199V491" stroke="#536d7d" stroke-dasharray="10 5 2 5"/>
+<rect x="460" y="215" width="120" height="260" rx="4" fill="#fff" stroke="#19364b" stroke-width="2"/>
+<circle cx="520" cy="247" r="17" fill="#e65d52" stroke="#943832" stroke-width="2"/><text x="520" y="280" text-anchor="middle" class="small">PARADA</text>
+<rect x="480" y="300" width="80" height="32" fill="#bce3dc" stroke="#19364b"/><text x="520" y="320" text-anchor="middle" class="small">COMANDO</text>
+<rect x="480" y="355" width="80" height="48" fill="#d6e5ee" stroke="#19364b"/><text x="520" y="382" text-anchor="middle" class="small">ESP32</text>
+<path d="M100 175H440 M100 175V155 M440 175V155" class="ext"/><path d="M100 163H440" class="dim"/><text x="270" y="158" text-anchor="middle" class="note">340 (proteção)</text>
+<path d="M90 545V578 M590 545V578" class="ext"/><path d="M90 570H590" class="dim"/><text x="340" y="565" text-anchor="middle">500</text>
+<path d="M90 145H58 M90 545H58" class="ext"/><path d="M66 145V545" class="dim"/><text x="56" y="350" transform="rotate(-90 56 350)" text-anchor="middle">400</text>
+<path d="M150 345H390" class="dim"/><text x="270" y="336" text-anchor="middle" font-weight="bold">Ø240</text>
+<text x="270" y="435" text-anchor="middle" font-size="13">Rotor / centro (180,200)</text>
+<text x="270" y="500" text-anchor="middle" class="note">Tampa transparente intertravada</text>
+<text x="95" y="535" class="small">origem XY frontal esquerda</text>
+<!-- right front view 0.75 -->
+<text x="650" y="114" font-weight="bold">VISTA FRONTAL — envelope</text>
+<rect x="655" y="325" width="375" height="13.5" fill="#e0e8ee" stroke="#19364b" stroke-width="2"/>
+<rect x="662.5" y="160" width="255" height="165" rx="3" fill="#c8eaf1" fill-opacity=".45" stroke="#1d7792" stroke-width="2"/>
+<rect x="700" y="271" width="180" height="5.25" fill="#a4bdc9" stroke="#19364b" stroke-width="2"/>
+<rect x="752" y="278" width="76" height="47" fill="#bac8d1" stroke="#19364b" stroke-width="2"/>
+<path d="M790 149V325" stroke="#536d7d" stroke-dasharray="10 5 2 5"/>
+<rect x="932.5" y="250" width="90" height="75" fill="#fff" stroke="#19364b" stroke-width="2"/>
+<rect x="669" y="338.5" width="32" height="11.25" fill="#536d7d"/><rect x="984" y="338.5" width="32" height="11.25" fill="#536d7d"/>
+<path d="M655 160H635 M655 325H635" class="ext"/><path d="M640 160V325" class="dim"/><text x="633" y="242" transform="rotate(-90 633 242)" text-anchor="middle" class="note">220</text>
+<path d="M1030 160H1060 M1030 350H1060" class="ext"/><path d="M1053 160V350" class="dim"/><text x="1067" y="255" transform="rotate(-90 1067 255)" text-anchor="middle" class="note">253 total</text>
+<path d="M880 276H910" class="ext"/><path d="M902 276V325" class="dim"/><text x="910" y="302" class="small">65</text>
+<text x="790" y="188" text-anchor="middle">Proteção fechada</text><text x="790" y="313" text-anchor="middle" class="small">Plataforma comercial</text>
+<text x="655" y="375" class="note">Base 18 • pés 15 • altura de rotor nominal 65</text>
+<text x="650" y="416" font-weight="bold">ESQUEMA FUNCIONAL (não é fiação)</text>
+<g><rect x="650" y="435" width="115" height="51" rx="6" fill="#fff" stroke="#19364b"/><text x="707" y="457" text-anchor="middle" class="note">Fonte externa</text><text x="707" y="473" text-anchor="middle" class="note">12 V</text><rect x="788" y="435" width="115" height="51" rx="6" fill="#ffe8dd" stroke="#19364b"/><text x="845" y="457" text-anchor="middle" class="note">Corte / tampa</text><text x="845" y="473" text-anchor="middle" class="note">independente</text><rect x="926" y="435" width="115" height="51" rx="6" fill="#fff" stroke="#19364b"/><text x="983" y="457" text-anchor="middle" class="note">Motor + controle</text><text x="983" y="473" text-anchor="middle" class="note">original</text><path d="M765 460H788 M903 460H926" stroke="#385a72" marker-end="url(#arr)" fill="none"/>
+<rect x="650" y="515" width="115" height="51" rx="6" fill="#fff" stroke="#19364b"/><text x="707" y="537" text-anchor="middle" class="note">Encoder / IMU</text><text x="707" y="553" text-anchor="middle" class="note">temperatura</text><rect x="788" y="515" width="115" height="51" rx="6" fill="#d5eee8" stroke="#19364b"/><text x="845" y="545" text-anchor="middle" class="note">ESP32 / USB</text><rect x="926" y="515" width="115" height="51" rx="6" fill="#fff" stroke="#19364b"/><text x="983" y="537" text-anchor="middle" class="note">Mac / registro</text><text x="983" y="553" text-anchor="middle" class="note">dados brutos</text><path d="M765 540H788 M903 540H926" stroke="#385a72" marker-end="url(#arr)" fill="none"/></g>
+<path d="M42 610H1078" stroke="#19364b"/>
+<text x="42" y="638" font-weight="bold">NOTAS DE PROJETO</text>
+<text x="42" y="663">1. Selecionar plataforma de baixa energia ≤30 RPM; validar fixação, folgas e proteção antes da fabricação.</text>
+<text x="42" y="685">2. Dimensões propostas não substituem desenhos de fabricação e análise de risco por responsável habilitado.</text>
+<text x="42" y="707">3. O circuito de segurança não depende do ESP32. Sem laser, alta tensão ou massa adicional na revisão 0.1.</text>
+<text x="42" y="729">4. Bancada de metrologia: não produz nem demonstra curvas temporais fechadas físicas.</text>
+<text x="42" y="756" class="note">Documento MK01-MEC-001 | 2026-12-16 | revisão preliminar | vistas em escalas diferentes, cotas prevalecem</text></svg>
