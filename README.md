@@ -13,3 +13,7 @@ Projeto de investigação teórica e numérica de relatividade geral, geometrias
 - [Referências](research/REFERENCES.md)
 
 Dados brutos e relatórios científicos das rodadas 001–004 estão versionados em `research/runs/`. As contagens positivas das rodadas 001 e 004 são apenas critérios matemáticos condicionais, não curvas temporais fechadas demonstradas em soluções físicas das equações de Einstein.
+
+## Prototipagem de bancada
+- [LAB-01 — demonstrador de óptica e magnetometria](prototypes/LAB-01.md).
+- [CHRONOS MK-01 — projeto preliminar de bancada rotativa (rev. 0.1)](prototypes/MK-01/README.md): desenho, materiais, segurança, arquitetura de aquisição e previsões numéricas reproduzíveis. Não fabricado, não ensaiado, não é máquina do tempo; requer revisão especializada antes da fabricação.
