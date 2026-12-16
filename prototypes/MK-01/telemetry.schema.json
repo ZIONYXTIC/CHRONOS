@@ -1,0 +1,69 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "MK-01 telemetria proposta",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "run_id",
+    "seq",
+    "monotonic_us",
+    "count_total",
+    "window_us",
+    "rpm",
+    "temperature_c",
+    "accel_rms_m_s2",
+    "state",
+    "valid"
+  ],
+  "properties": {
+    "run_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "seq": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "monotonic_us": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "count_total": {
+      "type": "integer"
+    },
+    "window_us": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "rpm": {
+      "type": "number"
+    },
+    "temperature_c": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "accel_rms_m_s2": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "state": {
+      "enum": [
+        "STOP",
+        "RUN",
+        "FAULT",
+        "UNKNOWN"
+      ]
+    },
+    "valid": {
+      "type": "boolean"
+    },
+    "reason": {
+      "type": "string"
+    }
+  }
+}
