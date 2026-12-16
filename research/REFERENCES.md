@@ -138,3 +138,5 @@ Referências de contexto já registradas; identidade ANEC derivada no relatório
 - Rodada 053: https://doi.org/10.1103/PhysRevD.46.603 ; https://doi.org/10.1007/s002200050042 — contexto previamente cadastrado, sem releitura editorial.
 
 - Rodada 056: https://doi.org/10.1103/PhysRevD.46.603 ; https://doi.org/10.1007/s002200050042 — contexto previamente cadastrado, sem releitura editorial; Ricci calculado diretamente da métrica.
+
+- Rodada 057: https://doi.org/10.1103/PhysRevD.46.603 ; https://doi.org/10.1007/s002200050042 ; https://doi.org/10.1103/PhysRevD.53.5496 — contexto previamente registrado, sem releitura editorial.
