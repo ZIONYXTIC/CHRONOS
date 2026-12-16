@@ -1,0 +1,14 @@
+id;item;quantidade;estimativa_min_BRL;estimativa_max_BRL
+M01;Base rígida 500 × 400 × 18 mm, pés antiderrapantes;1;140;220
+M02;Plataforma comercial 12 V, reversível, ≤30 rpm, rotor compatível Ø240 mm;1;260;450
+M03;Carcaça transparente de policarbonato com tampa intertravada; cotas preliminares;1;220;380
+M04;Suportes, acoplamento protegido, fixadores e marcação do rotor;1;100;160
+E01;ESP32 DevKit 3,3 V lógico;1;65;100
+E02;Encoder A/B 60 PPR, saída compatível/integrada;1;75;150
+E03;IMU 6 eixos e sensor de temperatura ambiente;1;75;140
+E04;Corte de acionamento, parada de emergência e intertravamento selecionados por profissional;1;180;350
+E05;Fonte externa certificada 12 V até 2 A e proteção compatível;1;80;140
+E06;Fonte USB 5 V certificada ou porta USB do Mac; caixas, cabos e terminais;1;100;180
+I01;Tacômetro óptico de referência comercial;1;100;180
+I02;Termômetro de referência e régua / paquímetro;1;90;160
+M05;Diversos de montagem e identificação;1;70;120
