@@ -142,3 +142,7 @@ Referências de contexto já registradas; identidade ANEC derivada no relatório
 - Rodada 057: https://doi.org/10.1103/PhysRevD.46.603 ; https://doi.org/10.1007/s002200050042 ; https://doi.org/10.1103/PhysRevD.53.5496 — contexto previamente registrado, sem releitura editorial.
 
 - Rodada 059 (2026-12-17): Kay, Radzikowski e Wald (1997), https://doi.org/10.1007/s002200050042 ; https://arxiv.org/abs/gr-qc/9603012 — resumo consultado nesta rodada; aplicabilidade do horizonte compactamente gerado não demonstrada.
+
+## Rodada 060 — 2026-12-17
+- Kay, Radzikowski & Wald (1997), https://doi.org/10.1007/s002200050042 ; https://arxiv.org/abs/gr-qc/9603012 — condições de aplicabilidade não verificadas.
+- Ford & Roman (1996), https://doi.org/10.1103/PhysRevD.53.5496 — QI plana não é limite direto da NEC local curva.
