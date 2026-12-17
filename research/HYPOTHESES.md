@@ -80,3 +80,5 @@
 - H-056: lapse e fator conforme gaussianos combinados preservam CTC sem testemunha NEC negativa — refutada na grade de 27 casos, 15 candidatos CTC. Próximo: escalas independentes e minimização angular completa.
 
 - H-057: escalas independentes preservam CTC sem testemunha NEC negativa — 30/30 candidatos refutados na grade; minimização certificada pendente.
+
+- H-059: perfil quartico preserva Ricci equatorial exatamente; compensação global da NEC refutada nos 25 perfis distintos testados. Próximo: combinação quadrática/quartica e validação independente.
