@@ -73,3 +73,5 @@
 - 056 (2026-12-15): Ricci independente por diferenças centrais, 27 configurações, 15/15 com CTC amostrada e testemunha NEC negativa; controle plano −2,17e−8. [Relatório](runs/2026-12-15-independent-ricci-grid-056.md)
 
 - 057 (2026-12-16): DTC-11 escalas independentes, 54 casos, 30 CTC, 30 com testemunha NEC negativa; 518 direções por ponto. [Relatório](runs/2026-12-16-independent-scales-angular-nec-057.md)
+
+- 059 (2026-12-17): compensação quartica DTC-13, 28 entradas (25 perfis distintos), 28 CTC e 28 testemunhas NEC negativas; pior mínimo melhora de -4.861477 para -4.011470. [Relatório](runs/2026-12-17-quartic-compensation-059.md)
