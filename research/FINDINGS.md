@@ -75,3 +75,5 @@
 - 057 (2026-12-16): DTC-11 escalas independentes, 54 casos, 30 CTC, 30 com testemunha NEC negativa; 518 direções por ponto. [Relatório](runs/2026-12-16-independent-scales-angular-nec-057.md)
 
 - 059 (2026-12-17): compensação quartica DTC-13, 28 entradas (25 perfis distintos), 28 CTC e 28 testemunhas NEC negativas; pior mínimo melhora de -4.861477 para -4.011470. [Relatório](runs/2026-12-17-quartic-compensation-059.md)
+
+| [060](runs/2026-12-17-equatorial-nec-response-060.md) | 2026-12-17 | DTC-14 resposta equatorial | 84 cálculos; d2 negativo melhora Rkk equatorial em todas direções, NEC global não avaliada |
