@@ -82,3 +82,5 @@
 - H-057: escalas independentes preservam CTC sem testemunha NEC negativa — 30/30 candidatos refutados na grade; minimização certificada pendente.
 
 - H-059: perfil quartico preserva Ricci equatorial exatamente; compensação global da NEC refutada nos 25 perfis distintos testados. Próximo: combinação quadrática/quartica e validação independente.
+
+- DTC-14 (060): perfil combinado permite melhorar todas as contrações nulas equatoriais com d2 negativo — demonstrado analiticamente; compensação global e estabilidade abertas.
