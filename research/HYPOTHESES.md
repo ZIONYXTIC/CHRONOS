@@ -84,3 +84,5 @@
 - H-059: perfil quartico preserva Ricci equatorial exatamente; compensação global da NEC refutada nos 25 perfis distintos testados. Próximo: combinação quadrática/quartica e validação independente.
 
 - DTC-14 (060): perfil combinado permite melhorar todas as contrações nulas equatoriais com d2 negativo — demonstrado analiticamente; compensação global e estabilidade abertas.
+
+- DTC-15 (061): compensação NEC equatorial por d2 negativo estabiliza verticalmente a órbita examinada — refutada; d4 não afeta modo linear. Próximo: deformação independente de lapse.
