@@ -77,3 +77,5 @@
 - 059 (2026-12-17): compensação quartica DTC-13, 28 entradas (25 perfis distintos), 28 CTC e 28 testemunhas NEC negativas; pior mínimo melhora de -4.861477 para -4.011470. [Relatório](runs/2026-12-17-quartic-compensation-059.md)
 
 | [060](runs/2026-12-17-equatorial-nec-response-060.md) | 2026-12-17 | DTC-14 resposta equatorial | 84 cálculos; d2 negativo melhora Rkk equatorial em todas direções, NEC global não avaliada |
+
+- 061 (2026-12-18): [conflito NEC/estabilidade vertical](runs/2026-12-18-nec-orbital-tradeoff-061.md); 16 casos, d2 negativo agrava instabilidade vertical da órbita examinada.
