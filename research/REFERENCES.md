@@ -146,3 +146,5 @@ Referências de contexto já registradas; identidade ANEC derivada no relatório
 ## Rodada 060 — 2026-12-17
 - Kay, Radzikowski & Wald (1997), https://doi.org/10.1007/s002200050042 ; https://arxiv.org/abs/gr-qc/9603012 — condições de aplicabilidade não verificadas.
 - Ford & Roman (1996), https://doi.org/10.1103/PhysRevD.53.5496 — QI plana não é limite direto da NEC local curva.
+
+- Rodada 061: Kay, Radzikowski e Wald (1997), https://doi.org/10.1007/s002200050042 ; https://arxiv.org/abs/gr-qc/9603012 — resumo consultado, aplicabilidade não demonstrada.
