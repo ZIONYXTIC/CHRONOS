@@ -79,3 +79,5 @@
 | [060](runs/2026-12-17-equatorial-nec-response-060.md) | 2026-12-17 | DTC-14 resposta equatorial | 84 cálculos; d2 negativo melhora Rkk equatorial em todas direções, NEC global não avaliada |
 
 - 061 (2026-12-18): [conflito NEC/estabilidade vertical](runs/2026-12-18-nec-orbital-tradeoff-061.md); 16 casos, d2 negativo agrava instabilidade vertical da órbita examinada.
+
+- 2026-12-19: auditoria a momentos fixos corrige sinal vertical da 061: lambda_z²=-Fzz/(2 exp(2psi) F). Modo radial instável (~0.973782) nos 36 casos; nenhum estável nos dois modos. [Registro](runs/2026-12-19-fixed-momenta-stability-audit.md).
