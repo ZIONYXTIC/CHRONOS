@@ -148,3 +148,5 @@ Referências de contexto já registradas; identidade ANEC derivada no relatório
 - Ford & Roman (1996), https://doi.org/10.1103/PhysRevD.53.5496 — QI plana não é limite direto da NEC local curva.
 
 - Rodada 061: Kay, Radzikowski e Wald (1997), https://doi.org/10.1007/s002200050042 ; https://arxiv.org/abs/gr-qc/9603012 — resumo consultado, aplicabilidade não demonstrada.
+
+- Auditoria 2026-12-19: Hawking (1992), https://doi.org/10.1103/PhysRevD.46.603; Kay, Radzikowski, Wald (1997), https://arxiv.org/abs/gr-qc/9603012. Premissas de horizonte compactamente gerado não verificadas.
