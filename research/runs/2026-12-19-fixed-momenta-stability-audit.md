@@ -1,0 +1,12 @@
+# CHRONOS — 2026-12-19: auditoria de sinal e estabilidade radial
+Protocolo, escopo, README, hipóteses, árvore e rodada 061 lidos. Novo observável: Hessiana radial a momentos de Killing fixos, e auditoria do sinal vertical. G=c=R=1, assinatura -+++, phi periódico. Métrica da 061 com deformações independentes d,e em psi e ln N, respectivamente, iguais a parâmetro*z²*exp(-r²/4-4z²). F=-g_phiphi>0, r=0.6594607811367337, F=1.4385338757179311. u=+partial_phi/sqrt(F) é futuro pois g(u,partial_t)>0? Para A>0, g_tphi>0, portanto a orientação futura correta é u=-partial_phi/sqrt(F); inverter ambos momentos não altera V. V=p^T G^-1 p, H=(exp(-2psi)(p_r²+p_z²)+V)/2. lambda_i²=-V_ii/(2 exp(2psi)). Como G_z=0 no equador, V_zz=-u^T G_zz u=F_zz/F, portanto lambda_z²=-F_zz/(2 exp(2psi)F), sinal oposto ao da rodada 061. O sinal anterior não deve ser usado para classificar estabilidade. Grade 36 pares, três passos .002,.001,.0005; radial positivo ~0.973782 em todos, vertical no controle ~-1.190981 e em d=e=-6 ~+0.599034. Nenhum caso estável nos dois modos. Cálculo V8, conferência Python/NumPy independente por solução linear; diferença máxima entre dois passos finos ~2.48e-5 (não cota rigorosa). Simetria z elimina termo misto. Não é estabilidade da matéria. NEC relativa apenas critério analítico anterior, não Ricci absoluto. CTC circular matemática na métrica imposta, sem acessibilidade física. Sem ANEC, junções Morris–Thorne, evolução semiclássica ou experimento. Referências: Hawking 1992 https://doi.org/10.1103/PhysRevD.46.603; KRW https://arxiv.org/abs/gr-qc/9603012 (horizonte compactamente gerado, campo escalar linear, Hadamard inicial; premissas não verificadas). Próximo: deformação radial que preserve F e F_r no ponto mas altere Hessiana a momentos fixos; fonte autoconsistente permanece barreira.
+
+Código V8 executado:
+```js
+const r=.6594607811367337;
+function metric(x,z,d,e){let A=6*x*x*Math.exp(-x*x-z*z),q=Math.exp(-x*x/4-4*z*z),N=Math.exp(Math.exp(-4*x*x-z*z/4)+e*z*z*q),E=Math.exp(2*q*(1+d*z*z));return [-N*N,N*N*A,x*x*E-N*N*A*A,E]}
+let [a,b,c,E]=metric(r,0,0,0),F=-c,pt=b/Math.sqrt(F),pp=c/Math.sqrt(F);
+function V(x,z,d,e){let [a,b,c]=metric(x,z,d,e);return (c*pt*pt-2*b*pt*pp+a*pp*pp)/(a*c-b*b)}
+let rows=[];for(let d of [-8,-6,-4,-2,0,2])for(let e of [-8,-6,-4,-2,0,2]){let v=V(r,0,d,e);let lambda2=[.002,.001,.0005].map(h=>[-(V(r+h,0,d,e)-2*v+V(r-h,0,d,e))/(2*E*h*h),-(V(r,h,d,e)-2*v+V(r,-h,d,e))/(2*E*h*h)]);rows.push({d,e,lambda2,relativeNEC:e>=d&&d<=0})}
+console.log(JSON.stringify(rows));
+```
