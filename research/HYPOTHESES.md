@@ -86,3 +86,5 @@
 - DTC-14 (060): perfil combinado permite melhorar todas as contrações nulas equatoriais com d2 negativo — demonstrado analiticamente; compensação global e estabilidade abertas.
 
 - DTC-15 (061): compensação NEC equatorial por d2 negativo estabiliza verticalmente a órbita examinada — refutada; d4 não afeta modo linear. Próximo: deformação independente de lapse.
+
+- DTC-17: deformações apenas z² estabilizam ambos modos — refutada na grade de 36 pares; sinal vertical da 061 corrigido. Próximo: deformação radial com valor e gradiente nulos na órbita.
