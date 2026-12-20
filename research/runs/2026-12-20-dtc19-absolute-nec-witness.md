@@ -1,0 +1,12 @@
+# DTC-19 — NEC absoluta direcional
+2026-12-20. Hipótese: candidatos DTC-18 com modos oscilatórios podem evitar testemunhas NEC negativas. Métrica da auditoria DTC-17 com deformação radial DTC-18 reconstruída do relatório da conversa. Coordenadas t,phi,r,z; assinatura -+++, G=c=R=1. Ricci por diferenças centrais de Christoffel e métrica, passos .001 e .0005. Seis direções ortonormais ±phi,±r,±z, cinco pontos por configuração. k^t=1/N+A n_phi/(r exp psi), k^phi=n_phi/(r exp psi), k^r,z=n_r,z/exp psi. Rkk=8πTkk em Einstein clássico. Resultados mínimos amostrados:
+- alpha=-4, delta=eta=-2: orbital 1.5896270137248578, mínimo amostrado -7.888373566791465, diferença máxima 0.000228351066795085
+- alpha=-4, delta=eta=0: orbital 1.5896290712753587, mínimo amostrado -7.8883758066713074, diferença máxima 0.0001855221274747465
+- alpha=-4, delta=eta=2: orbital 1.5896311289203189, mínimo amostrado -7.888378047268747, diferença máxima 0.00019390299558219581
+- alpha=-2, delta=eta=-2: orbital 0.92442528446831, mínimo amostrado -6.030510136932462, diferença máxima 0.00022237780832057297
+- alpha=-2, delta=eta=0: orbital 0.9244273420188107, mínimo amostrado -4.380157623371333, diferença máxima 0.0001669090391622774
+- alpha=-2, delta=eta=2: orbital 0.924429399663771, mínimo amostrado -3.181348944854747, diferença máxima 0.00012515653255640302
+- alpha=0, delta=eta=-2: orbital 0.25922222479617113, mínimo amostrado -7.517935702762616, diferença máxima 0.0002109056417367583
+- alpha=0, delta=eta=0: orbital 0.25922428234667216, mínimo amostrado -5.450261886838021, diferença máxima 0.00015923036346343622
+- alpha=0, delta=eta=2: orbital 0.2592263399916323, mínimo amostrado -3.9512068400064746, diferença máxima 0.00012004086293870841
+Não é minimização global nem prova de estabilidade; não há controle plano nesta execução nem implementação tensorial independente. CTC circular herdada da métrica imposta, não formação física. Eixo e infinito: perfis suaves em r², A=O(r²), deformações decaem; sem auditoria global. ANEC, junções Morris–Thorne, fonte material e retroação não calculadas. Protocolo, escopo, README, hipóteses, índices e auditoria DTC17 consultados; listagem direta runs falhou. Referência KRW https://doi.org/10.1007/s002200050042 (horizonte compactamente gerado e estado Hadamard inicial, premissas não verificadas); Hawking https://doi.org/10.1103/PhysRevD.46.603. Próximo: controle plano e implementação por derivadas automáticas, minimização angular e busca de fonte. Código e dados completos no JSON adjacente.
