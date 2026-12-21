@@ -88,3 +88,5 @@
 - DTC-15 (061): compensação NEC equatorial por d2 negativo estabiliza verticalmente a órbita examinada — refutada; d4 não afeta modo linear. Próximo: deformação independente de lapse.
 
 - DTC-17: deformações apenas z² estabilizam ambos modos — refutada na grade de 36 pares; sinal vertical da 061 corrigido. Próximo: deformação radial com valor e gradiente nulos na órbita.
+
+- PHOTON-H01: na DTC-04, a geodésica nula circular livre do ramo com dphi/ds<0 pode regressar ao emissor estacionário em seu passado próprio — **demonstrado matematicamente e reproduzido numericamente apenas para métrica imposta** (PHOTON-01); 9/30 órbitas amostradas. Hipótese de sustentação por laser clássico sozinho refutada para essa família pela NEC; todas as órbitas verticalmente instáveis. Próximo: N e B independentes, estabilidade e fonte material explícita.

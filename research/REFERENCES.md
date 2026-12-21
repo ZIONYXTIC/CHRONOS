@@ -150,3 +150,9 @@ Referências de contexto já registradas; identidade ANEC derivada no relatório
 - Rodada 061: Kay, Radzikowski e Wald (1997), https://doi.org/10.1007/s002200050042 ; https://arxiv.org/abs/gr-qc/9603012 — resumo consultado, aplicabilidade não demonstrada.
 
 - Auditoria 2026-12-19: Hawking (1992), https://doi.org/10.1103/PhysRevD.46.603; Kay, Radzikowski, Wald (1997), https://arxiv.org/abs/gr-qc/9603012. Premissas de horizonte compactamente gerado não verificadas.
+
+## PHOTON-01 — 2026-12-21
+- Mallett (2003), https://doi.org/10.1023/A:1025689110828 ; https://www.phys.uconn.edu/~mallett/Mallett2003.pdf — cilindro infinito circulante, anterioridade temática, não métrica DTC.
+- Olum & Everett, https://arxiv.org/abs/gr-qc/0410078 — análise crítica de singularidade e escala, não obstrução universal.
+- Mansuripur, The Sagnac interferometer, https://www.cambridge.org/core/books/abs/classical-optics-and-its-applications/sagnac-interferometer/3F5EEF1A10802A47069D97E16EB0CC82 — controle de propagação óptica rotativa.
+- Hawking (1992), https://doi.org/10.1103/PhysRevD.46.603 ; Kay, Radzikowski & Wald (1997), https://arxiv.org/abs/gr-qc/9603012 ; https://doi.org/10.1007/s002200050042 — contexto; condições de horizonte não demonstradas. Fontes consultadas em 2026-12-21.

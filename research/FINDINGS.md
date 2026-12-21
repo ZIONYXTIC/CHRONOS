@@ -81,3 +81,5 @@
 - 061 (2026-12-18): [conflito NEC/estabilidade vertical](runs/2026-12-18-nec-orbital-tradeoff-061.md); 16 casos, d2 negativo agrava instabilidade vertical da órbita examinada.
 
 - 2026-12-19: auditoria a momentos fixos corrige sinal vertical da 061: lambda_z²=-Fzz/(2 exp(2psi) F). Modo radial instável (~0.973782) nos 36 casos; nenhum estável nos dois modos. [Registro](runs/2026-12-19-fixed-momenta-stability-audit.md).
+
+- 2026-12-21 — [PHOTON-01](runs/2026-12-21-photon-01.md): 24 geometrias DTC-04, 30 geodésicas nulas circulares, 90 integrações; 9 retornos anteriores ao relógio emissor, 3 nulas fechadas no limiar, 18 retornos futuros. Todas as órbitas verticalmente instáveis; 21 geometrias não planas com testemunha NEC negativa. Controle plano de Sagnac: todos os retornos positivos. Cálculo condicional, sem fonte laser autoconsistente ou evidência física.
