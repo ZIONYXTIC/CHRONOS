@@ -90,3 +90,6 @@
 - DTC-17: deformações apenas z² estabilizam ambos modos — refutada na grade de 36 pares; sinal vertical da 061 corrigido. Próximo: deformação radial com valor e gradiente nulos na órbita.
 
 - PHOTON-H01: na DTC-04, a geodésica nula circular livre do ramo com dphi/ds<0 pode regressar ao emissor estacionário em seu passado próprio — **demonstrado matematicamente e reproduzido numericamente apenas para métrica imposta** (PHOTON-01); 9/30 órbitas amostradas. Hipótese de sustentação por laser clássico sozinho refutada para essa família pela NEC; todas as órbitas verticalmente instáveis. Próximo: N e B independentes, estabilidade e fonte material explícita.
+
+## 2026-12-23 synchronization
+DTC-18 radial control and PHOTON-02 transverse stabilization: supported within prescribed models only. PHOTON-03 exact-orbit free capture at fixed E,J: refuted locally. PHOTON-04 alternative scattering trajectories with different J: proposed, not yet simulated; require complete causal return and source checks.

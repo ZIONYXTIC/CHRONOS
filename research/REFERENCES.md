@@ -156,3 +156,6 @@ Referências de contexto já registradas; identidade ANEC derivada no relatório
 - Olum & Everett, https://arxiv.org/abs/gr-qc/0410078 — análise crítica de singularidade e escala, não obstrução universal.
 - Mansuripur, The Sagnac interferometer, https://www.cambridge.org/core/books/abs/classical-optics-and-its-applications/sagnac-interferometer/3F5EEF1A10802A47069D97E16EB0CC82 — controle de propagação óptica rotativa.
 - Hawking (1992), https://doi.org/10.1103/PhysRevD.46.603 ; Kay, Radzikowski & Wald (1997), https://arxiv.org/abs/gr-qc/9603012 ; https://doi.org/10.1007/s002200050042 — contexto; condições de horizonte não demonstradas. Fontes consultadas em 2026-12-21.
+
+## PHOTON stability context (2026-12-23)
+- Cunha, Berti and Herdeiro (2017), https://doi.org/10.1103/PhysRevLett.119.251102 — light-ring stability under specific assumptions; not a universal obstruction for this model.
