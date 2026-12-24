@@ -88,3 +88,5 @@
 - DTC-18: 28 parameter pairs, six with oscillatory linear modes; see runs/2026-12-20-radial-control-dtc18.md. DTC-19 subsequently finds negative NEC witnesses.
 - PHOTON-02: 225 configurations, 51 linearly stable candidates; peripheral NEC violation persists. See runs/2026-12-22-photon02.md.
 - PHOTON-03: fixed E,J access obstruction near stable orbit; see runs/2026-12-22-photon03-access.md. No physical return established.
+
+- PHOTON-04 guided exterior closure (2026-12-24): 27/54 parameter cases admit finite windings with negative net time in prescribed metric; all violate NEC. Not free geodesics. See runs/2026-12-24-photon04-guided-exterior-closure.md.

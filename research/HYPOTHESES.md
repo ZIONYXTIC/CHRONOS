@@ -93,3 +93,5 @@
 
 ## 2026-12-23 synchronization
 DTC-18 radial control and PHOTON-02 transverse stabilization: supported within prescribed models only. PHOTON-03 exact-orbit free capture at fixed E,J: refuted locally. PHOTON-04 alternative scattering trajectories with different J: proposed, not yet simulated; require complete causal return and source checks.
+
+- PHOTON-04 guided exterior closure: supported conditionally for alpha>sqrt(2e) on grid; free scattering remains untested.

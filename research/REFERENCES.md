@@ -159,3 +159,5 @@ Referências de contexto já registradas; identidade ANEC derivada no relatório
 
 ## PHOTON stability context (2026-12-23)
 - Cunha, Berti and Herdeiro (2017), https://doi.org/10.1103/PhysRevLett.119.251102 — light-ring stability under specific assumptions; not a universal obstruction for this model.
+
+- PHOTON-04 comparison: MacLaurin et al. (2024), https://doi.org/10.3390/universe10020095; Sajeendran and Ralph (2025), https://doi.org/10.1103/1gmk-3zdq. Different prescribed geometries.
